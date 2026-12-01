@@ -1,10 +1,10 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-11-29",
-  "venba": "2026-11-29"
+  "niche": "2026-12-01",
+  "venba": "2026-12-01"
  },
- "batimento": "2026-48",
+ "batimento": "2026-49",
  "cb": {
   "1": [
    "nao_vigiar",
@@ -210,13 +210,77 @@
    "parar",
    "Vilhelm Parfumerie"
   ],
+  "145": [
+   "nao_vigiar",
+   "olfactory:mp-sa100"
+  ],
+  "146": [
+   "parar",
+   "Matiere Premiere"
+  ],
+  "147": [
+   "nao_vigiar",
+   "olfactory:tom-ford-black-orchid-edt"
+  ],
+  "148": [
+   "parar",
+   "Tom Ford"
+  ],
+  "149": [
+   "nao_vigiar",
+   "olfactory:thameen-peregrina"
+  ],
   "15": [
    "nao_vigiar",
    "olfactory:bdk-parfums-citrus-riviera"
   ],
+  "150": [
+   "parar",
+   "Thameen"
+  ],
+  "151": [
+   "nao_vigiar",
+   "olfactory:thameen-amber-room"
+  ],
+  "152": [
+   "parar",
+   "Thameen"
+  ],
+  "153": [
+   "nao_vigiar",
+   "olfactory:patiala-green-pearl"
+  ],
+  "154": [
+   "parar",
+   "Thameen"
+  ],
+  "155": [
+   "nao_vigiar",
+   "olfactory:patiala-thameen"
+  ],
+  "156": [
+   "parar",
+   "Thameen"
+  ],
+  "157": [
+   "nao_vigiar",
+   "olfactory:bond-no-9-oud-supreme"
+  ],
+  "158": [
+   "parar",
+   "Bond No.9"
+  ],
+  "159": [
+   "nao_vigiar",
+   "olfactory:bond-no-9-new-york-flowers"
+  ],
   "16": [
    "parar",
    "BDK Parfums"
+  ],
+  "160": [
+   "parar",
+   "Bond No.9"
   ],
   "17": [
    "nao_vigiar",
@@ -583,7 +647,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 144,
+ "cb_n": 160,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -4150,6 +4214,7 @@
    "mp-fl100",
    "mp-no100",
    "mp-pm6",
+   "mp-sa100",
    "mt-bv100",
    "mt-cg100",
    "mt-gf100",
@@ -4778,7 +4843,6 @@
    "penhaligons-portraits-collection-the-blazing-mister-sam",
    "penhaligons-portraits-collection-the-duke-hunde-flakon",
    "penhaligons-portraits-fragrance-discovery-set",
-   "penhaligons-portraits-fragrance-library-gift-set",
    "penhaligons-portraits-miniatures-set",
    "penhaligons-portraits-much-about-the-duke",
    "penhaligons-portraits-the-inimitable-william-edp",
@@ -6136,13 +6200,13 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "29/11 08:45 nenhum produto respondeu",
-  "venba": "29/11 08:44 nenhum produto respondeu (15 erros)"
+  "niche": "01/12 00:00 nenhum produto respondeu",
+  "venba": "30/11 23:59 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 21,
+  "niche": 22,
   "olfactory": 0,
-  "venba": 24
+  "venba": 25
  },
  "lojas_extra": {},
  "marcas": [
@@ -6511,7 +6575,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:amouage-epic-woman-56-extrait": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/240154be-201d-4fa5-bb89-47e6347fc29c.jpg?v=1794150193",
    "m": "Amouage",
@@ -7031,7 +7095,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:bdk-parfums-silver-ceremony-absolu": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/SilverCeremonyAbsolu.webp?v=1787244146",
    "m": "BDK Parfums",
@@ -7153,11 +7217,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/0699d464-b226-4cb5-98f4-c8338254ba9e.jpg?v=1794153771",
    "m": "BDK Parfums",
    "min": 199.0,
-   "p": 199.0,
+   "p": 205.0,
    "s": "100 ml",
    "t": "BDK - Pas ce soir extrait",
-   "tester": true,
-   "var": 41893760237627,
+   "tester": false,
+   "var": 41893760204859,
    "visto": "2026-11-11"
   },
   "olfactory:beso-beach-deseo": {
@@ -7655,25 +7719,25 @@
    "visto": "2026-11-11"
   },
   "olfactory:bond-no-9-chelsea-flowers": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/images_4757c9aa-ec3d-46ae-b10e-231065581a5a.jpg?v=1794928622",
    "m": "Bond No.9",
-   "min": 999.0,
-   "p": 999.0,
+   "min": 230.0,
+   "p": 230.0,
    "s": "100 ml",
    "t": "Bond No 9 - Chelsea Flowers",
-   "tester": false,
-   "var": 45004987269179,
+   "tester": true,
+   "var": 45004987301947,
    "visto": "2026-11-18"
   },
   "olfactory:bond-no-9-good-oud": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/1359352_392x.progressive_aa8a992c-ce64-46f7-b04d-c5bf7bcc0a24.webp?v=1794928841",
    "m": "Bond No.9",
    "min": 366.0,
-   "p": 366.0,
+   "p": 417.0,
    "s": "100 ml",
    "t": "Bond No 9 - Good Oud",
    "tester": false,
@@ -7681,12 +7745,12 @@
    "visto": "2026-11-18"
   },
   "olfactory:bond-no-9-greenpoint": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/096300-01.jpg?v=1794929082",
    "m": "Bond No.9",
    "min": 240.0,
-   "p": 240.0,
+   "p": 295.0,
    "s": "100 ml",
    "t": "Bond No 9 - Greenpoint",
    "tester": false,
@@ -7694,12 +7758,12 @@
    "visto": "2026-11-18"
   },
   "olfactory:bond-no-9-new-york-chic": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/o.zKgfbGS7niK.jpg?v=1794929331",
    "m": "Bond No.9",
    "min": 281.0,
-   "p": 281.0,
+   "p": 305.0,
    "s": "100 ml",
    "t": "Bond No 9 - New York Chic",
    "tester": false,
@@ -7707,7 +7771,7 @@
    "visto": "2026-11-18"
   },
   "olfactory:bond-no-9-new-york-flowers": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/79453db10e766ab24f31b29f3699eea9.webp?v=1794929550",
    "m": "Bond No.9",
@@ -7733,12 +7797,12 @@
    "visto": "2026-11-11"
   },
   "olfactory:bond-no-9-oud-supreme": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/images_811610a8-838c-4f97-a232-2fc970c4f42d.jpg?v=1794929672",
    "m": "Bond No.9",
    "min": 366.0,
-   "p": 366.0,
+   "p": 407.0,
    "s": "100 ml",
    "t": "Bond No 9 - Oud Supreme",
    "tester": false,
@@ -7772,7 +7836,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:borntostandout-cola-addict-edp": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/images_5c584366-2629-46ae-813c-981927029fd8.jpg?v=1792913933",
    "m": "Borntostandout",
@@ -9830,8 +9894,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A06-33.jpg?v=1787215424",
    "m": "Initio",
-   "min": 225.0,
-   "p": 225.0,
+   "min": 209.99,
+   "p": 209.99,
    "s": "90 ml",
    "t": "Oud For Greatness",
    "tester": false,
@@ -10671,12 +10735,12 @@
    "visto": "2026-11-11"
   },
   "olfactory:matiere-premiere-french-flower": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/F02-17.jpg?v=1779290574",
    "m": "Matiere Premiere",
    "min": 169.0,
-   "p": 169.0,
+   "p": 179.0,
    "s": "100 ml",
    "t": "French Flower",
    "tester": false,
@@ -10684,12 +10748,12 @@
    "visto": "2026-11-11"
   },
   "olfactory:matiere-premiere-radical-rose-extrait": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Square_MP_Radical_EXTRAIT_100ml-packshot.jpg?v=1742384457",
    "m": "Matiere Premiere",
    "min": 279.0,
-   "p": 279.0,
+   "p": 289.0,
    "s": "100 ml",
    "t": "Radical Rose Extrait",
    "tester": false,
@@ -10702,7 +10766,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/E09-16.jpg?v=1780131603",
    "m": "Matiere Premiere",
    "min": 235.0,
-   "p": 235.0,
+   "p": 247.0,
    "s": "100 ml",
    "t": "Santal Austral Extrait",
    "tester": false,
@@ -10710,25 +10774,25 @@
    "visto": "2026-11-11"
   },
   "olfactory:matiere-premiere-vanilla-powder": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Extrait_de_parfum_VanillaPowder_Matiere_Premiere_50ML_8ffffd7e-0e44-4ded-bdab-5be9399e29f2.webp?v=1766149675",
    "m": "Matiere Premiere",
    "min": 209.0,
-   "p": 999.0,
-   "s": "50 ml",
+   "p": 289.0,
+   "s": "100 ml",
    "t": "Vanilla Powder Extrait",
-   "tester": true,
-   "var": 43213900120123,
+   "tester": false,
+   "var": 43060302938171,
    "visto": "2026-11-11"
   },
   "olfactory:matiere-premiere-vanilla-powder-1": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/C07-7.jpg?v=1781362076",
    "m": "Matiere Premiere",
    "min": 149.0,
-   "p": 199.0,
+   "p": 185.0,
    "s": "100 ml",
    "t": "Vanilla Powder",
    "tester": false,
@@ -10775,16 +10839,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:memo-paris-cuirs-nomades-irish-leather": {
-   "a": true,
-   "c": 310.0,
+   "a": false,
+   "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/F03-21.jpg?v=1785563602",
    "m": "Memo Paris",
    "min": 125.0,
-   "p": 125.0,
-   "s": "75 ml",
+   "p": 179.0,
+   "s": "200 ml",
    "t": "Irish Leather",
-   "tester": false,
-   "var": 40703968837691,
+   "tester": true,
+   "var": 43295835127867,
    "visto": "2026-11-11"
   },
   "olfactory:memo-paris-escales-extraordinaires-irish-oud": {
@@ -11360,16 +11424,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:mp-sa100": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/F02-12.jpg?v=1779290272",
    "m": "Matiere Premiere",
    "min": 169.0,
-   "p": 169.0,
-   "s": "",
-   "t": "Santal Austral - 100ml - 95% or more full - No Box",
+   "p": 179.0,
+   "s": "100 ml",
+   "t": "Santal Austral",
    "tester": false,
-   "var": 44793716604987,
+   "var": 45143602987067,
    "visto": "2026-11-11"
   },
   "olfactory:nasomatto-absinth": {
@@ -11724,12 +11788,12 @@
    "visto": "2026-11-11"
   },
   "olfactory:oman-luxury-caden": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Oman-Luxury-Caden-100ml-Retail-Pack.webp?v=1785857955",
    "m": "Oman Luxury",
    "min": 189.0,
-   "p": 189.0,
+   "p": 210.0,
    "s": "100 ml",
    "t": "Caden",
    "tester": false,
@@ -11789,16 +11853,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:orto-parisi-seminalis": {
-   "a": true,
-   "c": 139.0,
+   "a": false,
+   "c": 145.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/C09-16.jpg?v=1781250874",
    "m": "Orto Parisi",
    "min": 109.99,
-   "p": 109.99,
+   "p": 125.0,
    "s": "50 ml",
    "t": "Seminalis",
-   "tester": true,
-   "var": 41730744123451,
+   "tester": false,
+   "var": 40703977783355,
    "visto": "2026-11-11"
   },
   "olfactory:orto-parisi-terroni": {
@@ -12062,7 +12126,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:parfums-de-marly-oajan": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/05-27-7.jpg?v=1780127957",
    "m": "Parfums De Marly",
@@ -12127,20 +12191,20 @@
    "visto": "2026-11-11"
   },
   "olfactory:patiala-green-pearl": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/5fe29757-0168-48b5-88ad-47cc9150e5fd.jpg?v=1794218741",
    "m": "Thameen",
-   "min": 125.0,
-   "p": 125.0,
+   "min": 114.0,
+   "p": 114.0,
    "s": "100 ml",
    "t": "Green Pearl",
-   "tester": false,
-   "var": 43163532656699,
+   "tester": true,
+   "var": 44914848497723,
    "visto": "2026-11-29"
   },
   "olfactory:patiala-thameen": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/e324f133-bae8-45a1-81ef-df6db57642e1.jpg?v=1794218742",
    "m": "Thameen",
@@ -12184,7 +12248,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Sku_PEN-505075_0.webp?v=1789003573",
    "m": "Penhaligon's",
    "min": 49.0,
-   "p": 49.0,
+   "p": 69.0,
    "s": "2 ml",
    "t": "London - Portraits Scent Library Gift Set",
    "tester": false,
@@ -13115,7 +13179,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:thameen-amber-room": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/ee82a93b-90a9-44c8-afd4-ffefbdc5cc60.jpg?v=1794218739",
    "m": "Thameen",
@@ -13132,12 +13196,12 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/46aa45e9-4178-4955-8239-8c2eb0897cc4_4f917df5-0282-4895-b6db-bcf309c1286f.jpg?v=1794218740",
    "m": "Thameen",
-   "min": 173.0,
-   "p": 173.0,
+   "min": 160.0,
+   "p": 160.0,
    "s": "100 ml",
    "t": "Carved Oud Extrait De Parfum",
-   "tester": false,
-   "var": 43058217353275,
+   "tester": true,
+   "var": 44914848464955,
    "visto": "2026-11-11"
   },
   "olfactory:thameen-constellation-diamond": {
@@ -13219,7 +13283,7 @@
    "visto": "2026-11-18"
   },
   "olfactory:thameen-peregrina": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/6bfb2364-30cb-40c3-8998-fb1e55dfd812.jpg?v=1794218743",
    "m": "Thameen",
@@ -13232,7 +13296,7 @@
    "visto": "2026-11-29"
   },
   "olfactory:tom-ford-black-orchid-edt": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_76133ffa-1698-4f78-935e-e9493c4b9afd.png?v=1795881871",
    "m": "Tom Ford",
@@ -13934,8 +13998,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "1fbb8e460e6daac59fbfdb74f495c574abaec29f",
- "ultima": "29/11 08:46",
+ "site_hash": "5a5c40a4b91a861cff684d5c250555bd2984610a",
+ "ultima": "01/12 00:01",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
