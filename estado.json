@@ -1,8 +1,8 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-12-01",
-  "venba": "2026-12-01"
+  "niche": "2026-12-04",
+  "venba": "2026-12-04"
  },
  "batimento": "2026-49",
  "cb": {
@@ -282,9 +282,73 @@
    "parar",
    "Bond No.9"
   ],
+  "161": [
+   "nao_vigiar",
+   "olfactory:patiala-green-pearl"
+  ],
+  "162": [
+   "parar",
+   "Thameen"
+  ],
+  "163": [
+   "nao_vigiar",
+   "olfactory:bond-no-9-new-york-flowers"
+  ],
+  "164": [
+   "parar",
+   "Bond No.9"
+  ],
+  "165": [
+   "nao_vigiar",
+   "olfactory:parfums-de-marly-haltane"
+  ],
+  "166": [
+   "parar",
+   "Parfums de Marly"
+  ],
+  "167": [
+   "nao_vigiar",
+   "olfactory:liquides-imaginaires-liquide-gold"
+  ],
+  "168": [
+   "parar",
+   "Liquides Imaginaires"
+  ],
+  "169": [
+   "nao_vigiar",
+   "olfactory:boadicea-the-victorious-valiant-parfum"
+  ],
   "17": [
    "nao_vigiar",
    "olfactory:parfums-de-marly-delina-exclusif"
+  ],
+  "170": [
+   "parar",
+   "Boadicea the Victorious"
+  ],
+  "171": [
+   "nao_vigiar",
+   "olfactory:creed-aventus-100ml-latest-batch"
+  ],
+  "172": [
+   "parar",
+   "Creed"
+  ],
+  "173": [
+   "nao_vigiar",
+   "olfactory:ormonde-jayne-royal-elixir-parfum"
+  ],
+  "174": [
+   "parar",
+   "Ormonde Jayne"
+  ],
+  "175": [
+   "nao_vigiar",
+   "olfactory:amouage-exceptional-extraits-collection-decision-42"
+  ],
+  "176": [
+   "parar",
+   "Amouage"
   ],
   "18": [
    "parar",
@@ -647,7 +711,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 160,
+ "cb_n": 176,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -890,6 +954,7 @@
    "amouage-epic-man",
    "amouage-epic-woman",
    "amouage-epic-woman-56-extrait",
+   "amouage-exceptional-extraits-collection-decision-42",
    "amouage-exceptional-extraits-collection-interlude-53",
    "amouage-existence",
    "amouage-fate-man",
@@ -974,30 +1039,15 @@
    "amouage-vanilla-barka-attar",
    "amouroud-apricot-nectar-edp",
    "amouroud-carissa-flower-edp",
-   "amouroud-dark-orchid-edp",
    "amouroud-enchanted-garden-edp",
    "amouroud-golden-oud-elixir-extrait-de-parfum",
-   "amouroud-himalayan-woods-edp",
-   "amouroud-la-rose-noir-elixir-extrait-de-parfum",
-   "amouroud-licorice-woods-edp",
    "amouroud-lunar-vetiver",
    "amouroud-midnight-rose-edp",
    "amouroud-miel-sauvage-edp",
-   "amouroud-mysterious-rose-elixir",
-   "amouroud-noirillumine-elixir",
-   "amouroud-oud-after-dark-edp",
    "amouroud-oud-du-jour-edp",
    "amouroud-oud-tabac-edp",
-   "amouroud-safran-rare",
-   "amouroud-santal-des-indes-edp",
    "amouroud-silver-birch-edp",
-   "amouroud-smoky-citrus-edp",
-   "amouroud-sumptuous-flower-edp",
-   "amouroud-sunset-oud-edp",
-   "amouroud-virgin-leather-elixir-de-parfum",
    "amouroud-wet-stone-edp",
-   "amouroud-white-hinoki",
-   "amouroud-white-sands",
    "anfas-arabians-essence-vials-set",
    "anfas-aya",
    "anfas-dhai-extrait-de-parfum",
@@ -1182,6 +1232,7 @@
    "aura-perfume-gwen",
    "aura-perfume-sublime",
    "aura-perfume-testox",
+   "baron-filou-baron-royal",
    "baron-filou-lete-du-baron",
    "baruti-berlin-im-winter",
    "baruti-chai",
@@ -1299,6 +1350,7 @@
    "blndr-grphy-03-vanilla-mudslide",
    "blndr-grphy-04-amber-negroni",
    "blndr-grphy-05-santal-painkiller",
+   "blndr-grphy-07-musk-margarita",
    "bn9-sop100f",
    "boadicea-the-victorious-1908",
    "boadicea-the-victorious-alkout",
@@ -3417,6 +3469,7 @@
    "kilian-noir-aphrodisiaque-boutique-exclusive-edp",
    "kilian-noir-aphrodisiaque-edp",
    "kilian-old-fashioned",
+   "kilian-old-fashioned-icon-set-edp",
    "kilian-paris-smoking-hot",
    "kilian-paris-the-liquors-angels-share-on-the-rocks",
    "kilian-paris-the-liquors-blue-moon",
@@ -3432,8 +3485,10 @@
    "kilian-straight-to-heaven-body-lotion-discontinued",
    "kilian-sunkissed-goddess",
    "kilian-the-cellars-straight-to-heaven-white-cristal-1",
+   "kilian-the-floral-narcotics-discovery-travel-sprays",
    "kilian-the-liquors-angels-share",
    "kilian-the-liquors-apple-brandy-on-the-rocks",
+   "kilian-the-liquors-discovery-eau-de-parfum-edp",
    "kilian-the-liquors-lheure-verte",
    "kilian-the-smokes-back-to-black",
    "kilian-the-smokes-dark-lord-ex-tenebris-lux",
@@ -4565,6 +4620,7 @@
    "ormonde-jayne-patchouli-datlas",
    "ormonde-jayne-prive-edp",
    "ormonde-jayne-rose-gold",
+   "ormonde-jayne-royal-elixir-parfum",
    "ormonde-jayne-sakura",
    "ormonde-jayne-sampaquita",
    "ormonde-jayne-ta-if-parfum",
@@ -4691,6 +4747,7 @@
    "parfums-de-marly-carlisle",
    "parfums-de-marly-cassili",
    "parfums-de-marly-castley",
+   "parfums-de-marly-crecy",
    "parfums-de-marly-darcy",
    "parfums-de-marly-darley",
    "parfums-de-marly-delina",
@@ -6200,13 +6257,13 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "01/12 00:00 nenhum produto respondeu",
-  "venba": "30/11 23:59 nenhum produto respondeu (15 erros)"
+  "niche": "04/12 06:54 nenhum produto respondeu",
+  "venba": "04/12 06:53 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 22,
+  "niche": 23,
   "olfactory": 0,
-  "venba": 25
+  "venba": 26
  },
  "lojas_extra": {},
  "marcas": [
@@ -6587,6 +6644,19 @@
    "var": 41365077524539,
    "visto": "2026-11-11"
   },
+  "olfactory:amouage-exceptional-extraits-collection-decision-42": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_1574b6cd-74d9-43b3-b14d-193a90128ffe.png?v=1796211472",
+   "m": "Amouage",
+   "min": 999.0,
+   "p": 999.0,
+   "s": "100 ml",
+   "t": "Exceptional Extraits Collection - Decision 42",
+   "tester": false,
+   "var": 45187429564475,
+   "visto": "2026-12-04"
+  },
   "olfactory:amouage-exceptional-extraits-collection-interlude-53": {
    "a": false,
    "c": 520.0,
@@ -6765,8 +6835,8 @@
    "p": 399.0,
    "s": "100 ml",
    "t": "The Essences - Remain",
-   "tester": false,
-   "var": 43810211692603,
+   "tester": true,
+   "var": 44875478204475,
    "visto": "2026-11-11"
   },
   "olfactory:amouage-the-library-collection-opus-xvi-timber": {
@@ -7263,6 +7333,19 @@
    "var": 42021487444027,
    "visto": "2026-11-11"
   },
+  "olfactory:blndr-grphy-07-musk-margarita": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_a9e043b6-673b-474d-bfca-726339e9ec1b.png?v=1796211469",
+   "m": "Blndr Grphy",
+   "min": 999.0,
+   "p": 999.0,
+   "s": "100 ml",
+   "t": "07 Musk Margarita",
+   "tester": false,
+   "var": 45187429302331,
+   "visto": "2026-12-04"
+  },
   "olfactory:boadicea-the-victorious-andraste": {
    "a": false,
    "c": 0,
@@ -7407,7 +7490,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-empire": {
-   "a": true,
+   "a": false,
    "c": 495.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Boadicea_20_521a2ca1-8ba6-40dc-ab38-e3b6d2e945c6.jpg?v=1739452127",
    "m": "Boadicea The Victorious",
@@ -7628,7 +7711,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-the-ambery-gift-set-4x10ml": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Ambery_Open_10ml_Gift_Set.webp?v=1795647933",
    "m": "Boadicea The Victorious",
@@ -7694,15 +7777,15 @@
   },
   "olfactory:boadicea-the-victorious-valiant-parfum": {
    "a": true,
-   "c": 650.0,
+   "c": 728.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/273b29d3-2204-4e97-bda7-10a53f15aeba.jpg?v=1794154795",
    "m": "Boadicea The Victorious",
-   "min": 449.0,
-   "p": 449.0,
+   "min": 439.0,
+   "p": 439.0,
    "s": "100 ml",
    "t": "Valiant parfum",
-   "tester": false,
-   "var": 40704095289403,
+   "tester": true,
+   "var": 40704095256635,
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-violet-sapphire-supercarged": {
@@ -7775,12 +7858,12 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/79453db10e766ab24f31b29f3699eea9.webp?v=1794929550",
    "m": "Bond No.9",
-   "min": 999.0,
-   "p": 999.0,
+   "min": 230.0,
+   "p": 230.0,
    "s": "100 ml",
    "t": "Bond No 9 - New York Flowers",
-   "tester": false,
-   "var": 45005109690427,
+   "tester": true,
+   "var": 45005109723195,
    "visto": "2026-11-18"
   },
   "olfactory:bond-no-9-new-york-spring-fling": {
@@ -8161,7 +8244,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:clive-christian-noble-vii-cosmos-flower-feminine-perfume": {
-   "a": true,
+   "a": false,
    "c": 580.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/MP000000009321323_1316Wx1468H_202207031558081.jpg?v=1753030985",
    "m": "Clive Christian",
@@ -8244,11 +8327,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Creed_-_Aventus_-_100ml.jpg?v=1742559851",
    "m": "Creed",
    "min": 209.0,
-   "p": 315.0,
-   "s": "100 ml",
+   "p": 229.0,
+   "s": "50 ml",
    "t": "Aventus",
    "tester": false,
-   "var": 41938317213755,
+   "var": 43910711803963,
    "visto": "2026-11-11"
   },
   "olfactory:creed-aventus-absolu-100ml": {
@@ -8712,11 +8795,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/1.100ML_b6b3b828-fb6a-45b8-9467-e29f0606f548_1080x_1.webp?v=1789147134",
    "m": "Ex Nihilo Paris",
    "min": 299.0,
-   "p": 299.0,
-   "s": "100 ml",
+   "p": 999.0,
+   "s": "50 ml",
    "t": "Collection Iconoclaste - Demon Dancer",
    "tester": false,
-   "var": 44172851216443,
+   "var": 45184979861563,
    "visto": "2026-11-11"
   },
   "olfactory:ex-nihilo-paris-collection-initiale-fleur-narcotique": {
@@ -10271,8 +10354,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/399e6538-4f25-4677-8126-d99217e8ef8f.jpg?v=1794204681",
    "m": "Liquides Imaginaires",
-   "min": 135.0,
-   "p": 183.0,
+   "min": 125.0,
+   "p": 125.0,
    "s": "100 ml",
    "t": "Liquide Gold",
    "tester": false,
@@ -10449,7 +10532,7 @@
    "visto": "2026-11-18"
   },
   "olfactory:maison-crivelli-oud-maracuja": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/4d1b63a9-3ea3-4d6b-8f1d-6105dd647353.jpg?v=1794210226",
    "m": "Maison Crivelli",
@@ -11580,7 +11663,7 @@
    "visto": "2026-11-20"
   },
   "olfactory:nishane-ani": {
-   "a": true,
+   "a": false,
    "c": 380.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/Nishane-ani.png?v=1751389979",
    "m": "Nishane",
@@ -11788,7 +11871,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:oman-luxury-caden": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Oman-Luxury-Caden-100ml-Retail-Pack.webp?v=1785857955",
    "m": "Oman Luxury",
@@ -11839,6 +11922,19 @@
    "var": 44956875653179,
    "visto": "2026-11-13"
   },
+  "olfactory:ormonde-jayne-royal-elixir-parfum": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Royalelexir.webp?v=1796230564",
+   "m": "Ormonde Jayne",
+   "min": 999.0,
+   "p": 999.0,
+   "s": "50 ml",
+   "t": "Royal Elixir Parfum",
+   "tester": false,
+   "var": 45195669274683,
+   "visto": "2026-12-04"
+  },
   "olfactory:orto-parisi-risvelium-parfum": {
    "a": false,
    "c": 0,
@@ -11879,16 +11975,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:pana-dora-forever-love": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/6cf3bb92-66d6-42f2-ad4f-793ffd5efbb7.jpg?v=1794216208",
    "m": "Pana Dora",
    "min": 149.0,
-   "p": 149.0,
+   "p": 175.0,
    "s": "100 ml",
    "t": "Forever Love",
    "tester": false,
-   "var": 43421796499515,
+   "var": 43448364892219,
    "visto": "2026-11-11"
   },
   "olfactory:pana-dora-oud-republic": {
@@ -11995,6 +12091,19 @@
    "var": 42259313688635,
    "visto": "2026-11-11"
   },
+  "olfactory:parfums-de-marly-crecy": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_5a197672-e42f-4d28-a701-9f3da93a4225.png?v=1796211470",
+   "m": "Parfums de Marly",
+   "min": 999.0,
+   "p": 999.0,
+   "s": "100 ml",
+   "t": "Crécy",
+   "tester": false,
+   "var": 45187429433403,
+   "visto": "2026-12-04"
+  },
   "olfactory:parfums-de-marly-delina": {
    "a": true,
    "c": 375.0,
@@ -12066,11 +12175,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/pdm_20_b54a3eb3-b68b-49bc-a3ac-2a57d1468090.jpg?v=1741258098",
    "m": "Parfums De Marly",
    "min": 249.0,
-   "p": 299.0,
-   "s": "200 ml",
+   "p": 249.0,
+   "s": "125 ml",
    "t": "Haltane",
    "tester": false,
-   "var": 44335069036603,
+   "var": 40897869578299,
    "visto": "2026-11-11"
   },
   "olfactory:parfums-de-marly-kalan": {
@@ -12195,12 +12304,12 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/5fe29757-0168-48b5-88ad-47cc9150e5fd.jpg?v=1794218741",
    "m": "Thameen",
-   "min": 114.0,
-   "p": 114.0,
-   "s": "100 ml",
+   "min": 82.0,
+   "p": 82.0,
+   "s": "50 ml",
    "t": "Green Pearl",
    "tester": true,
-   "var": 44914848497723,
+   "var": 43483159298107,
    "visto": "2026-11-29"
   },
   "olfactory:patiala-thameen": {
@@ -13327,11 +13436,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/T5Y-OMBRE_OC_100ML_A.jpg?v=1751437550",
    "m": "Tom Ford",
    "min": 192.0,
-   "p": 192.0,
-   "s": "150 ml",
+   "p": 999.0,
+   "s": "",
    "t": "Ombre Leather",
    "tester": false,
-   "var": 41263693889595,
+   "var": 45200389275707,
    "visto": "2026-11-11"
   },
   "olfactory:uniquee-luxury-beverly-hills-exclusive": {
@@ -13998,8 +14107,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "5a5c40a4b91a861cff684d5c250555bd2984610a",
- "ultima": "01/12 00:01",
+ "site_hash": "0e3999e5052d673034b747b736611704c0d05a37",
+ "ultima": "04/12 06:54",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
@@ -14044,6 +14153,7 @@
   "olfactory:akro-malt-edp",
   "olfactory:amouage-dia-40-woman-edp",
   "olfactory:amouage-epic-woman-56-extrait",
+  "olfactory:amouage-exceptional-extraits-collection-decision-42",
   "olfactory:amouage-exceptional-extraits-collection-interlude-53",
   "olfactory:amouage-guidance-edp",
   "olfactory:amouage-honour-woman-43-extrait",
@@ -14096,6 +14206,7 @@
   "olfactory:beso-beach-deseo",
   "olfactory:birkholz-tales-of-torino",
   "olfactory:blndr-grphy-01-jasmin-martini",
+  "olfactory:blndr-grphy-07-musk-margarita",
   "olfactory:boadicea-the-victorious-andraste",
   "olfactory:boadicea-the-victorious-ardent",
   "olfactory:boadicea-the-victorious-azrak-parfum",
@@ -14448,6 +14559,7 @@
   "olfactory:ormonde-jayne-kashmir",
   "olfactory:ormonde-jayne-montabaco-aruba",
   "olfactory:ormonde-jayne-montabaco-rio",
+  "olfactory:ormonde-jayne-royal-elixir-parfum",
   "olfactory:orto-parisi-risvelium-parfum",
   "olfactory:orto-parisi-seminalis",
   "olfactory:orto-parisi-terroni",
@@ -14460,6 +14572,7 @@
   "olfactory:parfums-de-marly-athenais",
   "olfactory:parfums-de-marly-carlisle",
   "olfactory:parfums-de-marly-castley",
+  "olfactory:parfums-de-marly-crecy",
   "olfactory:parfums-de-marly-delina",
   "olfactory:parfums-de-marly-delina-exclusif",
   "olfactory:parfums-de-marly-delina-la-rosee",
