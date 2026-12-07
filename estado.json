@@ -1,10 +1,10 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-12-06",
-  "venba": "2026-12-06"
+  "niche": "2026-12-07",
+  "venba": "2026-12-07"
  },
- "batimento": "2026-49",
+ "batimento": "2026-50",
  "cb": {
   "1": [
    "nao_vigiar",
@@ -438,6 +438,18 @@
    "parar",
    "Parfums de Marly"
   ],
+  "197": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-lucius-maximus-parfum"
+  ],
+  "198": [
+   "parar",
+   "Fragrance du Bois"
+  ],
+  "199": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-sirene-privee"
+  ],
   "2": [
    "parar",
    "Orto Parisi"
@@ -446,9 +458,61 @@
    "parar",
    "Initio"
   ],
+  "200": [
+   "parar",
+   "Fragrance du Bois"
+  ],
+  "201": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-lucius"
+  ],
+  "202": [
+   "parar",
+   "Fragrance du Bois"
+  ],
+  "203": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-sirene"
+  ],
+  "204": [
+   "parar",
+   "Fragrance du Bois"
+  ],
+  "205": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-lovers"
+  ],
+  "206": [
+   "parar",
+   "Fragrance du Bois"
+  ],
+  "207": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-brume-du-matin"
+  ],
+  "208": [
+   "parar",
+   "Fragrance du Bois"
+  ],
+  "209": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-siberian-rose"
+  ],
   "21": [
    "nao_vigiar",
    "olfactory:ormonde-jayne-montabaco-rio"
+  ],
+  "210": [
+   "parar",
+   "Fragrance du Bois"
+  ],
+  "211": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-oud-jaune-intense-edp"
+  ],
+  "212": [
+   "parar",
+   "Fragrance du Bois"
   ],
   "22": [
    "parar",
@@ -791,7 +855,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 196,
+ "cb_n": 212,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -6326,13 +6390,13 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "06/12 05:41 nenhum produto respondeu",
-  "venba": "06/12 05:40 nenhum produto respondeu (15 erros)"
+  "niche": "07/12 05:50 nenhum produto respondeu",
+  "venba": "07/12 05:49 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 25,
+  "niche": 26,
   "olfactory": 0,
-  "venba": 28
+  "venba": 29
  },
  "lojas_extra": {},
  "marcas": [
@@ -6875,7 +6939,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Sept_2026_A_Row-36.jpg?v=1791101947",
    "m": "Amouage",
    "min": 275.0,
-   "p": 359.0,
+   "p": 315.0,
    "s": "100 ml",
    "t": "Purpose - Edp",
    "tester": false,
@@ -7147,12 +7211,12 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/bdk_impadia_eau_de_parfum_100_ml_1.webp?v=1756983711",
    "m": "BDK Parfums",
-   "min": 205.0,
-   "p": 205.0,
+   "min": 189.99,
+   "p": 189.99,
    "s": "100 ml",
    "t": "Impadia",
-   "tester": false,
-   "var": 42440347811899,
+   "tester": true,
+   "var": 43104870367291,
    "visto": "2026-11-11"
   },
   "olfactory:bdk-parfums-nuit-de-sable-edp": {
@@ -7377,16 +7441,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:birkholz-tales-of-torino": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/d19b5975-6ff8-47b8-a5e1-41d611e484d3.jpg?v=1794153776",
    "m": "Birkholz",
    "min": 117.0,
-   "p": 117.0,
+   "p": 165.0,
    "s": "100 ml",
    "t": "Tales Of Torino",
-   "tester": false,
-   "var": 43284480786491,
+   "tester": true,
+   "var": 43284480819259,
    "visto": "2026-11-11"
   },
   "olfactory:blndr-grphy-01-jasmin-martini": {
@@ -7546,7 +7610,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-dragon-edp": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/5e474e41-d53a-4e4a-8f8c-080c9db7c9c6.jpg?v=1794154785",
    "m": "Boadicea The Victorious",
@@ -9210,7 +9274,7 @@
    "visto": "2026-11-29"
   },
   "olfactory:fragrance-du-bois-brume-du-matin": {
-   "a": false,
+   "a": true,
    "c": 275.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/01d62431-ba9b-485c-b4ea-3bebab3043c9.jpg?v=1794160345",
    "m": "Fragrance Du Bois",
@@ -9262,7 +9326,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-lovers": {
-   "a": false,
+   "a": true,
    "c": 320.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/E09-31.jpg?v=1786476334",
    "m": "Fragrance Du Bois",
@@ -9275,7 +9339,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-lucius": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/30313f1a-486a-43ce-b0bb-071ec1580dba-500x433.webp?v=1755083240",
    "m": "Fragrance Du Bois",
@@ -9288,7 +9352,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-lucius-maximus-parfum": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/lucius.webp?v=1781895356",
    "m": "Fragrance Du Bois",
@@ -9301,7 +9365,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-milano-edp": {
-   "a": false,
+   "a": true,
    "c": 275.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/51d42552-a988-4631-a6c2-1927808a139d.jpg?v=1794160346",
    "m": "Fragrance Du Bois",
@@ -9366,16 +9430,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-oud-jaune-intense-edp": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/oud-jaune.jpg?v=1696278375",
    "m": "Fragrance Du Bois",
    "min": 179.0,
-   "p": 259.0,
-   "s": "100 ml",
+   "p": 179.0,
+   "s": "50 ml",
    "t": "Oud Jaune Intense - Edp",
-   "tester": true,
-   "var": 40704148734011,
+   "tester": false,
+   "var": 43261979426875,
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-oud-noir-intense-edp": {
@@ -9470,7 +9534,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-siberian-rose": {
-   "a": false,
+   "a": true,
    "c": 275.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A02-65.jpg?v=1780967605",
    "m": "Fragrance Du Bois",
@@ -9483,7 +9547,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-sirene": {
-   "a": false,
+   "a": true,
    "c": 395.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/3885b9b5-b1ba-446b-8bbe-214fad0c6a1a.jpg?v=1794160347",
    "m": "Fragrance Du Bois",
@@ -9496,7 +9560,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-sirene-privee": {
-   "a": false,
+   "a": true,
    "c": 395.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/fbcab8e5-a10d-4baa-adae-764b33a05318.jpg?v=1794160347",
    "m": "Fragrance Du Bois",
@@ -11307,8 +11371,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/201e2da5-a244-41f0-a694-e85e080dfac2.jpg?v=1794210229",
    "m": "Mind Games",
-   "min": 419.99,
-   "p": 420.0,
+   "min": 219.99,
+   "p": 219.99,
    "s": "100 ml",
    "t": "Artisan Collection - Blockade",
    "tester": false,
@@ -11476,12 +11540,12 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/4b2156fa-48a8-439e-849f-0bc7090fce89.jpg?v=1794210230",
    "m": "Mind Games",
-   "min": 419.0,
-   "p": 419.0,
+   "min": 400.0,
+   "p": 400.0,
    "s": "100 ml",
    "t": "Soulmate Collection - French Defense",
-   "tester": false,
-   "var": 41832953413691,
+   "tester": true,
+   "var": 42366661296187,
    "visto": "2026-11-11"
   },
   "olfactory:mind-games-soulmate-collection-gambit-100ml": {
@@ -14176,8 +14240,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "e77894a4c56a5b4e06f3ccb9faeba395cade7360",
- "ultima": "06/12 05:42",
+ "site_hash": "fe7487cabd647e9f7f1f428c0c276258b40af117",
+ "ultima": "07/12 05:50",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
