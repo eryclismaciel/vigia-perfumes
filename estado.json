@@ -1,8 +1,8 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-12-07",
-  "venba": "2026-12-07"
+  "niche": "2026-12-08",
+  "venba": "2026-12-08"
  },
  "batimento": "2026-50",
  "cb": {
@@ -1021,7 +1021,6 @@
    "agonist-say-yes-perfume",
    "agonist-solaris-perfume",
    "agonist-white-lies-perfume",
-   "agonist-wind-rose",
    "agonist-wind-rose-perfume",
    "ajmal-amber-cashmere-musc",
    "ajmal-amber-incense-wood",
@@ -6390,13 +6389,13 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "07/12 05:50 nenhum produto respondeu",
-  "venba": "07/12 05:49 nenhum produto respondeu (15 erros)"
+  "niche": "08/12 05:06 nenhum produto respondeu",
+  "venba": "08/12 05:05 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 26,
+  "niche": 27,
   "olfactory": 0,
-  "venba": 29
+  "venba": 30
  },
  "lojas_extra": {},
  "marcas": [
@@ -7571,7 +7570,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-consort": {
-   "a": true,
+   "a": false,
    "c": 495.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B06-21.jpg?v=1779150106",
    "m": "Boadicea The Victorious",
@@ -9326,7 +9325,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-lovers": {
-   "a": true,
+   "a": false,
    "c": 320.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/E09-31.jpg?v=1786476334",
    "m": "Fragrance Du Bois",
@@ -11003,7 +11002,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:matiere-premiere-vanilla-powder-1": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/C07-7.jpg?v=1781362076",
    "m": "Matiere Premiere",
@@ -14240,8 +14239,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "fe7487cabd647e9f7f1f428c0c276258b40af117",
- "ultima": "07/12 05:50",
+ "site_hash": "50b6c2e9255208a4c66598527220a53e679006a4",
+ "ultima": "08/12 05:06",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
