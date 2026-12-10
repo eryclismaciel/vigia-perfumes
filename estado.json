@@ -1,8 +1,8 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-12-09",
-  "venba": "2026-12-09"
+  "niche": "2026-12-10",
+  "venba": "2026-12-10"
  },
  "batimento": "2026-50",
  "cb": {
@@ -582,13 +582,77 @@
    "parar",
    "Parfums de Marly"
   ],
+  "229": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-sirene-privee"
+  ],
   "23": [
    "nao_vigiar",
    "olfactory:ormonde-jayne-montabaco-aruba"
   ],
+  "230": [
+   "parar",
+   "Fragrance du Bois"
+  ],
+  "231": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-sirene"
+  ],
+  "232": [
+   "parar",
+   "Fragrance du Bois"
+  ],
+  "233": [
+   "nao_vigiar",
+   "olfactory:roja-sweetie-aoud-parfum"
+  ],
+  "234": [
+   "parar",
+   "Roja Parfums"
+  ],
+  "235": [
+   "nao_vigiar",
+   "olfactory:roja-parfums-elysium-eau-intense-pour-homme"
+  ],
+  "236": [
+   "parar",
+   "Roja Parfums"
+  ],
+  "237": [
+   "nao_vigiar",
+   "olfactory:memo-paris-zante"
+  ],
+  "238": [
+   "parar",
+   "Memo Paris"
+  ],
+  "239": [
+   "nao_vigiar",
+   "olfactory:goldfield-and-banks-tales-of-amber"
+  ],
   "24": [
    "parar",
    "Ormonde Jayne"
+  ],
+  "240": [
+   "parar",
+   "Goldfield & Banks"
+  ],
+  "241": [
+   "nao_vigiar",
+   "olfactory:matiere-premiere-radical-rose-extrait"
+  ],
+  "242": [
+   "parar",
+   "Matiere Premiere"
+  ],
+  "243": [
+   "nao_vigiar",
+   "olfactory:ella-k-musc-k"
+  ],
+  "244": [
+   "parar",
+   "Ella K"
   ],
   "25": [
    "nao_vigiar",
@@ -919,7 +983,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 228,
+ "cb_n": 244,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -6453,13 +6517,13 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "09/12 02:27 nenhum produto respondeu",
-  "venba": "09/12 02:26 nenhum produto respondeu (15 erros)"
+  "niche": "10/12 05:32 nenhum produto respondeu",
+  "venba": "10/12 05:31 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 28,
+  "niche": 29,
   "olfactory": 0,
-  "venba": 31
+  "venba": 32
  },
  "lojas_extra": {},
  "marcas": [
@@ -6984,7 +7048,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:amouage-purpose-50": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Purpose-50-By-Amouage-Extrait-De-Parfum.webp?v=1794481807",
    "m": "Amouage",
@@ -7183,8 +7247,8 @@
    "c": 230.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/c1f7be9a-4c23-4ad4-b5ef-62a002d3b8b6.jpg?v=1794153770",
    "m": "BDK Parfums",
-   "min": 145.0,
-   "p": 145.0,
+   "min": 135.0,
+   "p": 135.0,
    "s": "100 ml",
    "t": "BDK - Ambre Safrano",
    "tester": false,
@@ -7482,8 +7546,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/0699d464-b226-4cb5-98f4-c8338254ba9e.jpg?v=1794153771",
    "m": "BDK Parfums",
-   "min": 199.0,
-   "p": 199.0,
+   "min": 179.0,
+   "p": 179.0,
    "s": "100 ml",
    "t": "BDK - Pas ce soir extrait",
    "tester": true,
@@ -7742,8 +7806,8 @@
    "c": 295.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/d11f63b9-e2b1-4994-9700-9d83bd555e10.jpg?v=1794154787",
    "m": "Boadicea The Victorious",
-   "min": 159.0,
-   "p": 159.0,
+   "min": 135.0,
+   "p": 135.0,
    "s": "100 ml",
    "t": "Glorious parfum",
    "tester": false,
@@ -8479,16 +8543,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:clive-christian-noble-xxi-art-deco-blonde-amber": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/OLFACTORY_E-25.jpg?v=1793193988",
    "m": "Clive Christian",
    "min": 335.0,
-   "p": 335.0,
+   "p": 349.0,
    "s": "50 ml",
    "t": "Noble Xxi Art Deco Blonde Amber",
-   "tester": true,
-   "var": 41745957814331,
+   "tester": false,
+   "var": 41365403598907,
    "visto": "2026-11-11"
   },
   "olfactory:clive-christian-original-collection-no1-feminine": {
@@ -8743,8 +8807,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/20230605_MuscK_Neue_Packshots_1400x14002_1bbc530f-df13-41c6-94e6-99370d06b9f9.png?v=1753643871",
    "m": "Ella K",
-   "min": 169.99,
-   "p": 169.99,
+   "min": 159.99,
+   "p": 159.99,
    "s": "100 ml",
    "t": "Musc K",
    "tester": false,
@@ -9519,16 +9583,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-oud-rose-intense": {
-   "a": true,
-   "c": 0,
+   "a": false,
+   "c": 342.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/c64751b3-4022-4489-ad70-e290cd140986.jpg?v=1794160346",
    "m": "Fragrance Du Bois",
    "min": 189.0,
-   "p": 189.0,
+   "p": 299.0,
    "s": "50 ml",
    "t": "Oud Rose Intense",
-   "tester": false,
-   "var": 41363876118587,
+   "tester": true,
+   "var": 42588160819259,
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-parisian-oud-edp": {
@@ -9614,8 +9678,8 @@
    "c": 395.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/3885b9b5-b1ba-446b-8bbe-214fad0c6a1a.jpg?v=1794160347",
    "m": "Fragrance Du Bois",
-   "min": 175.0,
-   "p": 179.0,
+   "min": 169.0,
+   "p": 169.0,
    "s": "75 ml",
    "t": "Sirene",
    "tester": false,
@@ -9627,8 +9691,8 @@
    "c": 395.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/fbcab8e5-a10d-4baa-adae-764b33a05318.jpg?v=1794160347",
    "m": "Fragrance Du Bois",
-   "min": 185.0,
-   "p": 185.0,
+   "min": 175.0,
+   "p": 175.0,
    "s": "75 ml",
    "t": "Sirene Privee",
    "tester": false,
@@ -9770,8 +9834,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/D12-6.jpg?v=1786347605",
    "m": "Goldfield & Banks",
-   "min": 149.0,
-   "p": 159.0,
+   "min": 145.0,
+   "p": 145.0,
    "s": "100 ml",
    "t": "Goldfield and Banks - Tales of Amber",
    "tester": false,
@@ -10260,7 +10324,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:initio-wild-rush": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Schermafbeelding-2026-04-02-210306_clipped_rev_1.jpg?v=1776526214",
    "m": "Initio",
@@ -10702,16 +10766,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:maison-crivelli-hibiscus-mahajad": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/9321124b-9bfc-4033-b3e5-7e12cc9203f6.jpg?v=1794210225",
    "m": "Maison Crivelli",
    "min": 299.0,
-   "p": 299.0,
-   "s": "50 ml",
+   "p": 399.0,
+   "s": "100 ml",
    "t": "Hibiscus Mahajad",
    "tester": false,
-   "var": 42162526945339,
+   "var": 42162526978107,
    "visto": "2026-11-11"
   },
   "olfactory:maison-crivelli-musc-nurasana": {
@@ -10862,8 +10926,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/C07-16.jpg?v=1786558549",
    "m": "Maison Francis Kurkdjian",
-   "min": 389.0,
-   "p": 407.0,
+   "min": 359.0,
+   "p": 359.0,
    "s": "200 ml",
    "t": "Gentle Fluidity Gold",
    "tester": false,
@@ -11031,8 +11095,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Square_MP_Radical_EXTRAIT_100ml-packshot.jpg?v=1742384457",
    "m": "Matiere Premiere",
-   "min": 279.0,
-   "p": 289.0,
+   "min": 269.0,
+   "p": 269.0,
    "s": "100 ml",
    "t": "Radical Rose Extrait",
    "tester": false,
@@ -11144,7 +11208,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:memo-paris-flam-abu-dhabi": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/abu-dhabi-75ml-eau-de-parfum-867.webp?v=1759243596",
    "m": "Memo Paris",
@@ -11291,8 +11355,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/o.109058.jpg?v=1776992502",
    "m": "Memo Paris",
-   "min": 139.0,
-   "p": 139.0,
+   "min": 135.0,
+   "p": 135.0,
    "s": "75 ml",
    "t": "Zante",
    "tester": false,
@@ -11461,11 +11525,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/a143ab8a-577c-4fb4-a8ad-0c4d6198ae7f.jpg?v=1794210231",
    "m": "Mind Games",
    "min": 219.0,
-   "p": 408.0,
+   "p": 219.99,
    "s": "100 ml",
    "t": "Artisan Collection - J'Adoube",
-   "tester": true,
-   "var": 42366661099579,
+   "tester": false,
+   "var": 41832953348155,
    "visto": "2026-11-11"
   },
   "olfactory:mind-games-caissa": {
@@ -11500,7 +11564,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A02-55.jpg?v=1780966931",
    "m": "Mind Games",
    "min": 189.99,
-   "p": 219.0,
+   "p": 199.0,
    "s": "100 ml",
    "t": "Checkmate",
    "tester": false,
@@ -11512,8 +11576,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/mindgames_5.jpg?v=1738363221",
    "m": "Mind Games",
-   "min": 209.0,
-   "p": 209.0,
+   "min": 199.0,
+   "p": 199.0,
    "s": "100 ml",
    "t": "Gardez",
    "tester": false,
@@ -11603,12 +11667,12 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/4b2156fa-48a8-439e-849f-0bc7090fce89.jpg?v=1794210230",
    "m": "Mind Games",
-   "min": 400.0,
-   "p": 400.0,
+   "min": 225.0,
+   "p": 225.0,
    "s": "100 ml",
    "t": "Soulmate Collection - French Defense",
-   "tester": true,
-   "var": 42366661296187,
+   "tester": false,
+   "var": 41832953413691,
    "visto": "2026-11-11"
   },
   "olfactory:mind-games-soulmate-collection-gambit-100ml": {
@@ -13228,8 +13292,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/7__Bulk11_1000pxOLFACTORYFACTORYLLC.png?v=1782900637",
    "m": "Roja Parfums",
-   "min": 155.0,
-   "p": 155.0,
+   "min": 145.0,
+   "p": 145.0,
    "s": "100 ml",
    "t": "Elysium Eau Intense Pour Homme - EDP",
    "tester": false,
@@ -13306,8 +13370,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/1000pxOLFACTORYFACTORYLLC_8.png?v=1782902361",
    "m": "Roja Parfums",
-   "min": 199.0,
-   "p": 199.0,
+   "min": 189.0,
+   "p": 189.0,
    "s": "50 ml",
    "t": "Sweetie Aoud Parfum",
    "tester": false,
@@ -14303,8 +14367,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "eb84e3ce63fa45c714d09a22a016bde221758521",
- "ultima": "09/12 02:28",
+ "site_hash": "2d633ad44516f7e63c77852bd9f059738ab55364",
+ "ultima": "10/12 05:32",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
