@@ -1,10 +1,10 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-12-12",
-  "venba": "2026-12-12"
+  "niche": "2026-12-14",
+  "venba": "2026-12-14"
  },
- "batimento": "2026-50",
+ "batimento": "2026-51",
  "cb": {
   "1": [
    "nao_vigiar",
@@ -654,13 +654,77 @@
    "parar",
    "Ella K"
   ],
+  "245": [
+   "nao_vigiar",
+   "olfactory:amouage-exceptional-extraits-collection-decision-42"
+  ],
+  "246": [
+   "parar",
+   "Amouage"
+  ],
+  "247": [
+   "nao_vigiar",
+   "olfactory:parfums-de-marly-crecy"
+  ],
+  "248": [
+   "parar",
+   "Parfums de Marly"
+  ],
+  "249": [
+   "nao_vigiar",
+   "olfactory:blndr-grphy-07-musk-margarita"
+  ],
   "25": [
    "nao_vigiar",
    "olfactory:micallef-gntonic-virgin-100ml-tester"
   ],
+  "250": [
+   "parar",
+   "Blndr Grphy"
+  ],
+  "251": [
+   "nao_vigiar",
+   "olfactory:maison-crivelli-musc-nurasana"
+  ],
+  "252": [
+   "parar",
+   "Maison Crivelli"
+  ],
+  "253": [
+   "nao_vigiar",
+   "olfactory:ex-nihilo-paris-collection-iconoclaste-demon-dancer"
+  ],
+  "254": [
+   "parar",
+   "Ex Nihilo"
+  ],
+  "255": [
+   "nao_vigiar",
+   "olfactory:parfums-de-marly-pegasus-exclusif"
+  ],
+  "256": [
+   "parar",
+   "Parfums de Marly"
+  ],
+  "257": [
+   "nao_vigiar",
+   "olfactory:parfums-de-marly-delina-exclusif"
+  ],
+  "258": [
+   "parar",
+   "Parfums de Marly"
+  ],
+  "259": [
+   "nao_vigiar",
+   "olfactory:reinvented-pheromones-extrait-de-parfum"
+  ],
   "26": [
    "parar",
    "M. Micallef"
+  ],
+  "260": [
+   "parar",
+   "Reinvented"
   ],
   "27": [
    "nao_vigiar",
@@ -983,7 +1047,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 244,
+ "cb_n": 260,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -6517,14 +6581,14 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "12/12 07:04 nenhum produto respondeu",
+  "niche": "14/12 04:00 nenhum produto respondeu",
   "olfactory": "12/12 07:04 HTTP 403 em /products.json",
-  "venba": "12/12 07:04 nenhum produto respondeu (15 erros)"
+  "venba": "14/12 03:59 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 30,
-  "olfactory": 1,
-  "venba": 33
+  "niche": 31,
+  "olfactory": 0,
+  "venba": 34
  },
  "lojas_extra": {},
  "marcas": [
@@ -6906,7 +6970,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:amouage-exceptional-extraits-collection-decision-42": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_1574b6cd-74d9-43b3-b14d-193a90128ffe.png?v=1796211472",
    "m": "Amouage",
@@ -6919,7 +6983,7 @@
    "visto": "2026-12-04"
   },
   "olfactory:amouage-exceptional-extraits-collection-interlude-53": {
-   "a": false,
+   "a": true,
    "c": 520.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/amouage.jpg?v=1752672799",
    "m": "Amouage",
@@ -6958,7 +7022,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:amouage-interlude-man": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/5d2f924e-d5e9-44de-9798-5f8fd6f84244.jpg?v=1794150195",
    "m": "Amouage",
@@ -6971,7 +7035,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:amouage-jubilation-40-man-extrait-de-parfum": {
-   "a": false,
+   "a": true,
    "c": 520.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/5b28f8c3-f9c4-418d-8c8b-13d93f99a43a.jpg?v=1794150195",
    "m": "Amouage",
@@ -7023,7 +7087,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:amouage-opus-xiii-silver-oud-edp": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/AGE121PER00129.webp?v=1752672514",
    "m": "Amouage",
@@ -7049,16 +7113,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:amouage-purpose-50": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Purpose-50-By-Amouage-Extrait-De-Parfum.webp?v=1794481807",
    "m": "Amouage",
-   "min": 449.0,
-   "p": 449.0,
+   "min": 419.0,
+   "p": 419.0,
    "s": "100 ml",
    "t": "Purpose 50",
-   "tester": true,
-   "var": 42196408827963,
+   "tester": false,
+   "var": 42080792313915,
    "visto": "2026-11-11"
   },
   "olfactory:amouage-purpose-edp": {
@@ -7093,11 +7157,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/6fe37f64-1468-49b4-90c5-cc9bf956b796.jpg?v=1794150200",
    "m": "Amouage",
    "min": 332.0,
-   "p": 332.0,
+   "p": 399.0,
    "s": "100 ml",
    "t": "The Essences - Remain",
-   "tester": true,
-   "var": 44875478204475,
+   "tester": false,
+   "var": 43810211692603,
    "visto": "2026-11-11"
   },
   "olfactory:amouage-the-library-collection-opus-xvi-timber": {
@@ -7335,16 +7399,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:bdk-parfums-impadia": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/bdk_impadia_eau_de_parfum_100_ml_1.webp?v=1756983711",
    "m": "BDK Parfums",
    "min": 189.99,
-   "p": 189.99,
+   "p": 205.0,
    "s": "100 ml",
    "t": "Impadia",
-   "tester": true,
-   "var": 43104870367291,
+   "tester": false,
+   "var": 42440347811899,
    "visto": "2026-11-11"
   },
   "olfactory:bdk-parfums-nuit-de-sable-edp": {
@@ -7595,7 +7659,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:blndr-grphy-07-musk-margarita": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_a9e043b6-673b-474d-bfca-726339e9ec1b.png?v=1796211469",
    "m": "Blndr Grphy",
@@ -7673,7 +7737,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-bodacious": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/1d79ae47-f2bb-4a5e-ab68-851b0bc526b3.jpg?v=1794154784",
    "m": "Boadicea The Victorious",
@@ -7777,16 +7841,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-envious-edp": {
-   "a": true,
-   "c": 495.0,
+   "a": false,
+   "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/99e606c3-c89b-4b4d-a26b-946243a18085.jpg?v=1794154786",
    "m": "Boadicea The Victorious",
    "min": 179.99,
-   "p": 179.99,
+   "p": 199.0,
    "s": "100 ml",
    "t": "Envious Edp",
-   "tester": false,
-   "var": 40704181665851,
+   "tester": true,
+   "var": 40704181633083,
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-eternal-sapphires": {
@@ -7829,16 +7893,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-heroine": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/795bc393-7f11-4793-ac23-f80b2ba30622.jpg?v=1794154789",
    "m": "Boadicea The Victorious",
    "min": 185.0,
-   "p": 185.0,
+   "p": 199.0,
    "s": "100 ml",
    "t": "Heroine",
-   "tester": true,
-   "var": 41722661961787,
+   "tester": false,
+   "var": 42025321922619,
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-imperial-parfum": {
@@ -8037,16 +8101,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-valiant-parfum": {
-   "a": true,
-   "c": 728.0,
+   "a": false,
+   "c": 633.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/273b29d3-2204-4e97-bda7-10a53f15aeba.jpg?v=1794154795",
    "m": "Boadicea The Victorious",
    "min": 439.0,
-   "p": 465.0,
+   "p": 545.0,
    "s": "100 ml",
    "t": "Valiant parfum",
    "tester": true,
-   "var": 40704095256635,
+   "var": 40704095223867,
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-violet-sapphire-supercarged": {
@@ -8310,7 +8374,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:byredo-parfums-absolu-collection-bal-dafrique": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/86656da5-36cd-45a4-bbc2-bad311faa6ac.jpg?v=1757095047",
    "m": "Byredo",
@@ -8366,8 +8430,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/0065201826_1_full_no.webp?v=1755171288",
    "m": "Byredo",
-   "min": 169.0,
-   "p": 169.0,
+   "min": 165.0,
+   "p": 165.0,
    "s": "100 ml",
    "t": "Parfums - Desert Dawn",
    "tester": false,
@@ -8518,7 +8582,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:clive-christian-noble-vii-rock-rose": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_f0dcfa20-484e-4fc3-a082-2ed9c3427da2.png?v=1753031589",
    "m": "Clive Christian",
@@ -8653,11 +8717,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/bc8488a9da6a4466234a87a47f929f4d.avif?v=1789146943",
    "m": "Creed",
    "min": 305.0,
-   "p": 305.0,
-   "s": "50 ml",
+   "p": 409.0,
+   "s": "100 ml",
    "t": "Iris Debonair",
    "tester": false,
-   "var": 44172835717179,
+   "var": 44172835684411,
    "visto": "2026-11-11"
   },
   "olfactory:creed-millesime-imperial": {
@@ -9051,16 +9115,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:ex-nihilo-paris-collection-iconoclaste-demon-dancer": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/1.100ML_b6b3b828-fb6a-45b8-9467-e29f0606f548_1080x_1.webp?v=1789147134",
    "m": "Ex Nihilo Paris",
-   "min": 299.0,
-   "p": 299.0,
-   "s": "100 ml",
+   "min": 225.0,
+   "p": 225.0,
+   "s": "50 ml",
    "t": "Collection Iconoclaste - Demon Dancer",
    "tester": false,
-   "var": 44172851216443,
+   "var": 45184979861563,
    "visto": "2026-11-11"
   },
   "olfactory:ex-nihilo-paris-collection-initiale-fleur-narcotique": {
@@ -9350,7 +9414,7 @@
    "visto": "2026-11-29"
   },
   "olfactory:filippo-sorcinelli-notre-dame-15-4-2019-extrait-de-parfum": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/ERow2026-9.jpg?v=1791474837",
    "m": "Filippo Sorcinelli",
@@ -9402,7 +9466,7 @@
    "visto": "2026-11-29"
   },
   "olfactory:fragrance-du-bois-brume-du-matin": {
-   "a": true,
+   "a": false,
    "c": 275.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/01d62431-ba9b-485c-b4ea-3bebab3043c9.jpg?v=1794160345",
    "m": "Fragrance Du Bois",
@@ -9493,7 +9557,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-milano-edp": {
-   "a": true,
+   "a": false,
    "c": 275.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/51d42552-a988-4631-a6c2-1927808a139d.jpg?v=1794160346",
    "m": "Fragrance Du Bois",
@@ -9662,7 +9726,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-siberian-rose": {
-   "a": true,
+   "a": false,
    "c": 275.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A02-65.jpg?v=1780967605",
    "m": "Fragrance Du Bois",
@@ -10238,8 +10302,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A06-33.jpg?v=1787215424",
    "m": "Initio",
-   "min": 209.0,
-   "p": 209.0,
+   "min": 199.0,
+   "p": 199.0,
    "s": "90 ml",
    "t": "Oud For Greatness",
    "tester": false,
@@ -10290,8 +10354,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/364981b9-d3f2-464f-9cc0-b8a95ab464ac.jpg?v=1794160350",
    "m": "Initio",
-   "min": 179.0,
-   "p": 179.0,
+   "min": 168.0,
+   "p": 168.0,
    "s": "90 ml",
    "t": "Parfums Prives - Power Self",
    "tester": false,
@@ -10325,7 +10389,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:initio-wild-rush": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Schermafbeelding-2026-04-02-210306_clipped_rev_1.jpg?v=1776526214",
    "m": "Initio",
@@ -10633,7 +10697,7 @@
    "s": "50 ml",
    "t": "Cherry Ink",
    "tester": true,
-   "var": 43777059127355,
+   "var": 45150363615291,
    "visto": "2026-11-11"
   },
   "olfactory:lorenzo-pazzaglia-foresta-magica-50-ml": {
@@ -10641,8 +10705,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/f5e8f201-7078-4969-bc66-675da35557fd.jpg?v=1794210221",
    "m": "Lorenzo Pazzaglia",
-   "min": 119.0,
-   "p": 139.0,
+   "min": 109.0,
+   "p": 109.0,
    "s": "50 ml",
    "t": "Foresta Magica",
    "tester": false,
@@ -10654,8 +10718,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/ERow2026-32.jpg?v=1791479694",
    "m": "Lorenzo Pazzaglia",
-   "min": 125.0,
-   "p": 125.0,
+   "min": 109.0,
+   "p": 109.0,
    "s": "50 ml",
    "t": "Green Island",
    "tester": false,
@@ -10667,8 +10731,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/9e35f429-567d-429d-a3f5-5299de061345.jpg?v=1794210223",
    "m": "Lorenzo Pazzaglia",
-   "min": 119.0,
-   "p": 135.0,
+   "min": 109.0,
+   "p": 109.0,
    "s": "50 ml",
    "t": "Vesuviuur",
    "tester": false,
@@ -10745,8 +10809,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/6c290743-e369-4e5b-be54-6bb10f13da55.jpg?v=1794210224",
    "m": "Maison Crivelli",
-   "min": 209.0,
-   "p": 209.0,
+   "min": 199.0,
+   "p": 199.0,
    "s": "50 ml",
    "t": "Ambre chromatique",
    "tester": false,
@@ -10780,12 +10844,12 @@
    "visto": "2026-11-11"
   },
   "olfactory:maison-crivelli-musc-nurasana": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/maison_crivelli_musc_nurasana_extrait_de_parfum_50_ml_1.jpg?v=1794925362",
    "m": "Maison Crivelli",
    "min": 339.0,
-   "p": 399.0,
+   "p": 349.0,
    "s": "100 ml",
    "t": "Musc Nurasana",
    "tester": false,
@@ -10940,12 +11004,12 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/gentle-fluidity-silver-eau-de-parfum-by-maison-francis-kurkdjian_2400x_d9fe87c6-a5a5-4380-9398-e67acec5b22c.jpg?v=1758375424",
    "m": "Maison Francis Kurkdjian",
-   "min": 225.0,
-   "p": 399.99,
-   "s": "200 ml",
+   "min": 215.0,
+   "p": 215.0,
+   "s": "70 ml",
    "t": "Gentle Fluidity Silver",
    "tester": false,
-   "var": 41228954599483,
+   "var": 40703950913595,
    "visto": "2026-11-11"
   },
   "olfactory:maison-francis-kurkdjian-grand-soir": {
@@ -11084,7 +11148,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/F02-17.jpg?v=1779290574",
    "m": "Matiere Premiere",
    "min": 169.0,
-   "p": 199.99,
+   "p": 189.99,
    "s": "100 ml",
    "t": "French Flower",
    "tester": false,
@@ -11131,7 +11195,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:matiere-premiere-vanilla-powder-1": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/C07-7.jpg?v=1781362076",
    "m": "Matiere Premiere",
@@ -11369,8 +11433,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Sept2026DRow-60.jpg?v=1792370849",
    "m": "Mes Bisous",
-   "min": 159.0,
-   "p": 159.0,
+   "min": 149.0,
+   "p": 149.0,
    "s": "100 ml",
    "t": "Crumble Me Softly",
    "tester": false,
@@ -11500,7 +11564,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/201e2da5-a244-41f0-a694-e85e080dfac2.jpg?v=1794210229",
    "m": "Mind Games",
    "min": 219.99,
-   "p": 225.0,
+   "p": 224.0,
    "s": "100 ml",
    "t": "Artisan Collection - Blockade - Extrait De Parfum",
    "tester": false,
@@ -11551,8 +11615,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A01-1.jpg?v=1778862874",
    "m": "Mind Games",
-   "min": 199.99,
-   "p": 199.99,
+   "min": 189.0,
+   "p": 189.0,
    "s": "100 ml",
    "t": "Castling",
    "tester": false,
@@ -11668,8 +11732,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/4b2156fa-48a8-439e-849f-0bc7090fce89.jpg?v=1794210230",
    "m": "Mind Games",
-   "min": 225.0,
-   "p": 225.0,
+   "min": 224.0,
+   "p": 224.0,
    "s": "100 ml",
    "t": "Soulmate Collection - French Defense",
    "tester": false,
@@ -11755,12 +11819,12 @@
    "visto": "2026-11-11"
   },
   "olfactory:mp-pm6": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/F02-13.jpg?v=1779290349",
    "m": "Matiere Premiere",
-   "min": 189.0,
-   "p": 189.0,
+   "min": 179.0,
+   "p": 179.0,
    "s": "100 ml",
    "t": "Parisian Musc - EDP",
    "tester": false,
@@ -11876,8 +11940,8 @@
    "c": 185.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B02-23.jpg?v=1779117815",
    "m": "Nasomatto",
-   "min": 109.0,
-   "p": 109.0,
+   "min": 98.0,
+   "p": 98.0,
    "s": "30 ml",
    "t": "Sadonaso",
    "tester": false,
@@ -12223,16 +12287,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:orto-parisi-terroni": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B01-10.jpg?v=1779115804",
    "m": "Orto Parisi",
    "min": 116.0,
-   "p": 119.0,
+   "p": 125.0,
    "s": "50 ml",
    "t": "Terroni",
-   "tester": true,
-   "var": 41808178479163,
+   "tester": false,
+   "var": 40703977914427,
    "visto": "2026-11-11"
   },
   "olfactory:pana-dora-forever-love": {
@@ -12305,8 +12369,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/05-27-12.jpg?v=1780130084",
    "m": "Parfums De Marly",
-   "min": 215.0,
-   "p": 215.0,
+   "min": 213.98,
+   "p": 213.98,
    "s": "125 ml",
    "t": "Althair",
    "tester": false,
@@ -12353,7 +12417,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:parfums-de-marly-crecy": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_5a197672-e42f-4d28-a701-9f3da93a4225.png?v=1796211470",
    "m": "Parfums de Marly",
@@ -12379,7 +12443,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:parfums-de-marly-delina-exclusif": {
-   "a": false,
+   "a": true,
    "c": 395.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A06-5.jpg?v=1765000822",
    "m": "Parfums De Marly",
@@ -12422,8 +12486,8 @@
    "c": 345.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A04-10.jpg?v=1764746339",
    "m": "Parfums De Marly",
-   "min": 205.0,
-   "p": 209.99,
+   "min": 199.99,
+   "p": 199.99,
    "s": "125 ml",
    "t": "Greenley",
    "tester": false,
@@ -12474,8 +12538,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/E09-17.jpg?v=1780132043",
    "m": "Parfums De Marly",
-   "min": 225.0,
-   "p": 225.0,
+   "min": 215.0,
+   "p": 215.0,
    "s": "125 ml",
    "t": "Layton Exclusif",
    "tester": true,
@@ -12483,7 +12547,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:parfums-de-marly-meliora": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/E09-2.jpg?v=1780129578",
    "m": "Parfums De Marly",
@@ -12509,29 +12573,29 @@
    "visto": "2026-11-11"
   },
   "olfactory:parfums-de-marly-pegasus-exclusif": {
-   "a": false,
-   "c": 430.0,
+   "a": true,
+   "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/PDMSamples2026-1.jpg?v=1791914859",
    "m": "Parfums De Marly",
-   "min": 209.0,
-   "p": 209.0,
-   "s": "125 ml",
+   "min": 204.0,
+   "p": 204.0,
+   "s": "75 ml",
    "t": "Pegasus Exclusif",
    "tester": false,
-   "var": 40999949598779,
+   "var": 41078040789051,
    "visto": "2026-11-11"
   },
   "olfactory:parfums-de-marly-perseus": {
    "a": true,
-   "c": 365.0,
+   "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A07-7.jpg?v=1765003695",
    "m": "Parfums De Marly",
    "min": 175.0,
-   "p": 175.0,
+   "p": 199.0,
    "s": "125 ml",
    "t": "Perseus",
-   "tester": false,
-   "var": 41694065262651,
+   "tester": true,
+   "var": 41694065328187,
    "visto": "2026-11-11"
   },
   "olfactory:parfums-de-marly-sedley": {
@@ -12539,8 +12603,8 @@
    "c": 345.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/pdm_25.jpg?v=1741258639",
    "m": "Parfums De Marly",
-   "min": 219.0,
-   "p": 225.0,
+   "min": 209.0,
+   "p": 209.0,
    "s": "125 ml",
    "t": "Sedley",
    "tester": false,
@@ -12886,7 +12950,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:reinvented-pheromones-extrait-de-parfum": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/3de0e8_c38510566186429596457e489c84ae6a_mv2.jpg?v=1778878768",
    "m": "Reinvented",
@@ -12981,8 +13045,8 @@
    "c": 400.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/6e3319b8-4b4c-4dab-8af2-78b4a66ef027.jpg?v=1794216229",
    "m": "Roja Parfums",
-   "min": 195.0,
-   "p": 195.0,
+   "min": 189.99,
+   "p": 189.99,
    "s": "100 ml",
    "t": "Burlington 1819 - EDP",
    "tester": false,
@@ -13059,8 +13123,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/22__Bulk13_1000pxOLFACTORYFACTORYLLC.png?v=1782900727",
    "m": "Roja Parfums",
-   "min": 149.99,
-   "p": 149.99,
+   "min": 139.99,
+   "p": 139.99,
    "s": "100 ml",
    "t": "Roja - Elysium Noir Pour Homme - EDP",
    "tester": false,
@@ -13528,7 +13592,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B02-25.jpg?v=1779117902",
    "m": "Stephane Humbert Lucas",
    "min": 149.0,
-   "p": 163.0,
+   "p": 149.0,
    "s": "50 ml",
    "t": "Snake Collection Venom Incarnat Edp",
    "tester": false,
@@ -13562,16 +13626,16 @@
    "visto": "2026-11-29"
   },
   "olfactory:thameen-carved-oud-extrait-de-parfum": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/46aa45e9-4178-4955-8239-8c2eb0897cc4_4f917df5-0282-4895-b6db-bcf309c1286f.jpg?v=1794218740",
    "m": "Thameen",
    "min": 160.0,
-   "p": 160.0,
+   "p": 179.0,
    "s": "100 ml",
    "t": "Carved Oud Extrait De Parfum",
-   "tester": true,
-   "var": 44914848464955,
+   "tester": false,
+   "var": 43058217353275,
    "visto": "2026-11-11"
   },
   "olfactory:thameen-constellation-diamond": {
@@ -13670,8 +13734,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_76133ffa-1698-4f78-935e-e9493c4b9afd.png?v=1795881871",
    "m": "Tom Ford",
-   "min": 125.0,
-   "p": 125.0,
+   "min": 82.0,
+   "p": 82.0,
    "s": "100 ml",
    "t": "Black Orchid EDT",
    "tester": false,
@@ -14047,8 +14111,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/gallery-fierezza-eau-de-parfum-100ml.webp?v=1795015463",
    "m": "Xerjoff",
-   "min": 295.0,
-   "p": 295.0,
+   "min": 275.0,
+   "p": 275.0,
    "s": "100 ml",
    "t": "Fierezza",
    "tester": false,
@@ -14138,8 +14202,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/C09-8.jpg?v=1781251408",
    "m": "Xerjoff",
-   "min": 125.0,
-   "p": 125.0,
+   "min": 115.0,
+   "p": 115.0,
    "s": "100 ml",
    "t": "Lira",
    "tester": true,
@@ -14368,8 +14432,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "0f899dcf872470d34b8b232694e54619fc5e8165",
- "ultima": "12/12 07:04",
+ "site_hash": "afa79e41f1354d8a002e504fc0322916e9f8f9ec",
+ "ultima": "14/12 04:01",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
