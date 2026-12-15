@@ -1,8 +1,8 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-12-14",
-  "venba": "2026-12-14"
+  "niche": "2026-12-15",
+  "venba": "2026-12-15"
  },
  "batimento": "2026-51",
  "cb": {
@@ -726,9 +726,65 @@
    "parar",
    "Reinvented"
   ],
+  "261": [
+   "nao_vigiar",
+   "olfactory:mancera-instant-crush"
+  ],
+  "262": [
+   "parar",
+   "Mancera"
+  ],
+  "263": [
+   "nao_vigiar",
+   "olfactory:maison-crivelli-musc-nurasana"
+  ],
+  "264": [
+   "parar",
+   "Maison Crivelli"
+  ],
+  "265": [
+   "nao_vigiar",
+   "olfactory:roja-diaghilev"
+  ],
+  "266": [
+   "parar",
+   "Roja Parfums"
+  ],
+  "267": [
+   "nao_vigiar",
+   "olfactory:roja-lost-in-paris"
+  ],
+  "268": [
+   "parar",
+   "Roja Parfums"
+  ],
+  "269": [
+   "nao_vigiar",
+   "olfactory:creed-aventus-absolu-100ml"
+  ],
   "27": [
    "nao_vigiar",
    "olfactory:borntostandout-drunk-lovers"
+  ],
+  "270": [
+   "parar",
+   "Creed"
+  ],
+  "271": [
+   "nao_vigiar",
+   "olfactory:parfums-de-marly-valaya-exclusive"
+  ],
+  "272": [
+   "parar",
+   "Parfums de Marly"
+  ],
+  "273": [
+   "nao_vigiar",
+   "olfactory:initio-paragon"
+  ],
+  "274": [
+   "parar",
+   "Initio Parfums"
   ],
   "28": [
    "parar",
@@ -1047,7 +1103,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 260,
+ "cb_n": 274,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -6581,14 +6637,14 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "14/12 04:00 nenhum produto respondeu",
+  "niche": "15/12 00:30 nenhum produto respondeu",
   "olfactory": "12/12 07:04 HTTP 403 em /products.json",
-  "venba": "14/12 03:59 nenhum produto respondeu (15 erros)"
+  "venba": "15/12 00:29 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 31,
+  "niche": 32,
   "olfactory": 0,
-  "venba": 34
+  "venba": 35
  },
  "lojas_extra": {},
  "marcas": [
@@ -7113,16 +7169,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:amouage-purpose-50": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Purpose-50-By-Amouage-Extrait-De-Parfum.webp?v=1794481807",
    "m": "Amouage",
    "min": 419.0,
-   "p": 419.0,
+   "p": 449.0,
    "s": "100 ml",
    "t": "Purpose 50",
-   "tester": false,
-   "var": 42080792313915,
+   "tester": true,
+   "var": 42196408827963,
    "visto": "2026-11-11"
   },
   "olfactory:amouage-purpose-edp": {
@@ -7867,16 +7923,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-glorious-parfum": {
-   "a": true,
-   "c": 295.0,
+   "a": false,
+   "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/d11f63b9-e2b1-4994-9700-9d83bd555e10.jpg?v=1794154787",
    "m": "Boadicea The Victorious",
    "min": 135.0,
-   "p": 135.0,
+   "p": 149.0,
    "s": "100 ml",
    "t": "Glorious parfum",
-   "tester": false,
-   "var": 40704094666811,
+   "tester": true,
+   "var": 40704094502971,
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-harmonious": {
@@ -8665,7 +8721,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B09-19.jpg?v=1770792736",
    "m": "Creed",
    "min": 280.0,
-   "p": 448.0,
+   "p": 399.99,
    "s": "100 ml",
    "t": "Aventus Absolu",
    "tester": false,
@@ -10329,7 +10385,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B12-23.jpg?v=1784164413",
    "m": "Initio",
    "min": 194.0,
-   "p": 199.0,
+   "p": 197.99,
    "s": "90 ml",
    "t": "Paragon",
    "tester": false,
@@ -10848,12 +10904,12 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/maison_crivelli_musc_nurasana_extrait_de_parfum_50_ml_1.jpg?v=1794925362",
    "m": "Maison Crivelli",
-   "min": 339.0,
-   "p": 349.0,
-   "s": "100 ml",
+   "min": 249.0,
+   "p": 249.0,
+   "s": "50 ml",
    "t": "Musc Nurasana",
    "tester": false,
-   "var": 45004657197115,
+   "var": 45004657164347,
    "visto": "2026-11-18"
   },
   "olfactory:maison-crivelli-oud-maracuja": {
@@ -10935,16 +10991,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:maison-francis-kurkdjian-amyris-femme": {
-   "a": true,
-   "c": 210.0,
+   "a": false,
+   "c": 475.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/D07-16.jpg?v=1780676301",
    "m": "Maison Francis Kurkdjian",
    "min": 209.0,
-   "p": 209.0,
-   "s": "70 ml",
+   "p": 325.0,
+   "s": "200 ml",
    "t": "Amyris Femme EDP",
    "tester": false,
-   "var": 40703949537339,
+   "var": 41358045249595,
    "visto": "2026-11-11"
   },
   "olfactory:maison-francis-kurkdjian-aqua-universalis-eau-de-toilette": {
@@ -11078,7 +11134,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:mancera-instant-crush": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B04-14.jpg?v=1779122002",
    "m": "Mancera",
@@ -11086,8 +11142,8 @@
    "p": 72.0,
    "s": "120 ml",
    "t": "Instant Crush",
-   "tester": true,
-   "var": 40703962611771,
+   "tester": false,
+   "var": 40703962710075,
    "visto": "2026-11-11"
   },
   "olfactory:mancera-intense-cedrat-boise-intense-edp": {
@@ -11555,7 +11611,7 @@
    "s": "",
    "t": "8ml Travel Spray",
    "tester": false,
-   "var": 44010517200955,
+   "var": 44010517364795,
    "visto": "2026-11-27"
   },
   "olfactory:mind-games-artisan-collection-blockade-100ml": {
@@ -12617,7 +12673,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_a0916261-d5bb-4c80-bae9-6f5412888285.png?v=1752907904",
    "m": "Parfums De Marly",
    "min": 249.0,
-   "p": 259.99,
+   "p": 249.99,
    "s": "75 ml",
    "t": "Valaya Exclusif",
    "tester": false,
@@ -12898,7 +12954,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:ramon-monegal-ibiza-love-reaction-100ml": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/99af7023-5a33-4aca-9ebc-ab0d577ac0cc.jpg?v=1794216225",
    "m": "Ramon Monegal",
@@ -13097,8 +13153,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/1000pxOLFACTORYFACTORYLLC_6.jpg?v=1782902974",
    "m": "Roja Parfums",
-   "min": 469.99,
-   "p": 469.99,
+   "min": 449.0,
+   "p": 449.0,
    "s": "100 ml",
    "t": "Diaghilev ",
    "tester": false,
@@ -13201,8 +13257,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/6__Bulk23_1000pxOLFACTORYFACTORYLLC.png?v=1782902095",
    "m": "Roja Parfums",
-   "min": 559.99,
-   "p": 599.0,
+   "min": 549.0,
+   "p": 549.0,
    "s": "100 ml",
    "t": "Roja - Lost In Paris",
    "tester": false,
@@ -14432,8 +14488,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "afa79e41f1354d8a002e504fc0322916e9f8f9ec",
- "ultima": "14/12 04:01",
+ "site_hash": "5448f6fe0f9f667e3ccc020eb70d081a86bf2bdb",
+ "ultima": "15/12 00:30",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
