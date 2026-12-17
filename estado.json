@@ -1,8 +1,8 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-12-16",
-  "venba": "2026-12-16"
+  "niche": "2026-12-17",
+  "venba": "2026-12-17"
  },
  "batimento": "2026-51",
  "cb": {
@@ -858,6 +858,42 @@
    "parar",
    "Penhaligon's"
   ],
+  "291": [
+   "nao_vigiar",
+   "olfactory:goldfield-and-banks-pacific-rock-swell"
+  ],
+  "292": [
+   "parar",
+   "Goldfield & Banks"
+  ],
+  "293": [
+   "nao_vigiar",
+   "olfactory:initio-oud-for-grace"
+  ],
+  "294": [
+   "parar",
+   "Initio"
+  ],
+  "295": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-london-spice"
+  ],
+  "296": [
+   "parar",
+   "Fragrance du Bois"
+  ],
+  "297": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-oud-bleu-intense-edp"
+  ],
+  "298": [
+   "parar",
+   "Fragrance du Bois"
+  ],
+  "299": [
+   "nao_vigiar",
+   "olfactory:parfums-de-marly-meliora"
+  ],
   "3": [
    "nao_vigiar",
    "olfactory:fragrance-du-bois-oud-jaune-intense-edp"
@@ -865,6 +901,34 @@
   "30": [
    "parar",
    "Nishane"
+  ],
+  "300": [
+   "parar",
+   "Parfums de Marly"
+  ],
+  "301": [
+   "nao_vigiar",
+   "olfactory:parfums-de-marly-oajan"
+  ],
+  "302": [
+   "parar",
+   "Parfums de Marly"
+  ],
+  "303": [
+   "nao_vigiar",
+   "olfactory:xerjoff-p-33-blank-page"
+  ],
+  "304": [
+   "parar",
+   "Xerjoff"
+  ],
+  "305": [
+   "nao_vigiar",
+   "olfactory:mind-games-prodigy"
+  ],
+  "306": [
+   "parar",
+   "Mind Games"
   ],
   "31": [
    "nao_vigiar",
@@ -1167,7 +1231,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 290,
+ "cb_n": 306,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -1283,6 +1347,7 @@
    "acqua-di-parma-luce-di-rosa",
    "acqua-di-parma-magnolia",
    "acqua-di-parma-magnolia-infinita",
+   "acqua-di-parma-magnolia-nobile-edp",
    "acqua-di-parma-mandarino",
    "acqua-di-parma-mirto-di-panarea-la-riserva-edt",
    "acqua-di-parma-mirto-riserva",
@@ -1511,6 +1576,7 @@
    "anfas-samaha",
    "anfas-shaghaf",
    "anfas-shaouq",
+   "arabian-oud-al-fareed-edp",
    "arabian-oud-amiri",
    "arabian-oud-arabella",
    "arabian-oud-arabian-knight",
@@ -1676,6 +1742,12 @@
    "aura-perfume-gwen",
    "aura-perfume-sublime",
    "aura-perfume-testox",
+   "azzaro-chrome-edp",
+   "azzaro-chrome-legend-edt",
+   "azzaro-the-most-wanted-edp-intense",
+   "azzaro-the-most-wanted-parfum",
+   "azzaro-wanted-night-edp",
+   "azzaro-wanted-tonic-edt",
    "baron-filou-baron-royal",
    "baron-filou-lete-du-baron",
    "baruti-berlin-im-winter",
@@ -2646,6 +2718,7 @@
    "diptyque-ilio",
    "diptyque-l-ombre-dans-l-eau-edp",
    "diptyque-lait-frais-body-lotion",
+   "diptyque-lautre-edt",
    "diptyque-leau-de-leau-edc",
    "diptyque-leau-de-neroli",
    "diptyque-leau-de-neroli-1",
@@ -3331,12 +3404,16 @@
    "genyum-actor",
    "genyum-actor-edp",
    "genyum-ballerina-edp",
+   "genyum-lime-light-edp",
    "genyum-musician-edp",
+   "genyum-painter-edp",
    "genyum-photographer",
+   "genyum-sandal-relax-edp",
    "genyum-sculptor-edp",
    "genyum-singer-edp",
    "genyum-tattoo-artist",
    "genyum-tattoo-artist-edp",
+   "genyum-wood-ecstasy-edp",
    "genyum-writer",
    "giardini-bianco-latte-cream-250ml",
    "giardini-di-toscana-almafolia",
@@ -3465,8 +3542,11 @@
    "gritti-yasuni-amber",
    "gritti-youre-so-vain",
    "gucci-bamboo-edp",
+   "gucci-bamboo-edt",
    "gucci-bloom-edp",
    "gucci-bloom-intense-edp",
+   "gucci-garden-a-song-for-the-rose-edp",
+   "gucci-garden-the-last-day-of-summer-edp",
    "gucci-guilty-edp",
    "gucci-guilty-intense-for-women-edp",
    "gucci-guilty-pour-homme-edt",
@@ -3477,6 +3557,7 @@
    "guerlain-la-petite-robe-noire-leau-rose",
    "guerlain-lhomme-ideal-edp",
    "guerlain-lui",
+   "guerlain-mon-guerlain-edp",
    "guerlain-musc-noble",
    "guerlain-paris-lhomme-ideal-edt",
    "guerlain-spiritueuse-double-vanille-edp",
@@ -3696,12 +3777,15 @@
    "jazeel-shouq",
    "jazeel-the-palace",
    "jazeel-wid",
+   "jean-paul-gaultier-divine-edp",
    "jean-paul-gaultier-le-beau-eau",
    "jean-paul-gaultier-le-male-edt",
    "jean-paul-gaultier-le-male-edt-1",
+   "jean-paul-gaultier-le-male-elixir-parfum",
    "jean-paul-gaultier-scandal-by-night-intense-80ml-edp",
    "jean-paul-gaultier-scandal-pour-homme-for-men-edt",
    "jean-paul-gaultier-toiletry-bag",
+   "jean-paul-gaultier-ultra-male-intense-edt",
    "jeroboam-ambra",
    "jeroboam-boha",
    "jeroboam-floro",
@@ -6440,22 +6524,27 @@
    "widian-aj-arabia-black-collection-v-edp",
    "widian-aj-arabia-widian-gold-i-edp",
    "widian-al-wasl-expo-collection",
+   "widian-aswan-edp",
    "widian-black-i-parfum",
    "widian-black-ii",
    "widian-black-ii-parfum",
    "widian-black-iii-parfum",
    "widian-black-iv",
    "widian-cotton",
+   "widian-delma-edp",
    "widian-delma-parfum",
    "widian-ginger",
+   "widian-gold-ii-sahara-edp",
    "widian-gold-ii-sahara-parfum",
    "widian-granada",
    "widian-hili-parfum",
    "widian-limited-71",
    "widian-london",
+   "widian-london-black-edition",
    "widian-luban",
    "widian-mandarine",
    "widian-melogold",
+   "widian-new-york-edp",
    "widian-rose-arabia-almond",
    "widian-sahara",
    "widian-samar",
@@ -6701,14 +6790,14 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "16/12 08:34 nenhum produto respondeu",
+  "niche": "17/12 05:17 nenhum produto respondeu",
   "olfactory": "12/12 07:04 HTTP 403 em /products.json",
-  "venba": "16/12 08:33 nenhum produto respondeu (15 erros)"
+  "venba": "17/12 05:16 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 33,
+  "niche": 34,
   "olfactory": 0,
-  "venba": 36
+  "venba": 37
  },
  "lojas_extra": {},
  "marcas": [
@@ -6919,6 +7008,19 @@
    "tester": false,
    "var": 45120678887483,
    "visto": "2026-11-29"
+  },
+  "olfactory:acqua-di-parma-magnolia-nobile-edp": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_92ceee72-b098-4261-88d0-647eed68a2db.png?v=1797426441",
+   "m": "Acqua Di Parma",
+   "min": 999.0,
+   "p": 999.0,
+   "s": "50 ml",
+   "t": "Magnolia Nobile EDP",
+   "tester": false,
+   "var": 45828334682171,
+   "visto": "2026-12-17"
   },
   "olfactory:acqua-di-parma-mirto-di-panarea-la-riserva-edt": {
    "a": true,
@@ -7186,7 +7288,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Olfactory-40_1.jpg?v=1752321622",
    "m": "Amouage",
    "min": 279.99,
-   "p": 279.99,
+   "p": 299.0,
    "s": "100 ml",
    "t": "The Essences - Lustre",
    "tester": false,
@@ -7727,16 +7829,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:bdk-pas-ce-soir-extrait": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/0699d464-b226-4cb5-98f4-c8338254ba9e.jpg?v=1794153771",
    "m": "BDK Parfums",
    "min": 179.0,
-   "p": 179.0,
+   "p": 205.0,
    "s": "100 ml",
    "t": "BDK - Pas ce soir extrait",
-   "tester": true,
-   "var": 41893760237627,
+   "tester": false,
+   "var": 41893760204859,
    "visto": "2026-11-11"
   },
   "olfactory:beso-beach-deseo": {
@@ -8108,8 +8210,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B06-22.jpg?v=1779150146",
    "m": "Boadicea The Victorious",
-   "min": 149.0,
-   "p": 149.0,
+   "min": 139.0,
+   "p": 139.0,
    "s": "10 ml",
    "t": "New Discovery Gift Set",
    "tester": false,
@@ -8472,8 +8574,8 @@
    "c": 0,
    "img": "",
    "m": "Bortnikoff",
-   "min": 159.0,
-   "p": 159.0,
+   "min": 149.0,
+   "p": 149.0,
    "s": "50 ml",
    "t": "Spanish Honey",
    "tester": false,
@@ -9135,8 +9237,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/E11-43.jpg?v=1785821566",
    "m": "Liquides Imaginaires",
-   "min": 125.0,
-   "p": 125.0,
+   "min": 119.0,
+   "p": 119.0,
    "s": "100 ml",
    "t": "Les Liquides Imaginaires - Fortis",
    "tester": false,
@@ -9625,7 +9727,7 @@
    "visto": "2026-11-20"
   },
   "olfactory:fragrance-du-bois-london-spice": {
-   "a": false,
+   "a": true,
    "c": 320.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Untitleddesign_62_13214814-23a8-4678-8e5e-fb0af48bd9fe.png?v=1752751813",
    "m": "Fragrance Du Bois",
@@ -9729,7 +9831,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-oud-bleu-intense-edp": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Untitleddesign_68_538eaf81-2d0c-4a12-9b46-9bf5e322a4ea.png?v=1752753107",
    "m": "Fragrance Du Bois",
@@ -10002,7 +10104,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:goldfield-and-banks-pacific-rock-swell": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_d779151d-305e-41e6-b534-07925d23f9c6.webp?v=1795844276",
    "m": "Goldfield & Banks",
@@ -10020,7 +10122,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/D12-6.jpg?v=1786347605",
    "m": "Goldfield & Banks",
    "min": 139.99,
-   "p": 139.99,
+   "p": 145.0,
    "s": "100 ml",
    "t": "Goldfield and Banks - Tales of Amber",
    "tester": false,
@@ -10032,8 +10134,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/F03-19.jpg?v=1785563494",
    "m": "Goldfield & Banks",
-   "min": 125.0,
-   "p": 125.0,
+   "min": 119.0,
+   "p": 119.0,
    "s": "100 ml",
    "t": "Purple Suede - EDP",
    "tester": false,
@@ -10041,12 +10143,12 @@
    "visto": "2026-11-11"
   },
   "olfactory:goldfield-banks-sunset-hour-edp": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A05-10.jpg?v=1764998714",
    "m": "Goldfield & Banks",
-   "min": 129.0,
-   "p": 129.0,
+   "min": 125.0,
+   "p": 125.0,
    "s": "100 ml",
    "t": "Sunset Hour - EDP",
    "tester": false,
@@ -10288,16 +10390,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:gritti-tutu-pink-extrait-de-perfum": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/NewArrivals_2.png?v=1752831729",
    "m": "Gritti",
    "min": 119.0,
-   "p": 119.0,
+   "p": 125.0,
    "s": "100 ml",
    "t": "Tutu Pink - Extrait De Perfum",
-   "tester": true,
-   "var": 42196409221179,
+   "tester": false,
+   "var": 41951400656955,
    "visto": "2026-11-11"
   },
   "olfactory:gritti-vanilla-tana": {
@@ -10405,7 +10507,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:initio-oud-for-grace": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/1382712_1500x_5edd894b-f252-4e57-a2e5-e466e829c276.webp?v=1794534234",
    "m": "Initio",
@@ -10475,7 +10577,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/364981b9-d3f2-464f-9cc0-b8a95ab464ac.jpg?v=1794160350",
    "m": "Initio",
    "min": 168.0,
-   "p": 168.0,
+   "p": 199.0,
    "s": "90 ml",
    "t": "Parfums Prives - Power Self",
    "tester": false,
@@ -10851,8 +10953,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/9e35f429-567d-429d-a3f5-5299de061345.jpg?v=1794210223",
    "m": "Lorenzo Pazzaglia",
-   "min": 109.0,
-   "p": 109.0,
+   "min": 95.0,
+   "p": 95.0,
    "s": "50 ml",
    "t": "Vesuviuur",
    "tester": false,
@@ -11228,8 +11330,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A10-2.jpg?v=1765002272",
    "m": "Marc-Antoine Barrois",
-   "min": 195.0,
-   "p": 195.0,
+   "min": 189.0,
+   "p": 189.0,
    "s": "100 ml",
    "t": "Ganymede",
    "tester": false,
@@ -11242,7 +11344,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B06-15.jpg?v=1779149801",
    "m": "Marc-Antoine Barrois",
    "min": 215.0,
-   "p": 225.0,
+   "p": 215.0,
    "s": "100 ml",
    "t": "Tilia",
    "tester": false,
@@ -11502,7 +11604,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/C11-20.jpg?v=1786525391",
    "m": "Memo Paris",
    "min": 213.0,
-   "p": 213.0,
+   "p": 252.0,
    "s": "75 ml",
    "t": "Marfa Oud",
    "tester": false,
@@ -11553,8 +11655,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Sept2026DRow-60.jpg?v=1792370849",
    "m": "Mes Bisous",
-   "min": 149.0,
-   "p": 149.0,
+   "min": 139.0,
+   "p": 139.0,
    "s": "100 ml",
    "t": "Crumble Me Softly",
    "tester": false,
@@ -11592,8 +11694,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/o.136118.jpg?v=1788827047",
    "m": "M.Micallef",
-   "min": 125.0,
-   "p": 125.0,
+   "min": 119.0,
+   "p": 119.0,
    "s": "100 ml",
    "t": "Micallef - GnTonic Virgin",
    "tester": true,
@@ -11657,8 +11759,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/images_1c6b44e6-6e49-4f35-849d-eaead5580d8a.jpg?v=1788827106",
    "m": "Miller Harris",
-   "min": 99.0,
-   "p": 99.0,
+   "min": 95.0,
+   "p": 95.0,
    "s": "100 ml",
    "t": "Rêverie de Bergamote",
    "tester": false,
@@ -11770,7 +11872,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:mind-games-lionora": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/C10-6.jpg?v=1780902419",
    "m": "Mind Games",
@@ -11796,16 +11898,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:mind-games-prodigy": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_38a2d56a-d1d5-40e6-8e8e-38be6e0032b5.png?v=1749901771",
    "m": "Mind Games",
-   "min": 799.99,
-   "p": 799.99,
-   "s": "225 ml",
+   "min": 275.0,
+   "p": 275.0,
+   "s": "100 ml",
    "t": "Prodigy",
    "tester": false,
-   "var": 42001117806651,
+   "var": 41925254053947,
    "visto": "2026-11-11"
   },
   "olfactory:mind-games-queening": {
@@ -11822,16 +11924,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:mind-games-roy-lopez": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A01-43.jpg?v=1764745485",
    "m": "Mind Games",
-   "min": 198.0,
-   "p": 198.0,
+   "min": 195.0,
+   "p": 195.0,
    "s": "100 ml",
    "t": "Ruy Lopez",
-   "tester": true,
-   "var": 43438952480827,
+   "tester": false,
+   "var": 41925200773179,
    "visto": "2026-11-11"
   },
   "olfactory:mind-games-scholars-mate": {
@@ -12060,8 +12162,8 @@
    "c": 185.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B02-23.jpg?v=1779117815",
    "m": "Nasomatto",
-   "min": 98.0,
-   "p": 109.0,
+   "min": 95.0,
+   "p": 95.0,
    "s": "30 ml",
    "t": "Sadonaso",
    "tester": false,
@@ -12216,12 +12318,12 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/E01-17.jpg?v=1786424403",
    "m": "Nobile 1942",
-   "min": 109.0,
-   "p": 109.0,
+   "min": 95.0,
+   "p": 95.0,
    "s": "75 ml",
    "t": "Capriccio Del Maestro Exceptional Edition",
-   "tester": false,
-   "var": 43483367276603,
+   "tester": true,
+   "var": 43284483309627,
    "visto": "2026-11-11"
   },
   "olfactory:nobile-1942-casta-diva": {
@@ -12667,7 +12769,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:parfums-de-marly-meliora": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/E09-2.jpg?v=1780129578",
    "m": "Parfums De Marly",
@@ -12680,7 +12782,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:parfums-de-marly-oajan": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/05-27-7.jpg?v=1780127957",
    "m": "Parfums De Marly",
@@ -12918,8 +13020,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/penhaligon_s---the-cut_2.webp?v=1789003013",
    "m": "Penhaligon's",
-   "min": 191.0,
-   "p": 191.0,
+   "min": 179.0,
+   "p": 179.0,
    "s": "100 ml",
    "t": "The Cut",
    "tester": false,
@@ -14083,6 +14185,45 @@
    "var": 40704225738811,
    "visto": "2026-11-11"
   },
+  "olfactory:widian-aswan-edp": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_e37f21dc-e547-4a1a-85ec-714dfb4fc3c9.png?v=1797426435",
+   "m": "Widian",
+   "min": 999.0,
+   "p": 999.0,
+   "s": "50 ml",
+   "t": "Aswan - EDP",
+   "tester": false,
+   "var": 45828332126267,
+   "visto": "2026-12-17"
+  },
+  "olfactory:widian-delma-edp": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_f1dd7b9b-5acb-4054-baf6-c00e985a0816.png?v=1797426439",
+   "m": "Widian",
+   "min": 999.0,
+   "p": 999.0,
+   "s": "50 ml",
+   "t": "Delma - EDP",
+   "tester": false,
+   "var": 45828332879931,
+   "visto": "2026-12-17"
+  },
+  "olfactory:widian-gold-ii-sahara-edp": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_a0a6c9c4-644c-4b70-9c9a-3dd6755c056c.png?v=1797426431",
+   "m": "Widian",
+   "min": 999.0,
+   "p": 999.0,
+   "s": "50 ml",
+   "t": "Gold II Sahara - EDP",
+   "tester": false,
+   "var": 45828330881083,
+   "visto": "2026-12-17"
+  },
   "olfactory:widian-hili-parfum": {
    "a": false,
    "c": 269.0,
@@ -14102,12 +14243,25 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A09-6.jpg?v=1770821277",
    "m": "Widian",
    "min": 229.99,
-   "p": 249.0,
-   "s": "100 ml",
+   "p": 999.0,
+   "s": "50 ml",
    "t": "London",
    "tester": false,
-   "var": 42303153307707,
+   "var": 45828037771323,
    "visto": "2026-11-11"
+  },
+  "olfactory:widian-london-black-edition": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_cb6e6439-d26d-4c79-9d3c-1e9fbb8d6483.png?v=1797426437",
+   "m": "Widian",
+   "min": 999.0,
+   "p": 999.0,
+   "s": "50 ml",
+   "t": "London Black Edition",
+   "tester": false,
+   "var": 45828332453947,
+   "visto": "2026-12-17"
   },
   "olfactory:widian-mandarine": {
    "a": false,
@@ -14121,6 +14275,19 @@
    "tester": false,
    "var": 45005575225403,
    "visto": "2026-11-18"
+  },
+  "olfactory:widian-new-york-edp": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_a1d62d0d-43f7-4323-a40a-90491d0dfa9a.png?v=1797426433",
+   "m": "Widian",
+   "min": 999.0,
+   "p": 999.0,
+   "s": "50 ml",
+   "t": "New York - EDP",
+   "tester": false,
+   "var": 45828331110459,
+   "visto": "2026-12-17"
   },
   "olfactory:wulong-cha": {
    "a": false,
@@ -14201,16 +14368,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-erba-gold-edp": {
-   "a": false,
-   "c": 340.0,
+   "a": true,
+   "c": 215.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/E10-23.jpg?v=1786478243",
    "m": "Xerjoff",
-   "min": 169.99,
-   "p": 169.99,
-   "s": "100 ml",
+   "min": 125.0,
+   "p": 125.0,
+   "s": "50 ml",
    "t": "Erba Gold - EDP",
    "tester": false,
-   "var": 41597199024187,
+   "var": 41590576578619,
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-erba-pura": {
@@ -14232,7 +14399,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/gallery-fierezza-eau-de-parfum-100ml.webp?v=1795015463",
    "m": "Xerjoff",
    "min": 275.0,
-   "p": 295.0,
+   "p": 285.0,
    "s": "100 ml",
    "t": "Fierezza",
    "tester": false,
@@ -14344,16 +14511,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-p-33-blank-page": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/39043_NA_1__46957.jpg?v=1746458899",
    "m": "Xerjoff",
-   "min": 209.0,
-   "p": 209.0,
+   "min": 177.0,
+   "p": 177.0,
    "s": "100 ml",
    "t": "P.33 Blank Page",
-   "tester": true,
-   "var": 42173925228603,
+   "tester": false,
+   "var": 42173925195835,
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-shooting-stars-cruz-del-sur-i": {
@@ -14552,8 +14719,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "bb9bd7c469d1c8a0f9a00e2eb5acd96a7c1f217d",
- "ultima": "16/12 08:35",
+ "site_hash": "393909b0c7a1efcb903b4d01b8fef42307816623",
+ "ultima": "17/12 05:18",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
@@ -14585,6 +14752,7 @@
   "olfactory:acqua-di-parma-luce-di-rosa",
   "olfactory:acqua-di-parma-magnolia",
   "olfactory:acqua-di-parma-magnolia-infinita",
+  "olfactory:acqua-di-parma-magnolia-nobile-edp",
   "olfactory:acqua-di-parma-mirto-di-panarea-la-riserva-edt",
   "olfactory:acqua-di-parma-oud-and-spice",
   "olfactory:acqua-di-parma-quercia",
@@ -15136,9 +15304,14 @@
   "olfactory:vilhelm-parfumerie-mango-skin-edp",
   "olfactory:vilhelm-parfumerie-morning-chess-edp",
   "olfactory:vilhelm-smoke-show-edp",
+  "olfactory:widian-aswan-edp",
+  "olfactory:widian-delma-edp",
+  "olfactory:widian-gold-ii-sahara-edp",
   "olfactory:widian-hili-parfum",
   "olfactory:widian-london",
+  "olfactory:widian-london-black-edition",
   "olfactory:widian-mandarine",
+  "olfactory:widian-new-york-edp",
   "olfactory:wulong-cha",
   "olfactory:xerjoff-amabile",
   "olfactory:xerjoff-casamorati-1888-1888-edp",
