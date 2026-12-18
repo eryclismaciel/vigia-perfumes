@@ -1,8 +1,8 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-12-17",
-  "venba": "2026-12-17"
+  "niche": "2026-12-18",
+  "venba": "2026-12-18"
  },
  "batimento": "2026-51",
  "cb": {
@@ -930,13 +930,77 @@
    "parar",
    "Mind Games"
   ],
+  "307": [
+   "nao_vigiar",
+   "olfactory:initio-oud-for-grace"
+  ],
+  "308": [
+   "parar",
+   "Initio"
+  ],
+  "309": [
+   "nao_vigiar",
+   "olfactory:nobile-1942-vespri-esperidati-exceptional-edition"
+  ],
   "31": [
    "nao_vigiar",
    "olfactory:parfums-de-marly-perseus"
   ],
+  "310": [
+   "parar",
+   "Nobile 1942"
+  ],
+  "311": [
+   "nao_vigiar",
+   "olfactory:tom-ford-oud-voyager"
+  ],
+  "312": [
+   "parar",
+   "Tom Ford"
+  ],
+  "313": [
+   "nao_vigiar",
+   "olfactory:tom-ford-soleil-neige-edp"
+  ],
+  "314": [
+   "parar",
+   "Tom Ford"
+  ],
+  "315": [
+   "nao_vigiar",
+   "olfactory:acqua-di-parma-colonia-eau-de-cologne"
+  ],
+  "316": [
+   "parar",
+   "Acqua Di Parma"
+  ],
+  "317": [
+   "nao_vigiar",
+   "olfactory:tom-ford-taormina-orange"
+  ],
+  "318": [
+   "parar",
+   "Tom Ford"
+  ],
+  "319": [
+   "nao_vigiar",
+   "olfactory:tom-ford-tobacco-chocolat"
+  ],
   "32": [
    "parar",
    "Parfums de Marly"
+  ],
+  "320": [
+   "parar",
+   "Tom Ford"
+  ],
+  "321": [
+   "nao_vigiar",
+   "olfactory:tom-ford-soleil-neige-parfum"
+  ],
+  "322": [
+   "parar",
+   "Tom Ford"
   ],
   "33": [
    "nao_vigiar",
@@ -1231,7 +1295,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 306,
+ "cb_n": 322,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -1315,11 +1379,13 @@
    "acca-kappa-white-moss-hair-perfume",
    "acca-kappa-white-moss-home-diffuser",
    "acca-kappa-white-moss-muschio-bianco",
+   "acca-kappa-white-moss-muschio-bianco-edp",
    "acca-kappa-white-moss-nourishing-hair-perfume",
    "acca-kappa-white-moss-restorative-fluid-for-delicate-hair",
    "acca-kappa-white-moss-shower-gel",
    "acca-kappa-winter-tales-home-diffuser",
    "accendis-fiorialux",
+   "accendis-lucepura-luxury-box",
    "acqua-dell-elba-acqua",
    "acqua-dell-elba-arcipelago-man",
    "acqua-dell-elba-classica-man",
@@ -1336,6 +1402,7 @@
    "acqua-di-parma-colonia-club",
    "acqua-di-parma-colonia-deo-spray",
    "acqua-di-parma-colonia-deo-stick",
+   "acqua-di-parma-colonia-eau-de-cologne",
    "acqua-di-parma-colonia-essenza-edc",
    "acqua-di-parma-colonia-il-profumo",
    "acqua-di-parma-colonia-intensa",
@@ -1412,10 +1479,12 @@
    "ajmal-aristocrat-coastal",
    "ajmal-aristocrat-coral",
    "ajmal-blu-by-ajmal-edp",
+   "ajmal-cuir-musc-edp",
    "ajmal-eau-doud",
    "ajmal-evoke-him-gold-edition-edp",
    "ajmal-hatkora-wood-edp",
    "ajmal-patchouli-wood-edp",
+   "ajmal-purely-orient-amber-edp",
    "ajmal-purely-orient-vetiver-edp",
    "ajmal-rose-wood-edp",
    "ajmal-utopia-ii-for-men-edp",
@@ -3257,6 +3326,7 @@
    "fragrance-library-crime-and-punishment",
    "fragrance-library-emma",
    "fragrance-library-golden-bowl",
+   "fragrance-library-hamlet",
    "fragrance-library-hard-times",
    "fragrance-library-heart-of-darkness",
    "fragrance-library-in-search-of-lost-time",
@@ -3487,6 +3557,7 @@
    "goldfield-banks-purple-suede-edp",
    "goldfield-banks-silky-woods-elixir",
    "goldfield-banks-silky-woods-extrait",
+   "goldfield-banks-sunset-hour-dark-peach-edp",
    "goldfield-banks-sunset-hour-edp",
    "goldfield-banks-white-sandalwood-edp",
    "gritti-19-68",
@@ -3983,6 +4054,8 @@
    "kilian-good-girl-gone-bad-eau-fraiche",
    "kilian-good-girl-gone-bad-extreme-carafe",
    "kilian-good-girl-gone-bad-extreme-refill-edp-tester",
+   "kilian-good-girl-gone-bad-hand-cream",
+   "kilian-her-majesty",
    "kilian-imperial-tea",
    "kilian-incense-oud-50ml",
    "kilian-intoxicated",
@@ -4005,6 +4078,7 @@
    "kilian-playing-with-the-devil",
    "kilian-princess-rose-de-mai-edp",
    "kilian-red",
+   "kilian-rose-oud",
    "kilian-roses-on-ice",
    "kilian-sacred-wood",
    "kilian-shield-of-protection-edp",
@@ -4985,6 +5059,7 @@
    "nobile-1942-shamal",
    "nobile-1942-vespri-aromatico",
    "nobile-1942-vespri-esperidati",
+   "nobile-1942-vespri-esperidati-exceptional-edition",
    "noeme-paris-abysse-edp",
    "noeme-paris-altai-edp",
    "noeme-paris-aman-edp",
@@ -5638,6 +5713,7 @@
    "regalien-cerenomy-bold-1",
    "regalien-cerenomy-flu-exdp",
    "regalien-chatelain-22",
+   "regalien-club-of-iris-reverie",
    "regalien-clubs-of-iris-exdp",
    "regalien-dem-extrait",
    "regalien-diamond-of-velvet-extrait",
@@ -5876,6 +5952,7 @@
    "scents-of-wood-calm-in-cedar",
    "scents-of-wood-cashmeran-in-cognac",
    "scents-of-wood-cedar-in-acacia",
+   "scents-of-wood-cypress-in-oak",
    "scents-of-wood-ebony-in-oak",
    "scents-of-wood-fig-oud",
    "scents-of-wood-hinoki-in-hinoki",
@@ -6339,6 +6416,7 @@
    "tom-ford-black-lacquer",
    "tom-ford-black-orchid",
    "tom-ford-black-orchid-edt",
+   "tom-ford-black-orchid-reserve-parfum",
    "tom-ford-bois-marocain",
    "tom-ford-bois-pacifique-50ml",
    "tom-ford-cherry-smoke",
@@ -6351,10 +6429,13 @@
    "tom-ford-electric-cherry",
    "tom-ford-f-g-fabulous-decant",
    "tom-ford-f-g-fabulous-edp",
+   "tom-ford-figue-erotique-private-blend",
    "tom-ford-fougere-dargent",
    "tom-ford-fougre-d-argent-decant",
    "tom-ford-fucking-fabolous-candle-tester",
    "tom-ford-fucking-fabulous-all-over-body",
+   "tom-ford-grey-vetiver-edt",
+   "tom-ford-grey-vetiver-parfum",
    "tom-ford-jasmin-rouge-edp",
    "tom-ford-london",
    "tom-ford-lost-cherry",
@@ -6362,6 +6443,7 @@
    "tom-ford-metallique",
    "tom-ford-myrrhe-mystere-eau-de-parfum",
    "tom-ford-neroli-portofino",
+   "tom-ford-neroli-portofino-hand-body-wash",
    "tom-ford-neroli-portofino-parfum",
    "tom-ford-noir-de-noir-2",
    "tom-ford-noir-de-noir-decant",
@@ -6373,21 +6455,30 @@
    "tom-ford-ombre-leather",
    "tom-ford-ombre-leather-all-over-body-spray",
    "tom-ford-ombre-leather-parfum",
+   "tom-ford-ombre-leather-reserve-parfum",
    "tom-ford-oud-intense-decant",
    "tom-ford-oud-minerale",
    "tom-ford-oud-minerale-tester-edp-50-ml",
+   "tom-ford-oud-voyager",
    "tom-ford-oud-wood",
    "tom-ford-oud-wood-body-lotion",
    "tom-ford-oud-wood-candle",
    "tom-ford-oud-wood-decant",
    "tom-ford-oud-wood-shower-gel",
    "tom-ford-patchouli-absolu-edp",
+   "tom-ford-private-blend-mini-discovery-set",
    "tom-ford-rose-de-chine",
+   "tom-ford-rose-exposed",
    "tom-ford-rose-prick",
    "tom-ford-santal-blush",
    "tom-ford-soleil-blanc-oil",
+   "tom-ford-soleil-blanc-shower-gel",
    "tom-ford-soleil-brulant-eau-de-parfum",
    "tom-ford-soleil-de-feu",
+   "tom-ford-soleil-neige-edp",
+   "tom-ford-soleil-neige-parfum",
+   "tom-ford-taormina-orange",
+   "tom-ford-tobacco-chocolat",
    "tom-ford-tobacco-oud-decant",
    "tom-ford-tobacco-vanille-all-over-body-spray",
    "tom-ford-tobacco-vanille-body-spray",
@@ -6790,14 +6881,14 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "17/12 05:17 nenhum produto respondeu",
+  "niche": "18/12 06:22 nenhum produto respondeu",
   "olfactory": "12/12 07:04 HTTP 403 em /products.json",
-  "venba": "17/12 05:16 nenhum produto respondeu (15 erros)"
+  "venba": "18/12 06:21 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 34,
+  "niche": 35,
   "olfactory": 0,
-  "venba": 37
+  "venba": 38
  },
  "lojas_extra": {},
  "marcas": [
@@ -6943,6 +7034,19 @@
    "tester": false,
    "var": 45120677085243,
    "visto": "2026-11-29"
+  },
+  "olfactory:acqua-di-parma-colonia-eau-de-cologne": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_b7996639-64f5-4e4b-a0a4-c15448c27b98.png?v=1795885448",
+   "m": "Acqua Di Parma",
+   "min": 999.0,
+   "p": 999.0,
+   "s": "180 ml",
+   "t": "Colonia",
+   "tester": false,
+   "var": 45120677249083,
+   "visto": "2026-12-18"
   },
   "olfactory:acqua-di-parma-colonia-il-profumo": {
    "a": false,
@@ -7179,7 +7283,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:amouage-epic-woman-56-extrait": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/240154be-201d-4fa5-bb89-47e6347fc29c.jpg?v=1794150193",
    "m": "Amouage",
@@ -7335,16 +7439,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:amouage-purpose-50": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Purpose-50-By-Amouage-Extrait-De-Parfum.webp?v=1794481807",
    "m": "Amouage",
    "min": 419.0,
-   "p": 419.0,
+   "p": 449.0,
    "s": "100 ml",
    "t": "Purpose 50",
-   "tester": false,
-   "var": 42080792313915,
+   "tester": true,
+   "var": 42196408827963,
    "visto": "2026-11-11"
   },
   "olfactory:amouage-purpose-edp": {
@@ -8887,7 +8991,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B09-19.jpg?v=1770792736",
    "m": "Creed",
    "min": 280.0,
-   "p": 399.99,
+   "p": 399.0,
    "s": "100 ml",
    "t": "Aventus Absolu",
    "tester": false,
@@ -9727,7 +9831,7 @@
    "visto": "2026-11-20"
   },
   "olfactory:fragrance-du-bois-london-spice": {
-   "a": true,
+   "a": false,
    "c": 320.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Untitleddesign_62_13214814-23a8-4678-8e5e-fb0af48bd9fe.png?v=1752751813",
    "m": "Fragrance Du Bois",
@@ -10104,7 +10208,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:goldfield-and-banks-pacific-rock-swell": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_d779151d-305e-41e6-b534-07925d23f9c6.webp?v=1795844276",
    "m": "Goldfield & Banks",
@@ -10141,6 +10245,19 @@
    "tester": false,
    "var": 41552500097083,
    "visto": "2026-11-11"
+  },
+  "olfactory:goldfield-banks-sunset-hour-dark-peach-edp": {
+   "a": true,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Sunset_Hour_Dark_Peach_Final_Validated_2026_Ecom.png?v=1797442113",
+   "m": "Goldfield & Banks",
+   "min": 169.0,
+   "p": 169.0,
+   "s": "100 ml",
+   "t": "Sunset Hour Dark Peach - EDP",
+   "tester": false,
+   "var": 45832267989051,
+   "visto": "2026-12-18"
   },
   "olfactory:goldfield-banks-sunset-hour-edp": {
    "a": true,
@@ -10442,7 +10559,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:haute-fragrance-company-hfc-dry-wood": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/HFC-Paris-Black-Collection-1-4.png?v=1779641637",
    "m": "Haute Fragrance Company HFC",
@@ -10511,12 +10628,12 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/1382712_1500x_5edd894b-f252-4e57-a2e5-e466e829c276.webp?v=1794534234",
    "m": "Initio",
-   "min": 269.0,
-   "p": 269.0,
+   "min": 259.0,
+   "p": 259.0,
    "s": "90 ml",
    "t": "Oud For Grace",
-   "tester": true,
-   "var": 44957593665595,
+   "tester": false,
+   "var": 44957593632827,
    "visto": "2026-11-13"
   },
   "olfactory:initio-oud-for-greatness": {
@@ -12417,6 +12534,19 @@
    "var": 43392817201211,
    "visto": "2026-11-11"
   },
+  "olfactory:nobile-1942-vespri-esperidati-exceptional-edition": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Nobilo-1942.webp?v=1795871371",
+   "m": "Nobile 1942",
+   "min": 999.0,
+   "p": 999.0,
+   "s": "",
+   "t": "Vespri Esperidati Exceptional Edition",
+   "tester": false,
+   "var": 45120646873147,
+   "visto": "2026-12-18"
+  },
   "olfactory:oman-luxury-caden": {
    "a": false,
    "c": 0,
@@ -13952,7 +14082,7 @@
    "visto": "2026-11-29"
   },
   "olfactory:tom-ford-black-orchid-edt": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_76133ffa-1698-4f78-935e-e9493c4b9afd.png?v=1795881871",
    "m": "Tom Ford",
@@ -13963,6 +14093,19 @@
    "tester": false,
    "var": 44922709704763,
    "visto": "2026-11-29"
+  },
+  "olfactory:tom-ford-black-orchid-reserve-parfum": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T1Z101_3000x3000_0.png?v=1796238905",
+   "m": "Tom Ford",
+   "min": 129.0,
+   "p": 129.0,
+   "s": "50 ml",
+   "t": "Black Orchid Reserve Parfum",
+   "tester": false,
+   "var": 45200479879227,
+   "visto": "2026-12-18"
   },
   "olfactory:tom-ford-bois-pacifique-50ml": {
    "a": true,
@@ -13977,6 +14120,58 @@
    "var": 44145146003515,
    "visto": "2026-11-11"
   },
+  "olfactory:tom-ford-figue-erotique-private-blend": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T2KB01_3000x3000_0.png?v=1796239117",
+   "m": "Tom Ford",
+   "min": 154.0,
+   "p": 154.0,
+   "s": "30 ml",
+   "t": "Figue Erotique Private Blend",
+   "tester": false,
+   "var": 45200476635195,
+   "visto": "2026-12-18"
+  },
+  "olfactory:tom-ford-grey-vetiver-edt": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T3S301_3000x3000_0.png?v=1796241243",
+   "m": "Tom Ford",
+   "min": 123.0,
+   "p": 123.0,
+   "s": "100 ml",
+   "t": "Grey Vetiver EDT",
+   "tester": false,
+   "var": 45202244436027,
+   "visto": "2026-12-18"
+  },
+  "olfactory:tom-ford-grey-vetiver-parfum": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/2611846.png?v=1796241242",
+   "m": "Tom Ford",
+   "min": 159.0,
+   "p": 159.0,
+   "s": "100 ml",
+   "t": "Grey Vetiver Parfum",
+   "tester": false,
+   "var": 45202247123003,
+   "visto": "2026-12-18"
+  },
+  "olfactory:tom-ford-neroli-portofino-hand-body-wash": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T29D01_3000x3000_0.png?v=1796238906",
+   "m": "Tom Ford",
+   "min": 45.0,
+   "p": 45.0,
+   "s": "240 ml",
+   "t": "Neroli Portofino Hand & Body Wash",
+   "tester": false,
+   "var": 45200478699579,
+   "visto": "2026-12-18"
+  },
   "olfactory:tom-ford-ombre-leather": {
    "a": false,
    "c": 0,
@@ -13989,6 +14184,123 @@
    "tester": false,
    "var": 41263693889595,
    "visto": "2026-11-11"
+  },
+  "olfactory:tom-ford-ombre-leather-reserve-parfum": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/2661177.png?v=1796239255",
+   "m": "Tom Ford",
+   "min": 199.0,
+   "p": 199.0,
+   "s": "100 ml",
+   "t": "Ombre Leather Reserve Parfum",
+   "tester": false,
+   "var": 45200479387707,
+   "visto": "2026-12-18"
+  },
+  "olfactory:tom-ford-oud-voyager": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T5GD01_3000x3000_0.png?v=1796238904",
+   "m": "Tom Ford",
+   "min": 499.0,
+   "p": 499.0,
+   "s": "250 ml",
+   "t": "Oud Voyager",
+   "tester": false,
+   "var": 45200476307515,
+   "visto": "2026-12-18"
+  },
+  "olfactory:tom-ford-private-blend-mini-discovery-set": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/17895269-2045337293350134.jpg?v=1796238905",
+   "m": "Tom Ford",
+   "min": 65.0,
+   "p": 65.0,
+   "s": "",
+   "t": "Private Blend Mini Discovery Set",
+   "tester": false,
+   "var": 45200478371899,
+   "visto": "2026-12-18"
+  },
+  "olfactory:tom-ford-rose-exposed": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T0KD01_3000x3000_0.png?v=1796238905",
+   "m": "Tom Ford",
+   "min": 289.0,
+   "p": 289.0,
+   "s": "100 ml",
+   "t": "Rose Exposed",
+   "tester": false,
+   "var": 45200479027259,
+   "visto": "2026-12-18"
+  },
+  "olfactory:tom-ford-soleil-blanc-shower-gel": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T50Q01_3000x3000_0.png?v=1796238905",
+   "m": "Tom Ford",
+   "min": 52.0,
+   "p": 52.0,
+   "s": "240 ml",
+   "t": "Soleil Blanc Shower Gel",
+   "tester": false,
+   "var": 45200478044219,
+   "visto": "2026-12-18"
+  },
+  "olfactory:tom-ford-soleil-neige-edp": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T36D01_3000x3000_0.png?v=1796239117",
+   "m": "Tom Ford",
+   "min": 115.0,
+   "p": 115.0,
+   "s": "",
+   "t": "Soleil Neige EDP",
+   "tester": false,
+   "var": 45200475717691,
+   "visto": "2026-12-18"
+  },
+  "olfactory:tom-ford-soleil-neige-parfum": {
+   "a": false,
+   "c": 0,
+   "img": "",
+   "m": "Tom Ford",
+   "min": 225.0,
+   "p": 225.0,
+   "s": "50 ml",
+   "t": "Soleil Neige Parfum",
+   "tester": false,
+   "var": 45200477028411,
+   "visto": "2026-12-18"
+  },
+  "olfactory:tom-ford-taormina-orange": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/17784989-1905350049036652.jpg?v=1796239255",
+   "m": "Tom Ford",
+   "min": 999.0,
+   "p": 999.0,
+   "s": "50 ml",
+   "t": "Taormina Orange",
+   "tester": false,
+   "var": 45200477716539,
+   "visto": "2026-12-18"
+  },
+  "olfactory:tom-ford-tobacco-chocolat": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T4Q901_3000x3000_0.png?v=1796239117",
+   "m": "Tom Ford",
+   "min": 299.0,
+   "p": 299.0,
+   "s": "100 ml",
+   "t": "Tobacco Chocolat",
+   "tester": false,
+   "var": 45200477356091,
+   "visto": "2026-12-18"
   },
   "olfactory:uniquee-luxury-beverly-hills-exclusive": {
    "a": false,
@@ -14511,16 +14823,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-p-33-blank-page": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/39043_NA_1__46957.jpg?v=1746458899",
    "m": "Xerjoff",
    "min": 177.0,
-   "p": 177.0,
+   "p": 209.0,
    "s": "100 ml",
    "t": "P.33 Blank Page",
-   "tester": false,
-   "var": 42173925195835,
+   "tester": true,
+   "var": 42173925228603,
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-shooting-stars-cruz-del-sur-i": {
@@ -14719,8 +15031,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "393909b0c7a1efcb903b4d01b8fef42307816623",
- "ultima": "17/12 05:18",
+ "site_hash": "36ba7e472111f4798b0d9a80c6e878d182f6c45c",
+ "ultima": "18/12 06:22",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
@@ -14747,6 +15059,7 @@
   "olfactory:acqua-di-parma-blu-mediterraneo-arancia-di-capri",
   "olfactory:acqua-di-parma-blu-mediterraneo-mandarino-di-sicilia",
   "olfactory:acqua-di-parma-blu-mediterraneo-mirto-di-panarea",
+  "olfactory:acqua-di-parma-colonia-eau-de-cologne",
   "olfactory:acqua-di-parma-colonia-il-profumo",
   "olfactory:acqua-di-parma-gelsomino-a-freddo",
   "olfactory:acqua-di-parma-luce-di-rosa",
@@ -14993,6 +15306,7 @@
   "olfactory:goldfield-and-banks-pacific-rock-swell",
   "olfactory:goldfield-and-banks-tales-of-amber",
   "olfactory:goldfield-banks-purple-suede-edp",
+  "olfactory:goldfield-banks-sunset-hour-dark-peach-edp",
   "olfactory:goldfield-banks-sunset-hour-edp",
   "olfactory:gritti-19-68",
   "olfactory:gritti-adele",
@@ -15168,6 +15482,7 @@
   "olfactory:nobile-1942-la-stanza-delle-bambole",
   "olfactory:nobile-1942-patchouli-nobile",
   "olfactory:nobile-1942-pontevecchio-exceptional-edition-women",
+  "olfactory:nobile-1942-vespri-esperidati-exceptional-edition",
   "olfactory:oman-luxury-caden",
   "olfactory:ormonde-jayne-kashmir",
   "olfactory:ormonde-jayne-montabaco-aruba",
@@ -15287,8 +15602,22 @@
   "olfactory:thameen-opaline",
   "olfactory:thameen-peregrina",
   "olfactory:tom-ford-black-orchid-edt",
+  "olfactory:tom-ford-black-orchid-reserve-parfum",
   "olfactory:tom-ford-bois-pacifique-50ml",
+  "olfactory:tom-ford-figue-erotique-private-blend",
+  "olfactory:tom-ford-grey-vetiver-edt",
+  "olfactory:tom-ford-grey-vetiver-parfum",
+  "olfactory:tom-ford-neroli-portofino-hand-body-wash",
   "olfactory:tom-ford-ombre-leather",
+  "olfactory:tom-ford-ombre-leather-reserve-parfum",
+  "olfactory:tom-ford-oud-voyager",
+  "olfactory:tom-ford-private-blend-mini-discovery-set",
+  "olfactory:tom-ford-rose-exposed",
+  "olfactory:tom-ford-soleil-blanc-shower-gel",
+  "olfactory:tom-ford-soleil-neige-edp",
+  "olfactory:tom-ford-soleil-neige-parfum",
+  "olfactory:tom-ford-taormina-orange",
+  "olfactory:tom-ford-tobacco-chocolat",
   "olfactory:uniquee-luxury-beverly-hills-exclusive",
   "olfactory:v-canto-alki",
   "olfactory:v-canto-arkano-del-sole",
