@@ -1,8 +1,8 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-12-18",
-  "venba": "2026-12-18"
+  "niche": "2026-12-19",
+  "venba": "2026-12-19"
  },
  "batimento": "2026-51",
  "cb": {
@@ -1002,9 +1002,73 @@
    "parar",
    "Tom Ford"
   ],
+  "323": [
+   "nao_vigiar",
+   "olfactory:thameen-carved-oud-extrait-de-parfum"
+  ],
+  "324": [
+   "parar",
+   "Thameen"
+  ],
+  "325": [
+   "nao_vigiar",
+   "olfactory:maison-crivelli-oud-maracuja-scented-candle"
+  ],
+  "326": [
+   "parar",
+   "Maison Crivelli"
+  ],
+  "327": [
+   "nao_vigiar",
+   "olfactory:widian-mandarine"
+  ],
+  "328": [
+   "parar",
+   "Widian"
+  ],
+  "329": [
+   "nao_vigiar",
+   "olfactory:thameen-opaline"
+  ],
   "33": [
    "nao_vigiar",
    "olfactory:clive-christian-crown-collection-town-country"
+  ],
+  "330": [
+   "parar",
+   "Thameen"
+  ],
+  "331": [
+   "nao_vigiar",
+   "olfactory:thameen-imperial-crown"
+  ],
+  "332": [
+   "parar",
+   "Thameen"
+  ],
+  "333": [
+   "nao_vigiar",
+   "olfactory:thameen-florentine-diamond-eau-de-parfum"
+  ],
+  "334": [
+   "parar",
+   "Thameen"
+  ],
+  "335": [
+   "nao_vigiar",
+   "olfactory:thameen-florentine-diamond"
+  ],
+  "336": [
+   "parar",
+   "Thameen"
+  ],
+  "337": [
+   "nao_vigiar",
+   "olfactory:thameen-coronet"
+  ],
+  "338": [
+   "parar",
+   "Thameen"
   ],
   "34": [
    "parar",
@@ -1295,7 +1359,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 322,
+ "cb_n": 338,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -1758,6 +1822,7 @@
    "ateliers-des-ors-noir-by-night-edp",
    "ateliers-des-ors-nuda-veritas-extrait",
    "ateliers-des-ors-riviera-collection-pomelo-riviera",
+   "ateliers-des-ors-riviera-collection-riviera-drive",
    "ateliers-des-ors-riviera-collection-riviera-lazuli",
    "ateliers-des-ors-riviera-sunrise-edp",
    "ateliers-des-ors-white-collection-crepuscule-des-amres",
@@ -6881,14 +6946,14 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "18/12 06:22 nenhum produto respondeu",
+  "niche": "19/12 01:46 nenhum produto respondeu",
   "olfactory": "12/12 07:04 HTTP 403 em /products.json",
-  "venba": "18/12 06:21 nenhum produto respondeu (15 erros)"
+  "venba": "19/12 01:45 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 35,
+  "niche": 36,
   "olfactory": 0,
-  "venba": 38
+  "venba": 39
  },
  "lojas_extra": {},
  "marcas": [
@@ -7335,7 +7400,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:amouage-honour-woman-43-extrait": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/e0c1efe0-9239-45c8-9ecd-e598f24d53d0.jpg?v=1794150194",
    "m": "Amouage",
@@ -7894,7 +7959,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:bdk-parfums-velvet-tonka-edp": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Velvet-Tonka_1.webp?v=1754288842",
    "m": "BDK Parfums",
@@ -9025,16 +9090,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:creed-erolfa": {
-   "a": true,
-   "c": 470.0,
+   "a": false,
+   "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B05-1_11d4b14a-caaa-4709-80e0-87bc6a6cdc98.jpg?v=1779122123",
    "m": "Creed",
    "min": 259.99,
-   "p": 259.99,
-   "s": "100 ml",
+   "p": 635.0,
+   "s": "500 ml",
    "t": "Erolfa",
    "tester": false,
-   "var": 40703895601211,
+   "var": 40703895535675,
    "visto": "2026-11-11"
   },
   "olfactory:creed-iris-debonair": {
@@ -10273,16 +10338,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:gritti-19-68": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/gritti-19-68.png?v=1742680929",
    "m": "Gritti",
    "min": 75.0,
-   "p": 75.0,
+   "p": 79.0,
    "s": "100 ml",
    "t": "19-68",
-   "tester": true,
-   "var": 43483294662715,
+   "tester": false,
+   "var": 42091957256251,
    "visto": "2026-11-11"
   },
   "olfactory:gritti-adele": {
@@ -11209,7 +11274,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:maison-crivelli-oud-maracuja-scented-candle": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_c8c53b0c-08d8-48c1-8d82-12d9856f4cb5.webp?v=1794934171",
    "m": "Maison Crivelli",
@@ -12304,11 +12369,11 @@
    "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Parfums_de_Nicolai_Oud_Sublime_35ml_1__32014_800x800_72a3b4ff-6de4-488d-b1cc-440c9406d1ee.webp?v=1779648794",
-   "m": "Nicolai Les",
+   "m": "Nicolai Parfumeur Createur",
    "min": 216.0,
    "p": 216.0,
    "s": "35 ml",
-   "t": "Oud Sublime Elixir De Parfum Spray",
+   "t": "Nicolai Les - Oud Sublime Elixir De Parfum Spray",
    "tester": false,
    "var": 43543791042619,
    "visto": "2026-11-11"
@@ -12317,17 +12382,17 @@
    "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/POUDRE_DE_MUSC_30ML.webp?v=1795129943",
-   "m": "Nicolai Les",
+   "m": "Nicolai Parfumeur Createur",
    "min": 158.0,
    "p": 158.0,
    "s": "250 ml",
-   "t": "Poudre De Musc Intense",
+   "t": "Nicolai Les - Poudre De Musc Intense",
    "tester": false,
    "var": 45032139882555,
    "visto": "2026-11-20"
   },
   "olfactory:nishane-ani": {
-   "a": false,
+   "a": true,
    "c": 380.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/Nishane-ani.png?v=1751389979",
    "m": "Nishane",
@@ -12340,7 +12405,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:nishane-b-612-extrait-de-parfum": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/o.53494-1-scaled.jpg?v=1751390183",
    "m": "Nishane",
@@ -12366,12 +12431,12 @@
    "visto": "2026-11-11"
   },
   "olfactory:nishane-hacivat": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B09-10_bfe7b70a-df7b-497c-87ac-56c82ddf9690.jpg?v=1779151609",
    "m": "Nishane",
    "min": 139.0,
-   "p": 139.0,
+   "p": 139.99,
    "s": "100 ml",
    "t": "Hacivat Perfume",
    "tester": false,
@@ -12379,16 +12444,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:nishane-hacivat-x-extrait-de-parfume": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B03-6_2fbbe6d9-ac12-4045-82da-489753f35fe7.jpg?v=1779118424",
    "m": "Nishane",
-   "min": 169.0,
-   "p": 169.0,
+   "min": 155.0,
+   "p": 155.0,
    "s": "100 ml",
    "t": "Hacivat X - Extrait De Parfum",
-   "tester": true,
-   "var": 41551027077179,
+   "tester": false,
+   "var": 41650040602683,
    "visto": "2026-11-11"
   },
   "olfactory:nishane-meant-to-be-seen": {
@@ -12626,20 +12691,20 @@
    "visto": "2026-11-11"
   },
   "olfactory:orto-parisi-seminalis": {
-   "a": false,
-   "c": 145.0,
+   "a": true,
+   "c": 139.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/C09-16.jpg?v=1781250874",
    "m": "Orto Parisi",
    "min": 109.99,
-   "p": 125.0,
+   "p": 119.0,
    "s": "50 ml",
    "t": "Seminalis",
-   "tester": false,
-   "var": 40703977783355,
+   "tester": true,
+   "var": 41730744123451,
    "visto": "2026-11-11"
   },
   "olfactory:orto-parisi-terroni": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B01-10.jpg?v=1779115804",
    "m": "Orto Parisi",
@@ -12982,11 +13047,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/5fe29757-0168-48b5-88ad-47cc9150e5fd.jpg?v=1794218741",
    "m": "Thameen",
    "min": 82.0,
-   "p": 82.0,
-   "s": "50 ml",
+   "p": 119.0,
+   "s": "100 ml",
    "t": "Green Pearl",
-   "tester": true,
-   "var": 43483159298107,
+   "tester": false,
+   "var": 43163532656699,
    "visto": "2026-11-29"
   },
   "olfactory:patiala-thameen": {
@@ -13978,7 +14043,7 @@
    "visto": "2026-11-29"
   },
   "olfactory:thameen-carved-oud-extrait-de-parfum": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/46aa45e9-4178-4955-8239-8c2eb0897cc4_4f917df5-0282-4895-b6db-bcf309c1286f.jpg?v=1794218740",
    "m": "Thameen",
@@ -13991,7 +14056,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:thameen-constellation-diamond": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_017f510d-b295-4fd1-93d6-5ebd78c5669b.webp?v=1794934145",
    "m": "Thameen",
@@ -14004,7 +14069,7 @@
    "visto": "2026-11-18"
   },
   "olfactory:thameen-coronet": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_e94301b0-a701-45cf-82d2-6a068e0f171d.webp?v=1794934146",
    "m": "Thameen",
@@ -14017,7 +14082,7 @@
    "visto": "2026-11-18"
   },
   "olfactory:thameen-florentine-diamond": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_ca368fe9-b1d2-4b4a-afa7-86cf3515b95f.webp?v=1794934147",
    "m": "Thameen",
@@ -14030,7 +14095,7 @@
    "visto": "2026-11-18"
   },
   "olfactory:thameen-florentine-diamond-eau-de-parfum": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_7b2275fe-a4be-422b-94a0-eeed096e55ed.webp?v=1794934147",
    "m": "Thameen",
@@ -14043,7 +14108,7 @@
    "visto": "2026-11-18"
   },
   "olfactory:thameen-imperial-crown": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_85e61db3-0f78-4a2d-9e6e-87145e5c6a84.webp?v=1794934148",
    "m": "Thameen",
@@ -14056,7 +14121,7 @@
    "visto": "2026-11-18"
   },
   "olfactory:thameen-opaline": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_250ae607-1ad6-4e8b-8722-15cc04236aa6.webp?v=1794934148",
    "m": "Thameen",
@@ -14537,7 +14602,7 @@
    "visto": "2026-12-17"
   },
   "olfactory:widian-hili-parfum": {
-   "a": false,
+   "a": true,
    "c": 269.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A02-62.jpg?v=1780967516",
    "m": "Widian",
@@ -14550,16 +14615,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:widian-london": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A09-6.jpg?v=1770821277",
    "m": "Widian",
    "min": 229.99,
-   "p": 999.0,
-   "s": "50 ml",
+   "p": 249.0,
+   "s": "100 ml",
    "t": "London",
    "tester": false,
-   "var": 45828037771323,
+   "var": 42303153307707,
    "visto": "2026-11-11"
   },
   "olfactory:widian-london-black-edition": {
@@ -14576,7 +14641,7 @@
    "visto": "2026-12-17"
   },
   "olfactory:widian-mandarine": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_5dd90b73-dc40-4365-96bd-9c1fd27adf08.webp?v=1794934151",
    "m": "Widian",
@@ -14628,7 +14693,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-casamorati-1888-1888-edp": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/C05-11.jpg?v=1781247483",
    "m": "Xerjoff",
@@ -14654,7 +14719,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-casamorati-1888-quattro-pizzi": {
-   "a": false,
+   "a": true,
    "c": 305.1,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A02-41.jpg?v=1785132060",
    "m": "Xerjoff",
@@ -14758,7 +14823,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-k-collection-jabir": {
-   "a": false,
+   "a": true,
    "c": 316.4,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/images_e624250f-4252-4a99-b826-f6426313f279.jpg?v=1722079072",
    "m": "Xerjoff",
@@ -14798,28 +14863,28 @@
   },
   "olfactory:xerjoff-lira": {
    "a": true,
-   "c": 0,
+   "c": 305.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/C09-8.jpg?v=1781251408",
    "m": "Xerjoff",
    "min": 115.0,
-   "p": 115.0,
+   "p": 129.0,
    "s": "100 ml",
    "t": "Lira",
-   "tester": true,
-   "var": 40704124158011,
+   "tester": false,
+   "var": 40704124190779,
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-louis-xv-rose-parfum": {
-   "a": false,
+   "a": true,
    "c": 270.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/8054320904779-1_8875b2ba-b6e0-4c5c-a7fd-a9348483f91d.webp?v=1769636278",
    "m": "Xerjoff",
-   "min": 189.0,
-   "p": 189.0,
+   "min": 135.0,
+   "p": 135.0,
    "s": "50 ml",
    "t": "Louis XV Rose Parfum",
-   "tester": true,
-   "var": 43176821489723,
+   "tester": false,
+   "var": 43176821456955,
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-p-33-blank-page": {
@@ -14836,16 +14901,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-shooting-stars-cruz-del-sur-i": {
-   "a": false,
-   "c": 0,
+   "a": true,
+   "c": 275.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A01-33_f440ba48-830b-4959-bfd6-c531799082e3.jpg?v=1784706039",
    "m": "Xerjoff",
-   "min": 115.0,
-   "p": 115.0,
+   "min": 95.0,
+   "p": 95.0,
    "s": "50 ml",
    "t": "Shooting Stars - Cruz Del Sur I",
-   "tester": true,
-   "var": 41228833423419,
+   "tester": false,
+   "var": 40704027394107,
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-shooting-stars-kobe-edp": {
@@ -14953,29 +15018,29 @@
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-v-laylati": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B04-9.jpg?v=1779121808",
    "m": "Xerjoff",
-   "min": 173.0,
-   "p": 173.0,
-   "s": "100 ml",
+   "min": 95.0,
+   "p": 95.0,
+   "s": "50 ml",
    "t": "V - Laylati",
    "tester": false,
-   "var": 40704028770363,
+   "var": 40704028835899,
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-v-opera": {
-   "a": false,
-   "c": 0,
+   "a": true,
+   "c": 237.3,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/C01-17.jpg?v=1780926117",
    "m": "Xerjoff",
-   "min": 145.0,
-   "p": 145.0,
-   "s": "100 ml",
+   "min": 135.0,
+   "p": 135.0,
+   "s": "50 ml",
    "t": "V - Opera",
    "tester": false,
-   "var": 40704029032507,
+   "var": 40704028999739,
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-v-purple-accento-edp": {
@@ -15031,8 +15096,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "36ba7e472111f4798b0d9a80c6e878d182f6c45c",
- "ultima": "18/12 06:22",
+ "site_hash": "24de8c8ce2974fa948baf717b0e081e09e853138",
+ "ultima": "19/12 01:46",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
