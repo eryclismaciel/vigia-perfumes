@@ -1070,9 +1070,25 @@
    "parar",
    "Thameen"
   ],
+  "339": [
+   "nao_vigiar",
+   "olfactory:tom-ford-grey-vetiver-edp"
+  ],
   "34": [
    "parar",
    "Clive Christian"
+  ],
+  "340": [
+   "parar",
+   "Tom Ford"
+  ],
+  "341": [
+   "nao_vigiar",
+   "olfactory:sospiro-il-padrino"
+  ],
+  "342": [
+   "parar",
+   "Sospiro"
   ],
   "35": [
    "nao_vigiar",
@@ -1359,7 +1375,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 338,
+ "cb_n": 342,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -5832,6 +5848,11 @@
    "reminiscence-rose-tentation-edp",
    "reminiscence-souffle-ambre-intense-edt",
    "reminiscence-sous-un-mimosa-de-provence-edt",
+   "robert-piguet-casbah-edp",
+   "robert-piguet-fracas-edp",
+   "robert-piguet-fracas-parfum",
+   "robert-piguet-oud-delice-edp",
+   "robert-piguet-oud-edp",
    "roberto-ugolini-17-rosso",
    "roberto-ugolini-blue-suede-shoes",
    "roberto-ugolini-giardino-di-boboli",
@@ -6130,6 +6151,7 @@
    "sospiro-erba-leather-edp",
    "sospiro-erba-oud-edp",
    "sospiro-farsa",
+   "sospiro-il-padrino",
    "sospiro-liberto-edp",
    "sospiro-maraschino",
    "sospiro-pasticcio",
@@ -6499,6 +6521,7 @@
    "tom-ford-fougre-d-argent-decant",
    "tom-ford-fucking-fabolous-candle-tester",
    "tom-ford-fucking-fabulous-all-over-body",
+   "tom-ford-grey-vetiver-edp",
    "tom-ford-grey-vetiver-edt",
    "tom-ford-grey-vetiver-parfum",
    "tom-ford-jasmin-rouge-edp",
@@ -6946,14 +6969,14 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "19/12 01:46 nenhum produto respondeu",
+  "niche": "19/12 07:35 nenhum produto respondeu",
   "olfactory": "12/12 07:04 HTTP 403 em /products.json",
-  "venba": "19/12 01:45 nenhum produto respondeu (15 erros)"
+  "venba": "19/12 07:34 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 36,
+  "niche": 37,
   "olfactory": 0,
-  "venba": 39
+  "venba": 40
  },
  "lojas_extra": {},
  "marcas": [
@@ -13990,6 +14013,19 @@
    "var": 43139062825019,
    "visto": "2026-11-11"
   },
+  "olfactory:sospiro-il-padrino": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/13.jpg?v=1797668561",
+   "m": "Sospiro",
+   "min": 999.0,
+   "p": 999.0,
+   "s": "100 ml",
+   "t": "Il Padrino",
+   "tester": false,
+   "var": 45881159548987,
+   "visto": "2026-12-19"
+  },
   "olfactory:stephan-humbart-lucas-777-panthea-iris-edp": {
    "a": false,
    "c": 198.0,
@@ -14197,6 +14233,19 @@
    "tester": false,
    "var": 45200476635195,
    "visto": "2026-12-18"
+  },
+  "olfactory:tom-ford-grey-vetiver-edp": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/TOM-FORD-GREY-VETIVER.png?v=1661259896",
+   "m": "Tom Ford",
+   "min": 119.0,
+   "p": 119.0,
+   "s": "100 ml",
+   "t": "Grey Vetiver EDP",
+   "tester": false,
+   "var": 40704098664507,
+   "visto": "2026-12-19"
   },
   "olfactory:tom-ford-grey-vetiver-edt": {
    "a": false,
@@ -15096,8 +15145,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "24de8c8ce2974fa948baf717b0e081e09e853138",
- "ultima": "19/12 01:46",
+ "site_hash": "5ce5bbdb2969b70d9501a4c0cf5d6afe881dbcbe",
+ "ultima": "19/12 07:35",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
@@ -15654,6 +15703,7 @@
   "olfactory:simone-andreoli-criminal-lipstick-50ml-tester",
   "olfactory:simone-andreoli-smoke-of-desert",
   "olfactory:sospiro-farsa",
+  "olfactory:sospiro-il-padrino",
   "olfactory:stephan-humbart-lucas-777-panthea-iris-edp",
   "olfactory:stephan-humbert-lucas-snake-collection-venom-incarnat-edp",
   "olfactory:sultan-vetiver",
@@ -15670,6 +15720,7 @@
   "olfactory:tom-ford-black-orchid-reserve-parfum",
   "olfactory:tom-ford-bois-pacifique-50ml",
   "olfactory:tom-ford-figue-erotique-private-blend",
+  "olfactory:tom-ford-grey-vetiver-edp",
   "olfactory:tom-ford-grey-vetiver-edt",
   "olfactory:tom-ford-grey-vetiver-parfum",
   "olfactory:tom-ford-neroli-portofino-hand-body-wash",
