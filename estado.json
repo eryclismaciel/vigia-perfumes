@@ -1,10 +1,10 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-12-20",
-  "venba": "2026-12-20"
+  "niche": "2026-12-21",
+  "venba": "2026-12-21"
  },
- "batimento": "2026-51",
+ "batimento": "2026-52",
  "cb": {
   "1": [
    "nao_vigiar",
@@ -1090,6 +1090,22 @@
    "parar",
    "Sospiro"
   ],
+  "343": [
+   "nao_vigiar",
+   "olfactory:mancera-instant-crush"
+  ],
+  "344": [
+   "parar",
+   "Mancera"
+  ],
+  "345": [
+   "nao_vigiar",
+   "olfactory:mes-bisous-stealing-the-spotlight"
+  ],
+  "346": [
+   "parar",
+   "Mes Bisous"
+  ],
   "35": [
    "nao_vigiar",
    "olfactory:clive-christian-noble-xxi-art-deco-amberwood"
@@ -1375,7 +1391,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 342,
+ "cb_n": 346,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -4798,6 +4814,7 @@
    "mes-bisous-oud-hypnotique",
    "mes-bisous-out-of-reach",
    "mes-bisous-passion-island",
+   "mes-bisous-stealing-the-spotlight",
    "mes-bisous-tobacco-flirting-with-vanilla",
    "mfk-ac35",
    "mfk-afe70",
@@ -7073,14 +7090,14 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "20/12 04:50 nenhum produto respondeu",
+  "niche": "21/12 04:50 nenhum produto respondeu",
   "olfactory": "12/12 07:04 HTTP 403 em /products.json",
-  "venba": "20/12 04:50 nenhum produto respondeu (15 erros)"
+  "venba": "21/12 04:50 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 38,
+  "niche": 39,
   "olfactory": 0,
-  "venba": 41
+  "venba": 42
  },
  "lojas_extra": {},
  "marcas": [
@@ -11639,8 +11656,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B04-14.jpg?v=1779122002",
    "m": "Mancera",
-   "min": 72.0,
-   "p": 72.0,
+   "min": 69.99,
+   "p": 69.99,
    "s": "120 ml",
    "t": "Instant Crush",
    "tester": false,
@@ -12010,6 +12027,19 @@
    "tester": false,
    "var": 44051735838779,
    "visto": "2026-11-11"
+  },
+  "olfactory:mes-bisous-stealing-the-spotlight": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/spotlight-100ml-1.webp?v=1797757339",
+   "m": "Mes Bisous",
+   "min": 999.0,
+   "p": 999.0,
+   "s": "100 ml",
+   "t": "Stealing the Spotlight",
+   "tester": false,
+   "var": 45890969796667,
+   "visto": "2026-12-21"
   },
   "olfactory:micallef-ananda-nectar-50ml-tester": {
    "a": true,
@@ -15288,8 +15318,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "3bb2f36f14c5de667cfb2359d526eba6f2b2a2a2",
- "ultima": "20/12 04:51",
+ "site_hash": "1794ee64073c959b9127838f6e093e6c355955f9",
+ "ultima": "21/12 04:51",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
@@ -15684,6 +15714,7 @@
   "olfactory:memo-paris-zante",
   "olfactory:mes-bisous-crumble-me-softly",
   "olfactory:mes-bisous-discovery-set",
+  "olfactory:mes-bisous-stealing-the-spotlight",
   "olfactory:micallef-ananda-nectar-50ml-tester",
   "olfactory:micallef-gntonic-virgin-100ml-tester",
   "olfactory:micallef-purple-love-100ml-tester",
