@@ -1,8 +1,8 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-12-21",
-  "venba": "2026-12-21"
+  "niche": "2026-12-22",
+  "venba": "2026-12-22"
  },
  "batimento": "2026-52",
  "cb": {
@@ -1106,13 +1106,77 @@
    "parar",
    "Mes Bisous"
   ],
+  "347": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-london-spice"
+  ],
+  "348": [
+   "parar",
+   "Fragrance du Bois"
+  ],
+  "349": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-brume-du-matin"
+  ],
   "35": [
    "nao_vigiar",
    "olfactory:clive-christian-noble-xxi-art-deco-amberwood"
   ],
+  "350": [
+   "parar",
+   "Fragrance du Bois"
+  ],
+  "351": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-cavort"
+  ],
+  "352": [
+   "parar",
+   "Fragrance du Bois"
+  ],
+  "353": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-siberian-rose"
+  ],
+  "354": [
+   "parar",
+   "Fragrance du Bois"
+  ],
+  "355": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-oud-rose-intense"
+  ],
+  "356": [
+   "parar",
+   "Fragrance du Bois"
+  ],
+  "357": [
+   "nao_vigiar",
+   "olfactory:fragrance-du-bois-milano-edp"
+  ],
+  "358": [
+   "parar",
+   "Fragrance du Bois"
+  ],
+  "359": [
+   "nao_vigiar",
+   "olfactory:boadicea-the-victorious-the-citrus-gift-set"
+  ],
   "36": [
    "parar",
    "Clive Christian"
+  ],
+  "360": [
+   "parar",
+   "Boadicea the Victorious"
+  ],
+  "361": [
+   "nao_vigiar",
+   "olfactory:pana-dora-forever-love"
+  ],
+  "362": [
+   "parar",
+   "Pana Dora"
   ],
   "37": [
    "nao_vigiar",
@@ -1391,7 +1455,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 346,
+ "cb_n": 362,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -7090,14 +7154,14 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "21/12 04:50 nenhum produto respondeu",
+  "niche": "22/12 03:58 nenhum produto respondeu",
   "olfactory": "12/12 07:04 HTTP 403 em /products.json",
-  "venba": "21/12 04:50 nenhum produto respondeu (15 erros)"
+  "venba": "22/12 03:57 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 39,
+  "niche": 40,
   "olfactory": 0,
-  "venba": 42
+  "venba": 43
  },
  "lojas_extra": {},
  "marcas": [
@@ -7470,8 +7534,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A08-25_d3eaca37-2a51-40bd-8ef5-052226b7e1f0.jpg?v=1765020293",
    "m": "Akro",
-   "min": 39.0,
-   "p": 39.99,
+   "min": 37.99,
+   "p": 37.99,
    "s": "30 ml",
    "t": "Malt - EDP",
    "tester": false,
@@ -7743,8 +7807,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/db0f9782-26e9-463f-9890-bcae86eea3e0.jpg?v=1794153483",
    "m": "Attar Al Has",
-   "min": 169.0,
-   "p": 169.0,
+   "min": 139.0,
+   "p": 139.0,
    "s": "100 ml",
    "t": "Anatolian Rose",
    "tester": true,
@@ -7769,8 +7833,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/G11-7.jpg?v=1785594241",
    "m": "Attar Al Has",
-   "min": 175.0,
-   "p": 175.0,
+   "min": 159.0,
+   "p": 159.0,
    "s": "100 ml",
    "t": "Harmonic Tourmaline",
    "tester": false,
@@ -7782,12 +7846,12 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/dac4e846-67cd-4d84-b3eb-f19b2ec8d472.jpg?v=1794153485",
    "m": "Attar Al Has",
-   "min": 159.0,
-   "p": 159.0,
+   "min": 149.0,
+   "p": 149.0,
    "s": "100 ml",
    "t": "Leather Effecto",
-   "tester": true,
-   "var": 43139066363963,
+   "tester": false,
+   "var": 43052838617147,
    "visto": "2026-11-11"
   },
   "olfactory:attar-al-has-libertys-way": {
@@ -8272,7 +8336,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-bodacious": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/1d79ae47-f2bb-4a5e-ab68-851b0bc526b3.jpg?v=1794154784",
    "m": "Boadicea The Victorious",
@@ -8337,7 +8401,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-dragon-edp": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/5e474e41-d53a-4e4a-8f8c-080c9db7c9c6.jpg?v=1794154785",
    "m": "Boadicea The Victorious",
@@ -8584,7 +8648,7 @@
    "visto": "2026-11-27"
   },
   "olfactory:boadicea-the-victorious-the-citrus-gift-set": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Citrus_Front_10mlGiftSet_b5d96f7c-159a-4e66-8397-7e41a29640e2.webp?v=1785188065",
    "m": "Boadicea The Victorious",
@@ -8636,16 +8700,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-valiant-parfum": {
-   "a": false,
-   "c": 633.0,
+   "a": true,
+   "c": 650.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/273b29d3-2204-4e97-bda7-10a53f15aeba.jpg?v=1794154795",
    "m": "Boadicea The Victorious",
    "min": 439.0,
-   "p": 545.0,
+   "p": 475.0,
    "s": "100 ml",
    "t": "Valiant parfum",
-   "tester": true,
-   "var": 40704095223867,
+   "tester": false,
+   "var": 40704095289403,
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-violet-sapphire-supercarged": {
@@ -8666,8 +8730,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/images_4757c9aa-ec3d-46ae-b10e-231065581a5a.jpg?v=1794928622",
    "m": "Bond No.9",
-   "min": 230.0,
-   "p": 230.0,
+   "min": 199.0,
+   "p": 199.0,
    "s": "100 ml",
    "t": "Bond No 9 - Chelsea Flowers",
    "tester": true,
@@ -8718,8 +8782,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/79453db10e766ab24f31b29f3699eea9.webp?v=1794929550",
    "m": "Bond No.9",
-   "min": 230.0,
-   "p": 230.0,
+   "min": 199.0,
+   "p": 199.0,
    "s": "100 ml",
    "t": "Bond No 9 - New York Flowers",
    "tester": true,
@@ -8823,11 +8887,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/F07-7.jpg?v=1779794779",
    "m": "Borntostandout",
    "min": 169.99,
-   "p": 179.0,
+   "p": 169.99,
    "s": "100 ml",
    "t": "Indecent Cherry - EDP",
-   "tester": true,
-   "var": 43557377343547,
+   "tester": false,
+   "var": 42225178673211,
    "visto": "2026-11-11"
   },
   "olfactory:borntostandout-purple-stain": {
@@ -8991,8 +9055,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B02-10.jpg?v=1779117162",
    "m": "Caron",
-   "min": 119.0,
-   "p": 119.0,
+   "min": 109.0,
+   "p": 109.0,
    "s": "100 ml",
    "t": "Poivre Imperial",
    "tester": false,
@@ -10001,7 +10065,7 @@
    "visto": "2026-11-29"
   },
   "olfactory:fragrance-du-bois-brume-du-matin": {
-   "a": false,
+   "a": true,
    "c": 275.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/01d62431-ba9b-485c-b4ea-3bebab3043c9.jpg?v=1794160345",
    "m": "Fragrance Du Bois",
@@ -10014,7 +10078,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-cavort": {
-   "a": false,
+   "a": true,
    "c": 320.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B04-4.jpg?v=1779121547",
    "m": "Fragrance Du Bois",
@@ -10040,7 +10104,7 @@
    "visto": "2026-11-20"
   },
   "olfactory:fragrance-du-bois-london-spice": {
-   "a": false,
+   "a": true,
    "c": 320.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Untitleddesign_62_13214814-23a8-4678-8e5e-fb0af48bd9fe.png?v=1752751813",
    "m": "Fragrance Du Bois",
@@ -10092,7 +10156,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-milano-edp": {
-   "a": false,
+   "a": true,
    "c": 275.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/51d42552-a988-4631-a6c2-1927808a139d.jpg?v=1794160346",
    "m": "Fragrance Du Bois",
@@ -10183,16 +10247,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-oud-rose-intense": {
-   "a": false,
+   "a": true,
    "c": 342.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/c64751b3-4022-4489-ad70-e290cd140986.jpg?v=1794160346",
    "m": "Fragrance Du Bois",
    "min": 189.0,
-   "p": 299.0,
-   "s": "50 ml",
+   "p": 235.0,
+   "s": "100 ml",
    "t": "Oud Rose Intense",
-   "tester": true,
-   "var": 42588160819259,
+   "tester": false,
+   "var": 40704148963387,
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-parisian-oud-edp": {
@@ -10261,7 +10325,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-siberian-rose": {
-   "a": false,
+   "a": true,
    "c": 275.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A02-65.jpg?v=1780967605",
    "m": "Fragrance Du Bois",
@@ -12809,16 +12873,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:ormonde-jayne-kashmir": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/kashmir-ormonde-jayne-337617_650x_7c00972e-905e-4b9a-8527-0c36e4642cde.webp?v=1767939915",
    "m": "Ormonde Jayne",
-   "min": 129.0,
-   "p": 129.0,
+   "min": 121.0,
+   "p": 121.0,
    "s": "88 ml",
    "t": "Kashmir",
-   "tester": true,
-   "var": 42469389336635,
+   "tester": false,
+   "var": 42391900586043,
    "visto": "2026-11-11"
   },
   "olfactory:ormonde-jayne-montabaco-aruba": {
@@ -12913,16 +12977,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:pana-dora-forever-love": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/6cf3bb92-66d6-42f2-ad4f-793ffd5efbb7.jpg?v=1794216208",
    "m": "Pana Dora",
    "min": 149.0,
-   "p": 175.0,
+   "p": 149.0,
    "s": "100 ml",
    "t": "Forever Love",
    "tester": false,
-   "var": 43448364892219,
+   "var": 43421796499515,
    "visto": "2026-11-11"
   },
   "olfactory:pana-dora-oud-republic": {
@@ -14083,16 +14147,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:rosendo-mateu-incense-wood": {
-   "a": false,
-   "c": 128.0,
+   "a": true,
+   "c": 172.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/incensewood_1.png?v=1661261477",
    "m": "Rosendo Mateu",
-   "min": 99.0,
-   "p": 99.0,
+   "min": 94.0,
+   "p": 94.0,
    "s": "100 ml",
    "t": "Incense Wood",
-   "tester": true,
-   "var": 40704213516347,
+   "tester": false,
+   "var": 40704213483579,
    "visto": "2026-11-11"
   },
   "olfactory:rosendo-mateu-olfactive-expressions-n-5": {
@@ -14109,16 +14173,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:rosendo-mateu-olfactive-expressions-n-8": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/C03-8_412dfd44-c097-445d-9783-f2e9e688106d.jpg?v=1786402041",
    "m": "Rosendo Mateu",
-   "min": 89.0,
-   "p": 89.0,
+   "min": 80.0,
+   "p": 80.0,
    "s": "100 ml",
    "t": "Olfactive Expressions -  N° 8",
-   "tester": true,
-   "var": 42356543488059,
+   "tester": false,
+   "var": 41880872714299,
    "visto": "2026-11-11"
   },
   "olfactory:simone-andreoli-apricot-innocence-50ml": {
@@ -15318,8 +15382,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "1794ee64073c959b9127838f6e093e6c355955f9",
- "ultima": "21/12 04:51",
+ "site_hash": "b3b3b510c05d92756fcd66ebda2f720a38026003",
+ "ultima": "22/12 03:59",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
