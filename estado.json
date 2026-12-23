@@ -1,8 +1,8 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-12-22",
-  "venba": "2026-12-22"
+  "niche": "2026-12-23",
+  "venba": "2026-12-23"
  },
  "batimento": "2026-52",
  "cb": {
@@ -1178,9 +1178,73 @@
    "parar",
    "Pana Dora"
   ],
+  "363": [
+   "nao_vigiar",
+   "olfactory:tom-ford-oud-voyager"
+  ],
+  "364": [
+   "parar",
+   "Tom Ford"
+  ],
+  "365": [
+   "nao_vigiar",
+   "olfactory:tom-ford-soleil-neige-edp"
+  ],
+  "366": [
+   "parar",
+   "Tom Ford"
+  ],
+  "367": [
+   "nao_vigiar",
+   "olfactory:tom-ford-taormina-orange"
+  ],
+  "368": [
+   "parar",
+   "Tom Ford"
+  ],
+  "369": [
+   "nao_vigiar",
+   "olfactory:tom-ford-tobacco-chocolat"
+  ],
   "37": [
    "nao_vigiar",
    "olfactory:clive-christian-noble-xxi-art-deco-blonde-amber"
+  ],
+  "370": [
+   "parar",
+   "Tom Ford"
+  ],
+  "371": [
+   "nao_vigiar",
+   "olfactory:tom-ford-figue-erotique-private-blend"
+  ],
+  "372": [
+   "parar",
+   "Tom Ford"
+  ],
+  "373": [
+   "nao_vigiar",
+   "olfactory:tom-ford-rose-exposed"
+  ],
+  "374": [
+   "parar",
+   "Tom Ford"
+  ],
+  "375": [
+   "nao_vigiar",
+   "olfactory:tom-ford-private-blend-mini-discovery-set"
+  ],
+  "376": [
+   "parar",
+   "Tom Ford"
+  ],
+  "377": [
+   "nao_vigiar",
+   "olfactory:tom-ford-black-orchid-reserve-parfum"
+  ],
+  "378": [
+   "parar",
+   "Tom Ford"
   ],
   "38": [
    "parar",
@@ -1455,7 +1519,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 362,
+ "cb_n": 378,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -7154,14 +7218,14 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "22/12 03:58 nenhum produto respondeu",
+  "niche": "23/12 04:45 nenhum produto respondeu",
   "olfactory": "12/12 07:04 HTTP 403 em /products.json",
-  "venba": "22/12 03:57 nenhum produto respondeu (15 erros)"
+  "venba": "23/12 04:44 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 40,
+  "niche": 41,
   "olfactory": 0,
-  "venba": 43
+  "venba": 44
  },
  "lojas_extra": {},
  "marcas": [
@@ -8973,7 +9037,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:byredo-parfums-absolu-collection-bal-dafrique": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/86656da5-36cd-45a4-bbc2-bad311faa6ac.jpg?v=1757095047",
    "m": "Byredo",
@@ -9393,8 +9457,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Sept2026DRow-18.jpg?v=1792292606",
    "m": "Editions de Parfums Frederic Malle",
-   "min": 239.0,
-   "p": 239.0,
+   "min": 219.0,
+   "p": 219.0,
    "s": "100 ml",
    "t": "Geranium Pour Monsieur",
    "tester": false,
@@ -9510,8 +9574,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/284459_450ee91b-2d60-4a3e-a667-b84991a996e0.jpg?v=1780763047",
    "m": "Escentric Molecules",
-   "min": 99.0,
-   "p": 99.0,
+   "min": 89.0,
+   "p": 89.0,
    "s": "100 ml",
    "t": "Escentric 03",
    "tester": true,
@@ -9575,8 +9639,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/F03-33.jpg?v=1785564406",
    "m": "Escentric Molecules",
-   "min": 102.0,
-   "p": 102.0,
+   "min": 85.0,
+   "p": 85.0,
    "s": "100 ml",
    "t": "Molecule 03",
    "tester": false,
@@ -9978,8 +10042,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/E10-36.jpg?v=1786479258",
    "m": "Filippo Sorcinelli",
-   "min": 132.0,
-   "p": 132.0,
+   "min": 125.0,
+   "p": 125.0,
    "s": "100 ml",
    "t": "Lascia Che Io Pianga - Extrait de parfum",
    "tester": true,
@@ -9991,8 +10055,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/375x500.74666.jpg?v=1772416606",
    "m": "Filippo Sorcinelli",
-   "min": 205.0,
-   "p": 206.0,
+   "min": 179.0,
+   "p": 179.0,
    "s": "100 ml",
    "t": "Lux Visionaria - Extrait de parfum",
    "tester": false,
@@ -10078,7 +10142,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-cavort": {
-   "a": true,
+   "a": false,
    "c": 320.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B04-4.jpg?v=1779121547",
    "m": "Fragrance Du Bois",
@@ -10356,7 +10420,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/fbcab8e5-a10d-4baa-adae-764b33a05318.jpg?v=1794160347",
    "m": "Fragrance Du Bois",
    "min": 175.0,
-   "p": 175.0,
+   "p": 185.0,
    "s": "75 ml",
    "t": "Sirene Privee",
    "tester": false,
@@ -10520,7 +10584,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:goldfield-banks-sunset-hour-dark-peach-edp": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Sunset_Hour_Dark_Peach_Final_Validated_2026_Ecom.png?v=1797442113",
    "m": "Goldfield & Banks",
@@ -11469,7 +11533,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:maison-crivelli-hibiscus-mahajad": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/9321124b-9bfc-4033-b3e5-7e12cc9203f6.jpg?v=1794210225",
    "m": "Maison Crivelli",
@@ -11487,15 +11551,15 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/maison_crivelli_musc_nurasana_extrait_de_parfum_50_ml_1.jpg?v=1794925362",
    "m": "Maison Crivelli",
    "min": 249.0,
-   "p": 299.0,
-   "s": "50 ml",
+   "p": 399.0,
+   "s": "100 ml",
    "t": "Musc Nurasana",
    "tester": false,
-   "var": 45004657164347,
+   "var": 45004657197115,
    "visto": "2026-11-18"
   },
   "olfactory:maison-crivelli-oud-maracuja": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/4d1b63a9-3ea3-4d6b-8f1d-6105dd647353.jpg?v=1794210226",
    "m": "Maison Crivelli",
@@ -11547,7 +11611,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:maison-crivelli-tobacco-carnaval": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/MaisonCrivellitobaccocarnaval.webp?v=1795048791",
    "m": "Maison Crivelli",
@@ -12435,8 +12499,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/M05_100ml_Solo_St_On_Bottle_OnBaseLine.webp?v=1779649822",
    "m": "Molecule",
-   "min": 102.0,
-   "p": 102.0,
+   "min": 89.0,
+   "p": 89.0,
    "s": "100 ml",
    "t": "05",
    "tester": false,
@@ -12939,15 +13003,15 @@
   },
   "olfactory:orto-parisi-seminalis": {
    "a": true,
-   "c": 139.0,
+   "c": 145.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/C09-16.jpg?v=1781250874",
    "m": "Orto Parisi",
    "min": 109.99,
-   "p": 119.0,
+   "p": 125.0,
    "s": "50 ml",
    "t": "Seminalis",
-   "tester": true,
-   "var": 41730744123451,
+   "tester": false,
+   "var": 40703977783355,
    "visto": "2026-11-11"
   },
   "olfactory:orto-parisi-teroni-edp": {
@@ -13307,11 +13371,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/5fe29757-0168-48b5-88ad-47cc9150e5fd.jpg?v=1794218741",
    "m": "Thameen",
    "min": 82.0,
-   "p": 119.0,
-   "s": "100 ml",
+   "p": 94.0,
+   "s": "50 ml",
    "t": "Green Pearl",
    "tester": false,
-   "var": 43163532656699,
+   "var": 42065092739131,
    "visto": "2026-11-29"
   },
   "olfactory:patiala-thameen": {
@@ -13436,12 +13500,12 @@
    "c": 296.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/penhaligons-the-inimitable-william-penhaligon-eau-de-parfum-75ml_16361324_38499782_2048.jpg?v=1756984231",
    "m": "Penhaligon's",
-   "min": 235.0,
-   "p": 235.0,
+   "min": 225.0,
+   "p": 225.0,
    "s": "75 ml",
    "t": "Portraits The Inimitable William Edp",
-   "tester": false,
-   "var": 41365398945851,
+   "tester": true,
+   "var": 42395080884283,
    "visto": "2026-11-11"
   },
   "olfactory:penhaligons-sartorial-edt-spray-100ml-m": {
@@ -14264,7 +14328,7 @@
    "visto": "2026-12-19"
   },
   "olfactory:stephan-humbart-lucas-777-panthea-iris-edp": {
-   "a": false,
+   "a": true,
    "c": 198.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/b9ba175c-5b8f-41a7-b75a-10760aadc6a4.jpg?v=1794216242",
    "m": "Stephane Humbert Lucas",
@@ -14433,7 +14497,7 @@
    "visto": "2026-11-29"
   },
   "olfactory:tom-ford-black-orchid-reserve-parfum": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T1Z101_3000x3000_0.png?v=1796238905",
    "m": "Tom Ford",
@@ -14459,7 +14523,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:tom-ford-figue-erotique-private-blend": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T2KB01_3000x3000_0.png?v=1796239117",
    "m": "Tom Ford",
@@ -14485,7 +14549,7 @@
    "visto": "2026-12-19"
   },
   "olfactory:tom-ford-grey-vetiver-edt": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T3S301_3000x3000_0.png?v=1796241243",
    "m": "Tom Ford",
@@ -14524,20 +14588,20 @@
    "visto": "2026-12-18"
   },
   "olfactory:tom-ford-ombre-leather": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/T5Y-OMBRE_OC_100ML_A.jpg?v=1751437550",
    "m": "Tom Ford",
-   "min": 192.0,
-   "p": 192.0,
-   "s": "150 ml",
+   "min": 149.0,
+   "p": 149.0,
+   "s": "",
    "t": "Ombre Leather",
    "tester": false,
-   "var": 41263693889595,
+   "var": 45200389275707,
    "visto": "2026-11-11"
   },
   "olfactory:tom-ford-ombre-leather-reserve-parfum": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/2661177.png?v=1796239255",
    "m": "Tom Ford",
@@ -14550,7 +14614,7 @@
    "visto": "2026-12-18"
   },
   "olfactory:tom-ford-oud-voyager": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T5GD01_3000x3000_0.png?v=1796238904",
    "m": "Tom Ford",
@@ -14563,7 +14627,7 @@
    "visto": "2026-12-18"
   },
   "olfactory:tom-ford-private-blend-mini-discovery-set": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/17895269-2045337293350134.jpg?v=1796238905",
    "m": "Tom Ford",
@@ -14576,7 +14640,7 @@
    "visto": "2026-12-18"
   },
   "olfactory:tom-ford-rose-exposed": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T0KD01_3000x3000_0.png?v=1796238905",
    "m": "Tom Ford",
@@ -14602,7 +14666,7 @@
    "visto": "2026-12-18"
   },
   "olfactory:tom-ford-soleil-neige-edp": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T36D01_3000x3000_0.png?v=1796239117",
    "m": "Tom Ford",
@@ -14628,7 +14692,7 @@
    "visto": "2026-12-18"
   },
   "olfactory:tom-ford-taormina-orange": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/17784989-1905350049036652.jpg?v=1796239255",
    "m": "Tom Ford",
@@ -14641,7 +14705,7 @@
    "visto": "2026-12-18"
   },
   "olfactory:tom-ford-tobacco-chocolat": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T4Q901_3000x3000_0.png?v=1796239117",
    "m": "Tom Ford",
@@ -15382,8 +15446,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "b3b3b510c05d92756fcd66ebda2f720a38026003",
- "ultima": "22/12 03:59",
+ "site_hash": "1c2a997d4b95b8c0f3c0b991d2a75bd58b23d2e3",
+ "ultima": "23/12 04:45",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
