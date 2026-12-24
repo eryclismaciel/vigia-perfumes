@@ -1,8 +1,8 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-12-23",
-  "venba": "2026-12-23"
+  "niche": "2026-12-24",
+  "venba": "2026-12-24"
  },
  "batimento": "2026-52",
  "cb": {
@@ -1246,13 +1246,77 @@
    "parar",
    "Tom Ford"
   ],
+  "379": [
+   "nao_vigiar",
+   "olfactory:gritti-adele"
+  ],
   "38": [
    "parar",
    "Clive Christian"
   ],
+  "380": [
+   "parar",
+   "Gritti"
+  ],
+  "381": [
+   "nao_vigiar",
+   "olfactory:tom-ford-ombre-leather-reserve-parfum"
+  ],
+  "382": [
+   "parar",
+   "Tom Ford"
+  ],
+  "383": [
+   "nao_vigiar",
+   "olfactory:j-u-s-spritzlove"
+  ],
+  "384": [
+   "parar",
+   "J.U.S"
+  ],
+  "385": [
+   "nao_vigiar",
+   "olfactory:j-u-s-bloomastral"
+  ],
+  "386": [
+   "parar",
+   "J.U.S"
+  ],
+  "387": [
+   "nao_vigiar",
+   "olfactory:juliette-has-a-gun-liquid-illusion"
+  ],
+  "388": [
+   "parar",
+   "Juliette Has A Gun"
+  ],
+  "389": [
+   "nao_vigiar",
+   "olfactory:essential-parfums-tumultu"
+  ],
   "39": [
    "nao_vigiar",
    "olfactory:rosendo-mateu-olfactive-expressions-n-5"
+  ],
+  "390": [
+   "parar",
+   "Liquides Imaginaires"
+  ],
+  "391": [
+   "nao_vigiar",
+   "olfactory:filippo-sorcinelli-lux-visionaria"
+  ],
+  "392": [
+   "parar",
+   "Filippo Sorcinelli"
+  ],
+  "393": [
+   "nao_vigiar",
+   "olfactory:filippo-sorcinelli-lascia-che-io-pianga"
+  ],
+  "394": [
+   "parar",
+   "Filippo Sorcinelli"
   ],
   "4": [
    "parar",
@@ -1519,7 +1583,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 378,
+ "cb_n": 394,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -1712,6 +1776,7 @@
    "ajmal-purely-orient-vetiver-edp",
    "ajmal-rose-wood-edp",
    "ajmal-utopia-ii-for-men-edp",
+   "akro-awake-edp",
    "akro-bake-edp",
    "akro-breathe",
    "akro-crush-exdp",
@@ -2840,6 +2905,7 @@
    "coreterno-godimenta",
    "coreterno-hardkor",
    "coreterno-hierba-nera",
+   "coreterno-hypnorange",
    "coreterno-mystic-sugar",
    "coreterno-night-idol",
    "coreterno-no-sleep",
@@ -3114,6 +3180,7 @@
    "dusita-issara-extrait-de-parfum",
    "dusita-la-douceur-de-siam",
    "dusita-la-rhapsodie-noire",
+   "dusita-le-pavillon-dor",
    "dusita-le-sillage-blanc-edp",
    "dusita-melodie-de-lamour",
    "dusita-montri",
@@ -3686,6 +3753,7 @@
    "fugazzi-saint-remy",
    "fugazzi-sugardaddy",
    "fugazzi-thirsty",
+   "fugazzi-vanilla-haze",
    "fugazzi-workaholic",
    "g-b30",
    "gallivant-brooklyn-by-gallivant-edp",
@@ -3728,6 +3796,7 @@
    "giardini-di-toscana-oro-e-miele-100ml-tester",
    "giardini-di-toscana-ricordami-100ml-tester",
    "giardini-di-toscana-rosso-radice",
+   "giardini-di-toscana-rosso-rubino",
    "giardini-di-toscana-scintilla",
    "giardini-di-toscana-shabby-chic",
    "giardini-di-toscana-verde-respiro",
@@ -3786,6 +3855,7 @@
    "goldfield-banks-sunset-hour-edp",
    "goldfield-banks-white-sandalwood-edp",
    "gritti-19-68",
+   "gritti-adele",
    "gritti-anima-extrait-edp",
    "gritti-antalya",
    "gritti-aqua-incanta",
@@ -3805,6 +3875,7 @@
    "gritti-dame-de-lile",
    "gritti-decimo",
    "gritti-duchessa",
+   "gritti-eclectique",
    "gritti-fenice",
    "gritti-florian",
    "gritti-gossip-night-edp",
@@ -3819,6 +3890,7 @@
    "gritti-muskaria",
    "gritti-neroli-extreme",
    "gritti-noctem-arabs",
+   "gritti-oud-reale-extrait",
    "gritti-pomelo-absoluto",
    "gritti-pomelo-sorrento",
    "gritti-preludio",
@@ -4122,6 +4194,7 @@
    "jo-malone-pomegranate-noir-cologne",
    "jo-malone-poppy-barley-edc",
    "jo-malone-tuberose-angelica-intense",
+   "jo-malone-velvet-rose-oud-cologne-intense",
    "jo-malone-wild-bluebell-cologne",
    "jo-malone-wood-sage-sea-salt-body-cream",
    "jo-malone-wood-sage-sea-salt-body-hand-wash",
@@ -4327,11 +4400,13 @@
    "killian-fievre-verte",
    "killian-kissing",
    "la-vie-est-belle-edp-body-lotion-1",
+   "lalique-blue-rise-edp",
    "lalique-electric-purple-edp",
    "lalique-floral-bronze-men-edp",
    "lalique-glorious-indigo-edp",
    "lalique-imperial-green-edp",
    "lalique-infinite-shine-edp",
+   "lalique-pink-paradise-women-edp",
    "lalique-sweet-amber-edp",
    "lalique-velvet-plum-edp",
    "lalique-woody-gold-men-edp",
@@ -4646,6 +4721,7 @@
    "maison-francis-kurkdjian-baccarat-rouge-540-scented-body-oil-copy",
    "maison-francis-kurkdjian-baccarat-rouge-540-scented-solid",
    "maison-francis-kurkdjian-baccarat-rouge-540-travel-set",
+   "maison-francis-kurkdjian-candle-collection-3x95g",
    "maison-francis-kurkdjian-feminin-pluriel-eau-de-parfum",
    "maison-francis-kurkdjian-gentle-fluidity-gold",
    "maison-francis-kurkdjian-gentle-fluidity-silver",
@@ -4803,14 +4879,17 @@
    "masque-milano-white-whale-edp",
    "matiere-premiere-crystal-saffron",
    "matiere-premiere-crystal-saffron-extrait",
+   "matiere-premiere-crystal-saffron-hair-perfume",
    "matiere-premiere-discovery-set",
    "matiere-premiere-encens-suave-extrait",
    "matiere-premiere-falcon-leather-extrait",
    "matiere-premiere-falcon-leather-hair-perfume",
    "matiere-premiere-french-flower",
    "matiere-premiere-metal-lavender",
+   "matiere-premiere-parisian-musc-hair-perfume",
    "matiere-premiere-radical-rose-edp",
    "matiere-premiere-radical-rose-extrait",
+   "matiere-premiere-radical-rose-hair-perfume",
    "matiere-premiere-santal-austral-extrait",
    "matiere-premiere-vanilla-powder",
    "matiere-premiere-vanilla-powder-1",
@@ -5154,6 +5233,7 @@
    "mt-bv100",
    "mt-cg100",
    "mt-gf100",
+   "musicology-cause-im-happy-edp",
    "musicology-i-belong-to-u-edp",
    "musicology-white-is-wight-edp",
    "narciso-bleu-noir-homme",
@@ -5176,6 +5256,7 @@
    "nectar-olfactif-ambre-cristal-exp",
    "nectar-olfactif-cerana-exp",
    "nectar-olfactif-etoile-de-bali",
+   "nectar-olfactif-melipona",
    "nectar-olfactif-secret-du-nil",
    "nectar-olfactif-supreme-nectar",
    "nejma-2-perfume",
@@ -5266,6 +5347,7 @@
    "nishane-hacivat",
    "nishane-hacivat-hand-cream",
    "nishane-hacivat-x-extrait-de-parfume",
+   "nishane-hesperide-colognise",
    "nishane-hundred-silent-ways-x",
    "nishane-indian-oud-room-spray",
    "nishane-indian-oud-scented-candle",
@@ -5361,6 +5443,7 @@
    "obvious-un-oud-edp",
    "obvious-une-figue",
    "obvious-une-fleur-doranger",
+   "obvious-une-pistache",
    "obvious-une-pistache-edp",
    "obvious-une-vanille",
    "oj-e50",
@@ -5553,6 +5636,7 @@
    "oscar-london-chase-white-knight-extrait-de-parfum",
    "oscar-london-chase-white-queen-extrait-de-parfum",
    "oscar-london-chase-white-rook-extrait-de-parfum",
+   "paco-rabanne-1-million-elixir-intense-parfum",
    "paco-rabanne-1-million-parfum",
    "paco-rabanne-invictus-edt",
    "paco-rabanne-lady-million-edp",
@@ -6027,6 +6111,7 @@
    "regalien-hatir-extrait",
    "regalien-hazz-extrait",
    "regalien-heart-of-rose-exotic",
+   "regalien-heart-of-rose-extrait",
    "regalien-kashmeran-extrait",
    "regalien-marrakesh-extrait",
    "regalien-meftun-exdp",
@@ -7054,6 +7139,7 @@
    "xerjoff-join-the-club-kbridge-club",
    "xerjoff-join-the-club-marquee-edp",
    "xerjoff-join-the-club-more-than-words",
+   "xerjoff-join-the-club-shunkoin-edp",
    "xerjoff-k-blue-collection-astaral",
    "xerjoff-k-blue-collection-empiryan",
    "xerjoff-k-blue-collection-ether",
@@ -7218,14 +7304,14 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "23/12 04:45 nenhum produto respondeu",
+  "niche": "24/12 05:36 nenhum produto respondeu",
   "olfactory": "12/12 07:04 HTTP 403 em /products.json",
-  "venba": "23/12 04:44 nenhum produto respondeu (15 erros)"
+  "venba": "24/12 05:35 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 41,
+  "niche": 42,
   "olfactory": 0,
-  "venba": 44
+  "venba": 45
  },
  "lojas_extra": {},
  "marcas": [
@@ -7579,6 +7665,19 @@
    "tester": false,
    "var": 42592198328379,
    "visto": "2026-11-11"
+  },
+  "olfactory:akro-awake-edp": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A07-8.jpg?v=1765003691",
+   "m": "Akro",
+   "min": 95.0,
+   "p": 95.0,
+   "s": "100 ml",
+   "t": "Awake - EDP",
+   "tester": false,
+   "var": 41903764144187,
+   "visto": "2026-12-24"
   },
   "olfactory:akro-heat": {
    "a": true,
@@ -9691,8 +9790,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/E12-20.jpg?v=1785578076",
    "m": "Liquides Imaginaires",
-   "min": 80.0,
-   "p": 80.0,
+   "min": 69.0,
+   "p": 69.0,
    "s": "100 ml",
    "t": "Les Liquides Imaginaires - Tumultu",
    "tester": true,
@@ -10042,8 +10141,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/E10-36.jpg?v=1786479258",
    "m": "Filippo Sorcinelli",
-   "min": 125.0,
-   "p": 125.0,
+   "min": 119.99,
+   "p": 119.99,
    "s": "100 ml",
    "t": "Lascia Che Io Pianga - Extrait de parfum",
    "tester": true,
@@ -10055,8 +10154,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/375x500.74666.jpg?v=1772416606",
    "m": "Filippo Sorcinelli",
-   "min": 179.0,
-   "p": 179.0,
+   "min": 175.0,
+   "p": 175.0,
    "s": "100 ml",
    "t": "Lux Visionaria - Extrait de parfum",
    "tester": false,
@@ -10168,7 +10267,7 @@
    "visto": "2026-11-20"
   },
   "olfactory:fragrance-du-bois-london-spice": {
-   "a": true,
+   "a": false,
    "c": 320.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Untitleddesign_62_13214814-23a8-4678-8e5e-fb0af48bd9fe.png?v=1752751813",
    "m": "Fragrance Du Bois",
@@ -10389,7 +10488,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-siberian-rose": {
-   "a": true,
+   "a": false,
    "c": 275.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A02-65.jpg?v=1780967605",
    "m": "Fragrance Du Bois",
@@ -10505,6 +10604,19 @@
    "var": 44145033707579,
    "visto": "2026-11-11"
   },
+  "olfactory:giardini-di-toscana-rosso-rubino": {
+   "a": false,
+   "c": 150.0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Olfactory-25.jpg?v=1751263803",
+   "m": "Giardini Di Toscana",
+   "min": 95.0,
+   "p": 95.0,
+   "s": "100 ml",
+   "t": "Rosso Rubino",
+   "tester": false,
+   "var": 41852416294971,
+   "visto": "2026-12-24"
+  },
   "olfactory:giardini-di-toscana-shabby-chic": {
    "a": false,
    "c": 150.0,
@@ -10536,8 +10648,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/F07-11.jpg?v=1785498975",
    "m": "Gisada",
-   "min": 118.0,
-   "p": 118.0,
+   "min": 95.0,
+   "p": 95.0,
    "s": "100 ml",
    "t": "Luxury Collection Imperial",
    "tester": false,
@@ -10627,8 +10739,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/gritti_2.jpg?v=1751269284",
    "m": "Gritti",
-   "min": 95.0,
-   "p": 95.0,
+   "min": 85.0,
+   "p": 85.0,
    "s": "100 ml",
    "t": "Adele",
    "tester": true,
@@ -10653,8 +10765,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/E08-46.jpg?v=1786475130",
    "m": "Gritti",
-   "min": 79.0,
-   "p": 79.0,
+   "min": 69.0,
+   "p": 69.0,
    "s": "100 ml",
    "t": "Costiera Edp",
    "tester": true,
@@ -10673,6 +10785,19 @@
    "tester": false,
    "var": 42091958566971,
    "visto": "2026-11-11"
+  },
+  "olfactory:gritti-eclectique": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Eclectique_Gritti_Venetia.jpg?v=1754144425",
+   "m": "Gritti",
+   "min": 99.0,
+   "p": 99.0,
+   "s": "100 ml",
+   "t": "Eclectique",
+   "tester": false,
+   "var": 42361094766651,
+   "visto": "2026-12-24"
   },
   "olfactory:gritti-gossip-night-edp": {
    "a": false,
@@ -10718,8 +10843,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/D03-34.jpg?v=1785910102",
    "m": "Gritti",
-   "min": 85.0,
-   "p": 85.0,
+   "min": 79.0,
+   "p": 79.0,
    "s": "100 ml",
    "t": "Jacqueline",
    "tester": false,
@@ -10744,12 +10869,12 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B09-31.jpg?v=1785580167",
    "m": "Gritti",
-   "min": 109.0,
-   "p": 109.0,
+   "min": 84.0,
+   "p": 84.0,
    "s": "100 ml",
    "t": "Macrame",
-   "tester": true,
-   "var": 43278173503547,
+   "tester": false,
+   "var": 42091958730811,
    "visto": "2026-11-11"
   },
   "olfactory:gritti-noctem-arabs": {
@@ -10764,6 +10889,19 @@
    "tester": false,
    "var": 42091958894651,
    "visto": "2026-11-11"
+  },
+  "olfactory:gritti-oud-reale-extrait": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Screenshot2023-12-17211024_825x_4b6d1953-5ce3-42a8-89aa-9203d30fad75.png?v=1758358425",
+   "m": "Gritti",
+   "min": 95.0,
+   "p": 95.0,
+   "s": "100 ml",
+   "t": "Oud Reale Extrait",
+   "tester": false,
+   "var": 42091959124027,
+   "visto": "2026-12-24"
   },
   "olfactory:gritti-pomelo-absoluto": {
    "a": true,
@@ -11082,8 +11220,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/JUS_Bloomastral_Eau_de_Parfum_100ml_Bottle-JUS121PER00046.webp?v=1788740744",
    "m": "J.U.S",
-   "min": 95.0,
-   "p": 95.0,
+   "min": 75.0,
+   "p": 75.0,
    "s": "100 ml",
    "t": "Bloomastral",
    "tester": true,
@@ -11147,8 +11285,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/JUS_Spritzlove_Eau_de_Parfum_100ml_Bottle-JUS121PER00051.webp?v=1788741645",
    "m": "J.U.S",
-   "min": 95.0,
-   "p": 95.0,
+   "min": 75.0,
+   "p": 75.0,
    "s": "100 ml",
    "t": "Spritzlove",
    "tester": true,
@@ -11173,8 +11311,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/4867226.webp?v=1779642637",
    "m": "Juliette Has A Gun",
-   "min": 104.0,
-   "p": 104.0,
+   "min": 95.0,
+   "p": 95.0,
    "s": "100 ml",
    "t": "Liquid Illusion",
    "tester": false,
@@ -11208,12 +11346,12 @@
    "visto": "2026-11-11"
   },
   "olfactory:lentropiste-altamura": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/50012_l_e_edp_altamura_50ml_packshot_1_v1.png?v=1762473582",
    "m": "L'Entropiste",
-   "min": 279.0,
-   "p": 279.0,
+   "min": 219.0,
+   "p": 219.0,
    "s": "100 ml",
    "t": "Altamura",
    "tester": false,
@@ -11688,6 +11826,19 @@
    "var": 45045747548219,
    "visto": "2026-11-11"
   },
+  "olfactory:maison-francis-kurkdjian-candle-collection-3x95g": {
+   "a": false,
+   "c": 207.0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/mfk_-_3_2_1_no_l_trio_bougies_-_holiday_collection_2023.jpg?v=1753028826",
+   "m": "Maison Francis Kurkdjian",
+   "min": 119.99,
+   "p": 119.99,
+   "s": "",
+   "t": "Candle collection 3x95g",
+   "tester": false,
+   "var": 41660253831227,
+   "visto": "2026-12-24"
+  },
   "olfactory:maison-francis-kurkdjian-gentle-fluidity-gold": {
    "a": true,
    "c": 0,
@@ -11831,8 +11982,21 @@
    "var": 41696290701371,
    "visto": "2026-11-11"
   },
+  "olfactory:matiere-premiere-crystal-saffron-hair-perfume": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/matiere_premiere_crystal_saffron_hair_mist_1.webp?v=1751387345",
+   "m": "Matiere Premiere",
+   "min": 79.0,
+   "p": 79.0,
+   "s": "75 ml",
+   "t": "Crystal Saffron - Hair Perfume",
+   "tester": false,
+   "var": 42228711981115,
+   "visto": "2026-12-24"
+  },
   "olfactory:matiere-premiere-discovery-set": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "",
    "m": "Matiere Premiere",
@@ -11857,6 +12021,19 @@
    "var": 42024314110011,
    "visto": "2026-11-11"
   },
+  "olfactory:matiere-premiere-parisian-musc-hair-perfume": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/matiere_premiere_parisian_musc_hair_mist_1.webp?v=1751387273",
+   "m": "Matiere Premiere",
+   "min": 79.0,
+   "p": 79.0,
+   "s": "75 ml",
+   "t": "Parisian Musc - Hair Perfume",
+   "tester": false,
+   "var": 42228711358523,
+   "visto": "2026-12-24"
+  },
   "olfactory:matiere-premiere-radical-rose-extrait": {
    "a": true,
    "c": 0,
@@ -11869,6 +12046,19 @@
    "tester": false,
    "var": 42048343474235,
    "visto": "2026-11-11"
+  },
+  "olfactory:matiere-premiere-radical-rose-hair-perfume": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/3770007317308-0.jpg?v=1751387229",
+   "m": "Matiere Premiere",
+   "min": 59.99,
+   "p": 59.99,
+   "s": "75 ml",
+   "t": "Radical Rose - Hair Perfume",
+   "tester": false,
+   "var": 42228711620667,
+   "visto": "2026-12-24"
   },
   "olfactory:matiere-premiere-santal-austral-extrait": {
    "a": true,
@@ -12270,7 +12460,7 @@
    "s": "",
    "t": "8ml Travel Spray",
    "tester": false,
-   "var": 44010517364795,
+   "var": 44010517397563,
    "visto": "2026-11-27"
   },
   "olfactory:mind-games-artisan-collection-blockade-100ml": {
@@ -12287,7 +12477,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:mind-games-artisan-collection-grand-master-100ml": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B11-11.jpg?v=1785164510",
    "m": "Mind Games",
@@ -12690,7 +12880,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:nicolai-les-poudre-de-musc-intense": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/POUDRE_DE_MUSC_30ML.webp?v=1795129943",
    "m": "Nicolai Parfumeur Createur",
@@ -12766,6 +12956,19 @@
    "tester": false,
    "var": 41650040602683,
    "visto": "2026-11-11"
+  },
+  "olfactory:nishane-hesperide-colognise": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/nishane_hesperide_colognise_100_ml_1.webp?v=1758802383",
+   "m": "Nishane",
+   "min": 95.0,
+   "p": 95.0,
+   "s": "100 ml",
+   "t": "Hesperide Colognise",
+   "tester": false,
+   "var": 42489929629755,
+   "visto": "2026-12-24"
   },
   "olfactory:nishane-meant-to-be-seen": {
    "a": false,
@@ -14523,7 +14726,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:tom-ford-figue-erotique-private-blend": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T2KB01_3000x3000_0.png?v=1796239117",
    "m": "Tom Ford",
@@ -14605,12 +14808,12 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/2661177.png?v=1796239255",
    "m": "Tom Ford",
-   "min": 199.0,
-   "p": 199.0,
-   "s": "100 ml",
+   "min": 149.0,
+   "p": 149.0,
+   "s": "50 ml",
    "t": "Ombre Leather Reserve Parfum",
    "tester": false,
-   "var": 45200479387707,
+   "var": 45200479420475,
    "visto": "2026-12-18"
   },
   "olfactory:tom-ford-oud-voyager": {
@@ -14705,7 +14908,7 @@
    "visto": "2026-12-18"
   },
   "olfactory:tom-ford-tobacco-chocolat": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T4Q901_3000x3000_0.png?v=1796239117",
    "m": "Tom Ford",
@@ -14809,7 +15012,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:vertus-majeste-100ml": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/D_NQ_NP_764895-CBT86583672102_062025-O.webp?v=1788827366",
    "m": "Vertus",
@@ -15172,6 +15375,19 @@
    "var": 40704027197499,
    "visto": "2026-11-11"
   },
+  "olfactory:xerjoff-join-the-club-shunkoin-edp": {
+   "a": false,
+   "c": 0,
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/xerjoff-join-the-club-shunkoin-edp-50ml-01.jpg?v=1705129349",
+   "m": "Xerjoff",
+   "min": 109.0,
+   "p": 109.0,
+   "s": "50 ml",
+   "t": "Join The Club - Shunkoin - edp",
+   "tester": false,
+   "var": 41552532406331,
+   "visto": "2026-12-24"
+  },
   "olfactory:xerjoff-k-collection-jabir": {
    "a": true,
    "c": 316.4,
@@ -15446,8 +15662,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "1c2a997d4b95b8c0f3c0b991d2a75bd58b23d2e3",
- "ultima": "23/12 04:45",
+ "site_hash": "4be9a8e2ac8e30aea85092535b7618f593c37b76",
+ "ultima": "24/12 05:37",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
@@ -15490,6 +15706,7 @@
   "olfactory:acqua-di-parma-yuzu-edp",
   "olfactory:agatho-195-a-c",
   "olfactory:agatho-seigiorni",
+  "olfactory:akro-awake-edp",
   "olfactory:akro-heat",
   "olfactory:akro-malt-edp",
   "olfactory:amouage-dia-40-woman-edp",
@@ -15715,6 +15932,7 @@
   "olfactory:frangrance-du-bois-oud-vert-intense",
   "olfactory:giardini-di-toscana-bianco-latte",
   "olfactory:giardini-di-toscana-oro-e-miele-100ml-tester",
+  "olfactory:giardini-di-toscana-rosso-rubino",
   "olfactory:giardini-di-toscana-shabby-chic",
   "olfactory:giardini-di-toscana-verde-respiro",
   "olfactory:gisada-luxury-collection-imperial",
@@ -15728,6 +15946,7 @@
   "olfactory:gritti-biassanot",
   "olfactory:gritti-chantally-edp",
   "olfactory:gritti-dame-de-lile",
+  "olfactory:gritti-eclectique",
   "olfactory:gritti-gossip-night-edp",
   "olfactory:gritti-gritti-violet-venom",
   "olfactory:gritti-hysterica",
@@ -15735,6 +15954,7 @@
   "olfactory:gritti-kill-the-lights-extrait",
   "olfactory:gritti-macrame",
   "olfactory:gritti-noctem-arabs",
+  "olfactory:gritti-oud-reale-extrait",
   "olfactory:gritti-pomelo-absoluto",
   "olfactory:gritti-pomelo-sorrento",
   "olfactory:gritti-rebrode",
@@ -15806,6 +16026,7 @@
   "olfactory:maison-francis-kurkdjian-aqua-universalis-eau-de-toilette",
   "olfactory:maison-francis-kurkdjian-baccarat-rouge-540",
   "olfactory:maison-francis-kurkdjian-baccarat-rouge-540-extrait-de-parfum",
+  "olfactory:maison-francis-kurkdjian-candle-collection-3x95g",
   "olfactory:maison-francis-kurkdjian-gentle-fluidity-gold",
   "olfactory:maison-francis-kurkdjian-gentle-fluidity-silver",
   "olfactory:maison-francis-kurkdjian-grand-soir",
@@ -15817,9 +16038,12 @@
   "olfactory:mancera-intense-cedrat-boise-intense-edp",
   "olfactory:marc-antoine-barrois-ganymede",
   "olfactory:marc-antoine-barrois-tilia",
+  "olfactory:matiere-premiere-crystal-saffron-hair-perfume",
   "olfactory:matiere-premiere-discovery-set",
   "olfactory:matiere-premiere-french-flower",
+  "olfactory:matiere-premiere-parisian-musc-hair-perfume",
   "olfactory:matiere-premiere-radical-rose-extrait",
+  "olfactory:matiere-premiere-radical-rose-hair-perfume",
   "olfactory:matiere-premiere-santal-austral-extrait",
   "olfactory:matiere-premiere-vanilla-powder",
   "olfactory:matiere-premiere-vanilla-powder-1",
@@ -15889,6 +16113,7 @@
   "olfactory:nishane-deziro",
   "olfactory:nishane-hacivat",
   "olfactory:nishane-hacivat-x-extrait-de-parfume",
+  "olfactory:nishane-hesperide-colognise",
   "olfactory:nishane-meant-to-be-seen",
   "olfactory:nishane-nanshe",
   "olfactory:nishane-thorns-become-roses",
@@ -16074,6 +16299,7 @@
   "olfactory:xerjoff-homme",
   "olfactory:xerjoff-join-the-club-400-edp",
   "olfactory:xerjoff-join-the-club-more-than-words",
+  "olfactory:xerjoff-join-the-club-shunkoin-edp",
   "olfactory:xerjoff-k-collection-jabir",
   "olfactory:xerjoff-kemi-collection-ilm",
   "olfactory:xerjoff-levar-del-sole",
