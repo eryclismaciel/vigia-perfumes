@@ -1,8 +1,8 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-12-24",
-  "venba": "2026-12-24"
+  "niche": "2026-12-25",
+  "venba": "2026-12-25"
  },
  "batimento": "2026-52",
  "cb": {
@@ -1318,6 +1318,22 @@
    "parar",
    "Filippo Sorcinelli"
   ],
+  "395": [
+   "nao_vigiar",
+   "olfactory:creed-wild-vetiver"
+  ],
+  "396": [
+   "parar",
+   "Creed"
+  ],
+  "397": [
+   "nao_vigiar",
+   "olfactory:bdk-parfums-impadia"
+  ],
+  "398": [
+   "parar",
+   "BDK Parfums"
+  ],
   "4": [
    "parar",
    "Fragrance du Bois"
@@ -1583,7 +1599,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 394,
+ "cb_n": 398,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -7304,14 +7320,14 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "24/12 05:36 nenhum produto respondeu",
+  "niche": "25/12 05:50 nenhum produto respondeu",
   "olfactory": "12/12 07:04 HTTP 403 em /products.json",
-  "venba": "24/12 05:35 nenhum produto respondeu (15 erros)"
+  "venba": "25/12 05:49 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 42,
+  "niche": 43,
   "olfactory": 0,
-  "venba": 45
+  "venba": 46
  },
  "lojas_extra": {},
  "marcas": [
@@ -8161,7 +8177,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:bdk-parfums-impadia": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/bdk_impadia_eau_de_parfum_100_ml_1.webp?v=1756983711",
    "m": "BDK Parfums",
@@ -9414,11 +9430,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Creed_-_Aventus_-_100ml.jpg?v=1742559851",
    "m": "Creed",
    "min": 209.0,
-   "p": 229.0,
-   "s": "50 ml",
+   "p": 315.0,
+   "s": "100 ml",
    "t": "Aventus",
    "tester": false,
-   "var": 43910711803963,
+   "var": 41938317213755,
    "visto": "2026-11-11"
   },
   "olfactory:creed-aventus-absolu-100ml": {
@@ -9513,16 +9529,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:creed-wild-vetiver": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/F11-11.jpg?v=1785257503",
    "m": "Creed",
    "min": 265.0,
-   "p": 999.0,
+   "p": 399.0,
    "s": "100 ml",
    "t": "Wild Vetiver",
-   "tester": true,
-   "var": 45039924150331,
+   "tester": false,
+   "var": 43255782146107,
    "visto": "2026-11-11"
   },
   "olfactory:editions-de-parfums-frederic-malle-bigarade-concentree": {
@@ -11962,11 +11978,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A10-2.jpg?v=1765002272",
    "m": "Marc-Antoine Barrois",
    "min": 189.0,
-   "p": 189.0,
+   "p": 192.0,
    "s": "100 ml",
    "t": "Ganymede",
-   "tester": false,
-   "var": 40704188645435,
+   "tester": true,
+   "var": 42510055473211,
    "visto": "2026-11-11"
   },
   "olfactory:marc-antoine-barrois-tilia": {
@@ -13699,16 +13715,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:penhaligons-portraits-the-inimitable-william-edp": {
-   "a": true,
+   "a": false,
    "c": 296.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/penhaligons-the-inimitable-william-penhaligon-eau-de-parfum-75ml_16361324_38499782_2048.jpg?v=1756984231",
    "m": "Penhaligon's",
    "min": 225.0,
-   "p": 225.0,
+   "p": 235.0,
    "s": "75 ml",
    "t": "Portraits The Inimitable William Edp",
-   "tester": true,
-   "var": 42395080884283,
+   "tester": false,
+   "var": 41365398945851,
    "visto": "2026-11-11"
   },
   "olfactory:penhaligons-sartorial-edt-spray-100ml-m": {
@@ -15662,8 +15678,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "4be9a8e2ac8e30aea85092535b7618f593c37b76",
- "ultima": "24/12 05:37",
+ "site_hash": "9b6363d33a7e2a56d62954c20e3d79eb3f9d29d1",
+ "ultima": "25/12 05:50",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
