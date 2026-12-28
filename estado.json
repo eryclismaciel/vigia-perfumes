@@ -1,10 +1,10 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-12-27",
-  "venba": "2026-12-27"
+  "niche": "2026-12-28",
+  "venba": "2026-12-28"
  },
- "batimento": "2026-52",
+ "batimento": "2026-53",
  "cb": {
   "1": [
    "nao_vigiar",
@@ -1482,6 +1482,30 @@
    "parar",
    "M. Micallef"
   ],
+  "431": [
+   "nao_vigiar",
+   "olfactory:bdk-parfums-gris-charnel-extrait"
+  ],
+  "432": [
+   "parar",
+   "BDK Parfums"
+  ],
+  "433": [
+   "nao_vigiar",
+   "olfactory:bdk-parfums-rouge-smoking-edp"
+  ],
+  "434": [
+   "parar",
+   "BDK Parfums"
+  ],
+  "435": [
+   "nao_vigiar",
+   "olfactory:mp-fl100"
+  ],
+  "436": [
+   "parar",
+   "Matiere Premiere"
+  ],
   "44": [
    "parar",
    "Penhaligon's"
@@ -1727,7 +1751,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 430,
+ "cb_n": 436,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -7449,14 +7473,14 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "27/12 07:00 nenhum produto respondeu",
+  "niche": "28/12 06:36 nenhum produto respondeu",
   "olfactory": "12/12 07:04 HTTP 403 em /products.json",
-  "venba": "27/12 06:59 nenhum produto respondeu (15 erros)"
+  "venba": "28/12 06:36 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 45,
+  "niche": 46,
   "olfactory": 0,
-  "venba": 48
+  "venba": 49
  },
  "lojas_extra": {},
  "marcas": [
@@ -8297,8 +8321,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Sept2026DRow-43_1f43e12f-f7b4-43fe-8198-111916af3bae.jpg?v=1792370216",
    "m": "BDK Parfums",
-   "min": 215.0,
-   "p": 215.0,
+   "min": 209.0,
+   "p": 209.0,
    "s": "100 ml",
    "t": "Gris Charnel Extrait",
    "tester": false,
@@ -8362,8 +8386,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A06-62.jpg?v=1785398366",
    "m": "BDK Parfums",
-   "min": 169.0,
-   "p": 169.0,
+   "min": 165.0,
+   "p": 165.0,
    "s": "100 ml",
    "t": "Rouge Smoking - Edp",
    "tester": false,
@@ -10456,7 +10480,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/lucius.webp?v=1781895356",
    "m": "Fragrance Du Bois",
    "min": 289.99,
-   "p": 309.0,
+   "p": 319.0,
    "s": "100 ml",
    "t": "Lucius Maximus parfum",
    "tester": false,
@@ -10820,7 +10844,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/D12-6.jpg?v=1786347605",
    "m": "Goldfield & Banks",
    "min": 139.99,
-   "p": 145.0,
+   "p": 149.0,
    "s": "100 ml",
    "t": "Goldfield and Banks - Tales of Amber",
    "tester": false,
@@ -11067,7 +11091,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A06-31.jpg?v=1785396560",
    "m": "Gritti",
    "min": 99.99,
-   "p": 105.0,
+   "p": 119.0,
    "s": "100 ml",
    "t": "Pomelo Sorrento",
    "tester": false,
@@ -11197,7 +11221,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A01-42.jpg?v=1764745412",
    "m": "Initio",
    "min": 225.0,
-   "p": 235.0,
+   "p": 229.0,
    "s": "90 ml",
    "t": "Absolute Aphrodisiac",
    "tester": false,
@@ -12237,7 +12261,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/C07-7.jpg?v=1781362076",
    "m": "Matiere Premiere",
    "min": 149.0,
-   "p": 185.0,
+   "p": 189.99,
    "s": "100 ml",
    "t": "Vanilla Powder",
    "tester": false,
@@ -12679,7 +12703,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A02-55.jpg?v=1780966931",
    "m": "Mind Games",
    "min": 189.99,
-   "p": 219.0,
+   "p": 209.0,
    "s": "100 ml",
    "t": "Checkmate",
    "tester": false,
@@ -12860,8 +12884,8 @@
    "c": 174.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/E05-3.jpg?v=1779795475",
    "m": "Matiere Premiere",
-   "min": 149.99,
-   "p": 149.99,
+   "min": 139.99,
+   "p": 139.99,
    "s": "100 ml",
    "t": "Falcon Leather - EDP",
    "tester": false,
@@ -13285,16 +13309,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:ormonde-jayne-kashmir": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/kashmir-ormonde-jayne-337617_650x_7c00972e-905e-4b9a-8527-0c36e4642cde.webp?v=1767939915",
    "m": "Ormonde Jayne",
    "min": 107.0,
-   "p": 107.0,
+   "p": 129.0,
    "s": "88 ml",
    "t": "Kashmir",
-   "tester": false,
-   "var": 42391900586043,
+   "tester": true,
+   "var": 42469389336635,
    "visto": "2026-11-11"
   },
   "olfactory:ormonde-jayne-montabaco-aruba": {
@@ -13550,7 +13574,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/05-27-5.jpg?v=1780127507",
    "m": "Parfums De Marly",
    "min": 215.0,
-   "p": 229.0,
+   "p": 225.0,
    "s": "75 ml",
    "t": "Delina La Rosee",
    "tester": false,
@@ -14291,7 +14315,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/6__Bulk23_1000pxOLFACTORYFACTORYLLC.png?v=1782902095",
    "m": "Roja Parfums",
    "min": 549.0,
-   "p": 599.0,
+   "p": 589.0,
    "s": "100 ml",
    "t": "Roja - Lost In Paris",
    "tester": false,
@@ -14577,7 +14601,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/rosendo-mateu-olfactive-expressions-n-5-en.jpg?v=1751435079",
    "m": "Rosendo Mateu",
    "min": 98.0,
-   "p": 100.0,
+   "p": 99.99,
    "s": "100 ml",
    "t": "Olfactive Expressions - N° 5",
    "tester": false,
@@ -15092,16 +15116,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:v-canto-arkano-del-sole": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/D07-35.jpg?v=1786181218",
    "m": "V Canto",
    "min": 95.0,
-   "p": 95.0,
+   "p": 107.0,
    "s": "100 ml",
    "t": "Arkano Del Sole",
-   "tester": true,
-   "var": 43199641518139,
+   "tester": false,
+   "var": 43199641485371,
    "visto": "2026-11-11"
   },
   "olfactory:v-canto-arkano-della-fortuna": {
@@ -15807,8 +15831,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "95ed50fb72ec14833b0f91850d2a91ecbbcfbd40",
- "ultima": "27/12 07:00",
+ "site_hash": "6fd39df8a57928000a4329f5067588fcbf6160a1",
+ "ultima": "28/12 06:37",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
