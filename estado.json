@@ -1,8 +1,8 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-12-29",
-  "venba": "2026-12-29"
+  "niche": "2026-12-30",
+  "venba": "2026-12-30"
  },
  "batimento": "2026-53",
  "cb": {
@@ -1578,6 +1578,14 @@
    "parar",
    "Matiere Premiere"
   ],
+  "453": [
+   "nao_vigiar",
+   "olfactory:creed-iris-debonair"
+  ],
+  "454": [
+   "parar",
+   "Creed"
+  ],
   "46": [
    "parar",
    "Penhaligon's"
@@ -1815,7 +1823,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 452,
+ "cb_n": 454,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -7537,14 +7545,14 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "29/12 00:33 nenhum produto respondeu",
+  "niche": "30/12 05:33 nenhum produto respondeu",
   "olfactory": "12/12 07:04 HTTP 403 em /products.json",
-  "venba": "29/12 00:32 nenhum produto respondeu (15 erros)"
+  "venba": "30/12 05:32 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 47,
+  "niche": 48,
   "olfactory": 0,
-  "venba": 50
+  "venba": 51
  },
  "lojas_extra": {},
  "marcas": [
@@ -9057,7 +9065,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-the-leather-gift-set": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Leather_Open_10mlGiftSet.webp?v=1785197874",
    "m": "Boadicea The Victorious",
@@ -9712,11 +9720,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/bc8488a9da6a4466234a87a47f929f4d.avif?v=1789146943",
    "m": "Creed",
    "min": 305.0,
-   "p": 409.0,
-   "s": "100 ml",
+   "p": 305.0,
+   "s": "50 ml",
    "t": "Iris Debonair",
    "tester": false,
-   "var": 44172835684411,
+   "var": 44172835717179,
    "visto": "2026-11-11"
   },
   "olfactory:creed-millesime-imperial": {
@@ -10539,7 +10547,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-lucius-maximus-parfum": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/lucius.webp?v=1781895356",
    "m": "Fragrance Du Bois",
@@ -13048,16 +13056,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:nasomatto-narcotic-v": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/nasomatto-narcotic-v-en.jpg?v=1661258025",
    "m": "Nasomatto",
    "min": 91.0,
-   "p": 91.0,
+   "p": 99.0,
    "s": "30 ml",
    "t": "Narcotic V.",
-   "tester": true,
-   "var": 40703971033147,
+   "tester": false,
+   "var": 40703971065915,
    "visto": "2026-11-11"
   },
   "olfactory:nasomatto-pardon": {
@@ -13126,7 +13134,7 @@
    "visto": "2026-11-20"
   },
   "olfactory:nishane-ani": {
-   "a": true,
+   "a": false,
    "c": 380.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/Nishane-ani.png?v=1751389979",
    "m": "Nishane",
@@ -13828,7 +13836,7 @@
    "visto": "2026-11-29"
   },
   "olfactory:penhaligons-fortuitous-finley": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/f634b976-a18a-4e05-8535-7b9c54a98a59-1000x1000-cOxQLBBkwIFgIT6eDrqCpMSwbJE02DDY92E8qaJx.jpg?v=1789002437",
    "m": "Penhaligon's",
@@ -14842,7 +14850,7 @@
    "visto": "2026-11-18"
   },
   "olfactory:thameen-coronet": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_e94301b0-a701-45cf-82d2-6a068e0f171d.webp?v=1794934146",
    "m": "Thameen",
@@ -14933,7 +14941,7 @@
    "visto": "2026-11-29"
   },
   "olfactory:tom-ford-black-orchid-reserve-parfum": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T1Z101_3000x3000_0.png?v=1796238905",
    "m": "Tom Ford",
@@ -15895,8 +15903,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "51a355a292b900934b76d0ae5aeba6c90504bab1",
- "ultima": "29/12 00:34",
+ "site_hash": "0314aa00a85e739f2caf7dbf9f8e51369a322691",
+ "ultima": "30/12 05:33",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
