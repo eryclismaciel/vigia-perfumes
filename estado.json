@@ -1,8 +1,8 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2026-12-30",
-  "venba": "2026-12-30"
+  "niche": "2026-12-31",
+  "venba": "2026-12-31"
  },
  "batimento": "2026-53",
  "cb": {
@@ -1586,9 +1586,49 @@
    "parar",
    "Creed"
   ],
+  "455": [
+   "nao_vigiar",
+   "olfactory:boadicea-the-victorious-andraste"
+  ],
+  "456": [
+   "parar",
+   "Boadicea The Victorious"
+  ],
+  "457": [
+   "nao_vigiar",
+   "olfactory:boadicea-the-victorious-the-ambery-gift-set-4x10ml"
+  ],
+  "458": [
+   "parar",
+   "Boadicea The Victorious"
+  ],
+  "459": [
+   "nao_vigiar",
+   "olfactory:ormonde-jayne-kashmir"
+  ],
   "46": [
    "parar",
    "Penhaligon's"
+  ],
+  "460": [
+   "parar",
+   "Ormonde Jayne"
+  ],
+  "461": [
+   "nao_vigiar",
+   "olfactory:boadicea-the-victorious-consort"
+  ],
+  "462": [
+   "parar",
+   "Boadicea the Victorious"
+  ],
+  "463": [
+   "nao_vigiar",
+   "olfactory:boadicea-the-victorious-energizer"
+  ],
+  "464": [
+   "parar",
+   "Boadicea the Victorious"
   ],
   "47": [
    "nao_vigiar",
@@ -1823,7 +1863,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 454,
+ "cb_n": 464,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -7545,14 +7585,14 @@
  "cupons": {},
  "cupons_extra": [],
  "erro": {
-  "niche": "30/12 05:33 nenhum produto respondeu",
+  "niche": "31/12 00:33 nenhum produto respondeu",
   "olfactory": "12/12 07:04 HTTP 403 em /products.json",
-  "venba": "30/12 05:32 nenhum produto respondeu (15 erros)"
+  "venba": "31/12 00:32 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 48,
+  "niche": 49,
   "olfactory": 0,
-  "venba": 51
+  "venba": 52
  },
  "lojas_extra": {},
  "marcas": [
@@ -8675,7 +8715,7 @@
    "visto": "2026-12-04"
   },
   "olfactory:boadicea-the-victorious-andraste": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_8d83f257-c55f-4d3d-9d2a-51712afdff33.webp?v=1795844262",
    "m": "Boadicea The Victorious",
@@ -8766,7 +8806,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-consort": {
-   "a": false,
+   "a": true,
    "c": 495.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B06-21.jpg?v=1779150106",
    "m": "Boadicea The Victorious",
@@ -8810,11 +8850,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/5e474e41-d53a-4e4a-8f8c-080c9db7c9c6.jpg?v=1794154785",
    "m": "Boadicea The Victorious",
    "min": 475.0,
-   "p": 549.0,
+   "p": 559.0,
    "s": "100 ml",
    "t": "Dragon - EDP",
-   "tester": true,
-   "var": 42505231401019,
+   "tester": false,
+   "var": 41841869750331,
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-empire": {
@@ -8831,7 +8871,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-energizer": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/boadicea-the-victorious-energizer-eau-de-parfum-50-ml.jpg?v=1752951745",
    "m": "Boadicea The Victorious",
@@ -9039,7 +9079,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-the-ambery-gift-set-4x10ml": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Ambery_Open_10ml_Gift_Set.webp?v=1795647933",
    "m": "Boadicea The Victorious",
@@ -9390,16 +9430,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:byredo-parfums-black-saffron": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B03-9.jpg?v=1779118641",
    "m": "Byredo",
    "min": 169.0,
-   "p": 169.0,
+   "p": 175.0,
    "s": "100 ml",
    "t": "Parfums - Black Saffron",
-   "tester": true,
-   "var": 42127082553403,
+   "tester": false,
+   "var": 40703881281595,
    "visto": "2026-11-11"
   },
   "olfactory:byredo-parfums-mojave-ghost": {
@@ -12549,7 +12589,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:memo-paris-zante": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/o.109058.jpg?v=1776992502",
    "m": "Memo Paris",
@@ -13381,16 +13421,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:ormonde-jayne-kashmir": {
-   "a": false,
+   "a": true,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/kashmir-ormonde-jayne-337617_650x_7c00972e-905e-4b9a-8527-0c36e4642cde.webp?v=1767939915",
    "m": "Ormonde Jayne",
    "min": 107.0,
-   "p": 129.0,
+   "p": 107.0,
    "s": "88 ml",
    "t": "Kashmir",
-   "tester": true,
-   "var": 42469389336635,
+   "tester": false,
+   "var": 42391900586043,
    "visto": "2026-11-11"
   },
   "olfactory:ormonde-jayne-montabaco-aruba": {
@@ -13555,7 +13595,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/05-27-12.jpg?v=1780130084",
    "m": "Parfums De Marly",
    "min": 213.98,
-   "p": 239.99,
+   "p": 235.0,
    "s": "125 ml",
    "t": "Althair",
    "tester": false,
@@ -15060,7 +15100,7 @@
   "olfactory:tom-ford-oud-voyager": {
    "a": true,
    "c": 0,
-   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/tf_sku_T5GD01_3000x3000_0.png?v=1796238904",
+   "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/TF_Oud_Voyager_edited.png?v=1798657745",
    "m": "Tom Ford",
    "min": 499.0,
    "p": 499.0,
@@ -15500,7 +15540,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-casamorati-1888-mefisto-edp": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Mefisto100.jpg?v=1755148722",
    "m": "Xerjoff",
@@ -15539,16 +15579,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-erba-gold-edp": {
-   "a": true,
-   "c": 215.0,
+   "a": false,
+   "c": 340.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/E10-23.jpg?v=1786478243",
    "m": "Xerjoff",
    "min": 119.0,
-   "p": 119.0,
-   "s": "50 ml",
+   "p": 169.99,
+   "s": "100 ml",
    "t": "Erba Gold - EDP",
    "tester": false,
-   "var": 41590576578619,
+   "var": 41597199024187,
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-erba-pura": {
@@ -15903,8 +15943,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "0314aa00a85e739f2caf7dbf9f8e51369a322691",
- "ultima": "30/12 05:33",
+ "site_hash": "8692ba0960753a18923f7c756a41548e8c497c27",
+ "ultima": "31/12 00:33",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
