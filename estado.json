@@ -7586,14 +7586,14 @@
  "cupons_dia": "2026-12-31",
  "cupons_extra": [],
  "erro": {
-  "niche": "31/12 17:06 nenhum produto respondeu",
+  "niche": "31/12 22:34 nenhum produto respondeu",
   "olfactory": "31/12 17:06 HTTP 403 em /products.json",
-  "venba": "31/12 17:06 nenhum produto respondeu (15 erros)"
+  "venba": "31/12 22:33 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 50,
-  "olfactory": 1,
-  "venba": 53
+  "niche": 51,
+  "olfactory": 0,
+  "venba": 54
  },
  "lojas_extra": {},
  "marcas": [
@@ -7780,7 +7780,7 @@
    "visto": "2026-11-29"
   },
   "olfactory:acqua-di-parma-luce-di-rosa": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/E04-19.jpg?v=1786427414",
    "m": "Acqua di Parma",
@@ -7897,7 +7897,7 @@
    "visto": "2026-11-29"
   },
   "olfactory:acqua-di-parma-yuzu": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/E04-15.jpg?v=1786427581",
    "m": "Acqua di Parma",
@@ -12244,11 +12244,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A10-2.jpg?v=1765002272",
    "m": "Marc-Antoine Barrois",
    "min": 189.0,
-   "p": 192.0,
+   "p": 189.0,
    "s": "100 ml",
    "t": "Ganymede",
-   "tester": true,
-   "var": 42510055473211,
+   "tester": false,
+   "var": 40704188645435,
    "visto": "2026-11-11"
   },
   "olfactory:marc-antoine-barrois-tilia": {
@@ -13643,7 +13643,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:parfums-de-marly-crecy": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_5a197672-e42f-4d28-a701-9f3da93a4225.png?v=1796211470",
    "m": "Parfums de Marly",
@@ -13864,16 +13864,16 @@
    "visto": "2026-11-29"
   },
   "olfactory:patiala-thameen": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/e324f133-bae8-45a1-81ef-df6db57642e1.jpg?v=1794218742",
    "m": "Thameen",
    "min": 89.0,
-   "p": 89.0,
-   "s": "50 ml",
+   "p": 128.0,
+   "s": "100 ml",
    "t": "Patiala",
    "tester": false,
-   "var": 42065092509755,
+   "var": 44914848530491,
    "visto": "2026-11-29"
   },
   "olfactory:penhaligons-fortuitous-finley": {
@@ -14722,16 +14722,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:rosendo-mateu-olfactive-expressions-n-8": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/C03-8_412dfd44-c097-445d-9783-f2e9e688106d.jpg?v=1786402041",
    "m": "Rosendo Mateu",
    "min": 69.0,
-   "p": 69.0,
+   "p": 89.0,
    "s": "100 ml",
    "t": "Olfactive Expressions -  N° 8",
-   "tester": false,
-   "var": 41880872714299,
+   "tester": true,
+   "var": 42356543488059,
    "visto": "2026-11-11"
   },
   "olfactory:simone-andreoli-apricot-innocence-50ml": {
@@ -15749,16 +15749,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-shooting-stars-cruz-del-sur-i": {
-   "a": true,
-   "c": 275.0,
+   "a": false,
+   "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/A01-33_f440ba48-830b-4959-bfd6-c531799082e3.jpg?v=1784706039",
    "m": "Xerjoff",
    "min": 95.0,
-   "p": 95.0,
+   "p": 115.0,
    "s": "50 ml",
    "t": "Shooting Stars - Cruz Del Sur I",
-   "tester": false,
-   "var": 40704027394107,
+   "tester": true,
+   "var": 41228833423419,
    "visto": "2026-11-11"
   },
   "olfactory:xerjoff-shooting-stars-kobe-edp": {
@@ -15944,8 +15944,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "8692ba0960753a18923f7c756a41548e8c497c27",
- "ultima": "31/12 17:06",
+ "site_hash": "509b97543f0feef81fb30f66eb17e561d37488eb",
+ "ultima": "31/12 22:34",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
