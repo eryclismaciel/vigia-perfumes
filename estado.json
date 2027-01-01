@@ -7583,17 +7583,17 @@
   ]
  },
  "cupons": {},
- "cupons_dia": "2026-12-31",
+ "cupons_dia": "2027-01-01",
  "cupons_extra": [],
  "erro": {
-  "niche": "01/01 06:33 nenhum produto respondeu",
-  "olfactory": "01/01 06:33 HTTP 403 em /products.json",
-  "venba": "01/01 06:33 nenhum produto respondeu (15 erros)"
+  "niche": "01/01 15:02 nenhum produto respondeu",
+  "olfactory": "01/01 15:01 HTTP 403 em /products.json",
+  "venba": "01/01 15:01 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 52,
-  "olfactory": 1,
-  "venba": 55
+  "niche": 53,
+  "olfactory": 2,
+  "venba": 56
  },
  "lojas_extra": {},
  "marcas": [
@@ -15945,7 +15945,7 @@
   }
  },
  "site_hash": "509b97543f0feef81fb30f66eb17e561d37488eb",
- "ultima": "01/01 06:33",
+ "ultima": "01/01 15:02",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
