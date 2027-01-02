@@ -1,8 +1,8 @@
 {
  "auto": {},
  "aviso_falha": {
-  "niche": "2027-01-01",
-  "venba": "2027-01-01"
+  "niche": "2027-01-02",
+  "venba": "2027-01-02"
  },
  "batimento": "2026-53",
  "cb": {
@@ -1630,6 +1630,22 @@
    "parar",
    "Boadicea the Victorious"
   ],
+  "465": [
+   "nao_vigiar",
+   "olfactory:parfums-de-marly-athenais"
+  ],
+  "466": [
+   "parar",
+   "Parfums de Marly"
+  ],
+  "467": [
+   "nao_vigiar",
+   "olfactory:nishane-hacivat"
+  ],
+  "468": [
+   "parar",
+   "Nishane"
+  ],
   "47": [
    "nao_vigiar",
    "olfactory:ormonde-jayne-kashmir"
@@ -1863,7 +1879,7 @@
    "olfactory:mind-games-gardez"
   ]
  },
- "cb_n": 464,
+ "cb_n": 468,
  "chat_id": 1001322888,
  "conhecidos": {
   "olfactory": [
@@ -7586,14 +7602,14 @@
  "cupons_dia": "2027-01-01",
  "cupons_extra": [],
  "erro": {
-  "niche": "01/01 21:00 nenhum produto respondeu",
+  "niche": "02/01 02:54 nenhum produto respondeu",
   "olfactory": "01/01 15:01 HTTP 403 em /products.json",
-  "venba": "01/01 20:59 nenhum produto respondeu (15 erros)"
+  "venba": "02/01 02:53 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 54,
+  "niche": 55,
   "olfactory": 0,
-  "venba": 57
+  "venba": 58
  },
  "lojas_extra": {},
  "marcas": [
@@ -8131,7 +8147,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:amouage-opus-xiii-silver-oud-edp": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/AGE121PER00129.webp?v=1752672514",
    "m": "Amouage",
@@ -8227,7 +8243,7 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/C05-4_7999f9c1-cc5b-40d4-8b32-5469058e241c.jpg?v=1786412236",
    "m": "Argos",
    "min": 115.0,
-   "p": 179.0,
+   "p": 175.0,
    "s": "100 ml",
    "t": "Sacred Flame",
    "tester": false,
@@ -12642,7 +12658,7 @@
    "visto": "2026-12-21"
   },
   "olfactory:micallef-ananda-nectar-50ml-tester": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/7ba0b8_90a26abb8b3248efa751c8ecfb6576a3_mv2.avif?v=1788827020",
    "m": "M.Micallef",
@@ -13218,12 +13234,12 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/B09-10_bfe7b70a-df7b-497c-87ac-56c82ddf9690.jpg?v=1779151609",
    "m": "Nishane",
-   "min": 135.0,
-   "p": 135.0,
-   "s": "100 ml",
+   "min": 97.0,
+   "p": 97.0,
+   "s": "50 ml",
    "t": "Hacivat Perfume",
-   "tester": true,
-   "var": 40704040828987,
+   "tester": false,
+   "var": 40704040861755,
    "visto": "2026-11-11"
   },
   "olfactory:nishane-hacivat-x-extrait-de-parfume": {
@@ -13608,8 +13624,8 @@
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/05-27-3.jpg?v=1780127309",
    "m": "Parfums De Marly",
-   "min": 225.0,
-   "p": 225.0,
+   "min": 219.0,
+   "p": 219.0,
    "s": "75 ml",
    "t": "Athenais",
    "tester": false,
@@ -15944,8 +15960,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "96598e4c9150364f6bf438bfea45c4e2092f5d29",
- "ultima": "01/01 21:00",
+ "site_hash": "b12d2540e8fa386a16cf3294cb03ef95ce685186",
+ "ultima": "02/01 02:55",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
