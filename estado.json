@@ -7586,14 +7586,14 @@
  "cupons_dia": "2027-01-01",
  "cupons_extra": [],
  "erro": {
-  "niche": "01/01 15:02 nenhum produto respondeu",
+  "niche": "01/01 21:00 nenhum produto respondeu",
   "olfactory": "01/01 15:01 HTTP 403 em /products.json",
-  "venba": "01/01 15:01 nenhum produto respondeu (15 erros)"
+  "venba": "01/01 20:59 nenhum produto respondeu (15 erros)"
  },
  "falhas": {
-  "niche": 53,
-  "olfactory": 2,
-  "venba": 56
+  "niche": 54,
+  "olfactory": 0,
+  "venba": 57
  },
  "lojas_extra": {},
  "marcas": [
@@ -8851,11 +8851,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/5e474e41-d53a-4e4a-8f8c-080c9db7c9c6.jpg?v=1794154785",
    "m": "Boadicea The Victorious",
    "min": 475.0,
-   "p": 559.0,
+   "p": 549.0,
    "s": "100 ml",
    "t": "Dragon - EDP",
-   "tester": false,
-   "var": 41841869750331,
+   "tester": true,
+   "var": 42505231401019,
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-empire": {
@@ -8872,7 +8872,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:boadicea-the-victorious-energizer": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/products/boadicea-the-victorious-energizer-eau-de-parfum-50-ml.jpg?v=1752951745",
    "m": "Boadicea The Victorious",
@@ -10653,7 +10653,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-oud-bleu-intense-edp": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/Untitleddesign_68_538eaf81-2d0c-4a12-9b46-9bf5e322a4ea.png?v=1752753107",
    "m": "Fragrance Du Bois",
@@ -10692,16 +10692,16 @@
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-oud-rose-intense": {
-   "a": true,
+   "a": false,
    "c": 342.0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/c64751b3-4022-4489-ad70-e290cd140986.jpg?v=1794160346",
    "m": "Fragrance Du Bois",
    "min": 189.0,
-   "p": 235.0,
-   "s": "100 ml",
+   "p": 299.0,
+   "s": "50 ml",
    "t": "Oud Rose Intense",
-   "tester": false,
-   "var": 40704148963387,
+   "tester": true,
+   "var": 42588160819259,
    "visto": "2026-11-11"
   },
   "olfactory:fragrance-du-bois-parisian-oud-edp": {
@@ -11992,7 +11992,7 @@
    "visto": "2026-11-11"
   },
   "olfactory:maison-crivelli-oud-maracuja-scented-candle": {
-   "a": true,
+   "a": false,
    "c": 0,
    "img": "https://cdn.shopify.com/s/files/1/0582/2955/5259/files/download_c8c53b0c-08d8-48c1-8d82-12d9856f4cb5.webp?v=1794934171",
    "m": "Maison Crivelli",
@@ -15944,8 +15944,8 @@
    "visto": "2026-11-11"
   }
  },
- "site_hash": "509b97543f0feef81fb30f66eb17e561d37488eb",
- "ultima": "01/01 15:02",
+ "site_hash": "96598e4c9150364f6bf438bfea45c4e2092f5d29",
+ "ultima": "01/01 21:00",
  "versao": 2,
  "vigiados": [
   "niche:boadicea-imperial-edp-100ml",
